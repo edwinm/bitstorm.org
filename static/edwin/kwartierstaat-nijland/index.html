@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kwartierstaat van het gezin Nijland-Jubels – Familie Nijland</title>
+  <meta name="description" content="De voorouders van de kinderen van Herman Nijland en Bertha Jubels in acht generaties, met geboorte-, trouw- en sterfdatums, beroepen, kinderen en links naar de akten.">
+  <meta name="theme-color" content="#17406d">
+
+  <!-- Alleen hier staat het volledige webadres. Verhuist de site, pas dan deze drie adressen aan: canonical, og:url en og:image. -->
+  <link rel="canonical" href="https://bitstorm.org/edwin/kwartierstaat-nijland/">
+
+  <!-- Voorbeeld bij delen (WhatsApp, Facebook) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bitstorm.org/edwin/kwartierstaat-nijland/">
+  <meta property="og:locale" content="nl_NL">
+  <meta property="og:site_name" content="Familie Nijland">
+  <meta property="og:title" content="De voorouders van het gezin Nijland-Jubels">
+  <meta property="og:description" content="Kwartierstaat in acht generaties, met geboorte-, trouw- en sterfdatums, beroepen, foto’s en links naar de akten.">
+  <meta property="og:image" content="https://bitstorm.org/edwin/kwartierstaat-nijland/afbeeldingen/deelplaatje.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Cirkeldiagram met de voorouders van de kinderen van Herman Nijland en Bertha Jubels">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="afbeeldingen/beeldmerk.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/stijl.css">
+  <script src="js/gegevens.js" defer></script>
+  <script src="js/kaarten.js" defer></script>
+  <script src="js/kwartierstaat.js" defer></script>
+</head>
+<body>
+  <a class="overslaan" href="#inhoud">Naar de inhoud</a>
+
+  <header class="kop">
+    <div class="kop__merk omslag">
+      <img src="afbeeldingen/beeldmerk.svg" alt="" width="52" height="52">
+      <p class="kop__naam">Familie Nijland <span>Kwartierstaat en bronnen</span></p>
+    </div>
+    <nav class="kop__menu" aria-label="Hoofdmenu">
+      <ul class="omslag">
+        <li><a href="#kwartierstaat">Kwartierstaat</a></li>
+        <li><a href="#generaties">Alle generaties</a></li>
+        <li><a href="#uitleg">Uitleg</a></li>
+        <li><a href="#downloads">Stamboom en GEDCOM</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="inhoud" class="omslag" tabindex="-1">
+    <div class="intro">
+      <h1>De voorouders van het gezin Nijland-Jubels</h1>
+      <p>Deze kwartierstaat geldt voor alle kinderen van Herman Nijland en Bertha Jubels en toont 65 voorouders in acht generaties. Aan vaderskant leefden zij vooral in Deventer, Salland en de Betuwe. Aan moederskant was het Amsterdam. Kies een naam om alle gegevens van die persoon te zien.</p>
+    </div>
+
+    <noscript>
+      <p class="melding">Voor het diagram en de lijst is JavaScript nodig. Zonder JavaScript kunt u wel de <a href="https://www.myheritage.nl/family-trees/martin/OYYV7F7T4R5UQQY5BAG64MWXEAHFBRI?familyTreeID=2">stamboom op MyHeritage</a> bekijken of het <a href="bestanden/kwartierstaat-nijland.ged" download>GEDCOM-bestand</a> downloaden.</p>
+    </noscript>
+
+    <div class="indeling">
+      <div class="hoofdkolom">
+        <section id="kwartierstaat" aria-labelledby="kop-diagram">
+          <h2 id="kop-diagram" class="verborgen">Kwartierstaat</h2>
+
+          <div class="balk">
+            <form class="zoeken" id="zoeken" role="search">
+              <label for="zoekveld">Zoek op naam, plaats of beroep</label>
+              <input type="search" id="zoekveld" autocomplete="off" spellcheck="false">
+              <ul class="zoeken__lijst" id="zoeklijst" hidden></ul>
+              <p class="verborgen" id="zoekstatus" role="status"></p>
+            </form>
+
+            <div class="zoom" role="group" aria-label="Grootte van het diagram">
+              <button type="button" id="zoom-uit" aria-label="Diagram kleiner"><span aria-hidden="true">−</span></button>
+              <output id="zoom-stand" for="zoom-uit zoom-in">100%</output>
+              <button type="button" id="zoom-in" aria-label="Diagram groter"><span aria-hidden="true">+</span></button>
+              <button type="button" id="zoom-passend" class="zoom__tekst">Passend</button>
+            </div>
+          </div>
+
+          <p class="overslaan-diagram"><a href="#generaties">Sla het diagram over en ga naar de lijst</a></p>
+
+          <div class="diagram" id="diagram">
+            <!-- js/kwartierstaat.js tekent hier het cirkeldiagram -->
+          </div>
+
+          <div class="onderschrift">
+            <ul class="legenda" aria-label="Kleuren per tak">
+              <li class="tak-nijland">Nijland</li>
+              <li class="tak-joosten">Joosten</li>
+              <li class="tak-jubels">Jubels</li>
+              <li class="tak-jurgens">Jurgens</li>
+            </ul>
+            <p id="diagramhulp">Links de voorouders van vaderskant, rechts die van moederskant. <span class="toetsuitleg">Met het toetsenbord: <kbd>↑</kbd> naar een oudere generatie, <kbd>↓</kbd> terug naar het midden, <kbd>←</kbd> en <kbd>→</kbd> langs de cirkel en <kbd>Enter</kbd> voor de gegevens.</span></p>
+          </div>
+        </section>
+
+        <section id="generaties" aria-labelledby="kop-generaties">
+          <h2 id="kop-generaties">Alle generaties</h2>
+          <div id="generatielijst"></div>
+        </section>
+
+        <section id="uitleg" aria-labelledby="kop-uitleg">
+          <h2 id="kop-uitleg">Uitleg</h2>
+          <h3>Wat is een kwartierstaat?</h3>
+          <p>Een kwartierstaat toont alle voorouders van één persoon: ouders, grootouders, overgrootouders, enzovoort. Broers en zussen hebben dezelfde voorouders. Daarom geldt deze kwartierstaat voor alle kinderen van Herman Nijland en Bertha Jubels.</p>
+          <p>Broers en zussen van de voorouders horen niet in een kwartierstaat. Op deze site staan zij wel bij de gegevens van hun ouders.</p>
+          <h3>Wat betekenen de nummers en afkortingen?</h3>
+          <p>Het midden is nummer 1. Een vader heeft het dubbele nummer van zijn kind, een moeder het dubbele plus één. Nummer 4 is dus de vader van nummer 2, en nummer 5 is zijn moeder.</p>
+          <p>Achter het nummer staan de levensjaren. Daarbij betekent ‘geb.’ geboren, ‘ged.’ gedoopt, ‘ovl.’ overleden en ‘ca.’ circa.</p>
+          <h3>Hoe zeker zijn de gegevens?</h3>
+          <p>De meeste gegevens van de voorouders komen uit akten op Open Archieven en uit het Stadsarchief Amsterdam. Bij elke persoon staan de bronnen, bijna altijd met een link. Staat er ‘volgens MyHeritage’, dan komt het gegeven uit stambomen van anderen en is er nog geen akte gevonden. De gegevens van broers, zussen en andere kinderen komen grotendeels uit MyHeritage en zijn niet allemaal gecontroleerd.</p>
+        </section>
+
+        <section id="downloads" aria-labelledby="kop-downloads">
+          <h2 id="kop-downloads">Stamboom en GEDCOM</h2>
+          <ul class="verwijzingen">
+            <li>
+              <a class="extern" href="https://www.myheritage.nl/family-trees/martin/OYYV7F7T4R5UQQY5BAG64MWXEAHFBRI?familyTreeID=2">Stamboom op MyHeritage</a>
+              <p>De volledige stamboom, met ook broers, zussen en aangetrouwde familie. Mogelijk moet u inloggen.</p>
+            </li>
+            <li>
+              <a class="download" href="bestanden/kwartierstaat-nijland.ged" download>GEDCOM-bestand downloaden (.ged,&nbsp;242&nbsp;kB)</a>
+              <p>Voor gebruik in een stamboomprogramma. Export uit MyHeritage van 30 december 2026, vanaf Herman Nijland en Bertha Jubels. Waar het bestand afwijkt, volgt deze site de akten.</p>
+            </li>
+          </ul>
+        </section>
+      </div>
+
+      <aside class="zijbalk" id="zijbalk" aria-label="Gegevens van de gekozen persoon"></aside>
+    </div>
+  </main>
+
+  <dialog class="lade" id="lade" aria-labelledby="persoon-naam">
+    <div class="lade__balk">
+      <button type="button" class="knop" id="lade-sluiten">Sluiten</button>
+    </div>
+    <div id="lade-inhoud"></div>
+  </dialog>
+
+  <dialog class="lichtbak" id="lichtbak" aria-labelledby="lichtbak-titel" closedby="any">
+    <div class="lichtbak__balk">
+      <h2 id="lichtbak-titel"></h2>
+      <button type="button" class="knop" id="lichtbak-weergave">Lees als tekst</button>
+      <button type="button" class="knop" id="lichtbak-zoom">Inzoomen</button>
+      <button type="button" class="knop" id="lichtbak-sluiten" autofocus>Sluiten</button>
+    </div>
+    <div class="lichtbak__beeld" id="lichtbak-beeld"></div>
+  </dialog>
+
+  <footer class="voet">
+    <div class="omslag">
+      <p>Hebt u een fout gezien, een aanvulling, of wilt u dat er iets van de site af gaat? Mail naar <a href="mailto:edwin@bitstorm.org?subject=Kwartierstaat%20Nijland">edwin@bitstorm.org</a>.</p>
+      <p>Samengesteld door Edwin Martin. Bijgewerkt op <time datetime="2026-12-31">31 december 2026</time>.</p>
+    </div>
+  </footer>
+</body>
+</html>
