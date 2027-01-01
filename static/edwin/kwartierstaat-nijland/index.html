@@ -25,6 +25,7 @@
 
   <link rel="icon" href="afbeeldingen/beeldmerk.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/stijl.css">
+  <link rel="stylesheet" href="css/iconen.css">
   <script src="js/gegevens.js" defer></script>
   <script src="js/kaarten.js" defer></script>
   <script src="js/kwartierstaat.js" defer></script>
@@ -65,15 +66,15 @@
           <div class="balk">
             <form class="zoeken" id="zoeken" role="search">
               <label for="zoekveld">Zoek op naam, plaats of beroep</label>
-              <input type="search" id="zoekveld" autocomplete="off" spellcheck="false">
+              <span class="zoeken__veld"><input type="search" id="zoekveld" autocomplete="off" spellcheck="false"></span>
               <ul class="zoeken__lijst" id="zoeklijst" hidden></ul>
               <p class="verborgen" id="zoekstatus" role="status"></p>
             </form>
 
             <div class="zoom" role="group" aria-label="Grootte van het diagram">
-              <button type="button" id="zoom-uit" aria-label="Diagram kleiner"><span aria-hidden="true">−</span></button>
+              <button type="button" id="zoom-uit" aria-label="Diagram kleiner"></button>
               <output id="zoom-stand" for="zoom-uit zoom-in">100%</output>
-              <button type="button" id="zoom-in" aria-label="Diagram groter"><span aria-hidden="true">+</span></button>
+              <button type="button" id="zoom-in" aria-label="Diagram groter"></button>
               <button type="button" id="zoom-passend" class="zoom__tekst">Passend</button>
             </div>
           </div>
@@ -84,15 +85,12 @@
             <!-- js/kwartierstaat.js tekent hier het cirkeldiagram -->
           </div>
 
-          <div class="onderschrift">
-            <ul class="legenda" aria-label="Kleuren per tak">
-              <li class="tak-nijland">Nijland</li>
-              <li class="tak-joosten">Joosten</li>
-              <li class="tak-jubels">Jubels</li>
-              <li class="tak-jurgens">Jurgens</li>
-            </ul>
-            <p id="diagramhulp">Links de voorouders van vaderskant, rechts die van moederskant. <span class="toetsuitleg">Met het toetsenbord: <kbd>↑</kbd> naar een oudere generatie, <kbd>↓</kbd> terug naar het midden, <kbd>←</kbd> en <kbd>→</kbd> langs de cirkel en <kbd>Enter</kbd> voor de gegevens.</span></p>
-          </div>
+          <ul class="legenda" aria-label="Kleuren per tak">
+            <li class="tak-nijland">Nijland</li>
+            <li class="tak-joosten">Joosten</li>
+            <li class="tak-jubels">Jubels</li>
+            <li class="tak-jurgens">Jurgens</li>
+          </ul>
         </section>
 
         <section id="generaties" aria-labelledby="kop-generaties">
@@ -151,7 +149,7 @@
   <footer class="voet">
     <div class="omslag">
       <p>Hebt u een fout gezien, een aanvulling, of wilt u dat er iets van de site af gaat? Mail naar <a href="mailto:edwin@bitstorm.org?subject=Kwartierstaat%20Nijland">edwin@bitstorm.org</a>.</p>
-      <p>Samengesteld door Edwin Martin. Bijgewerkt op <time datetime="2026-12-31">31 december 2026</time>.</p>
+      <p>Samengesteld door Edwin Martin.</p>
     </div>
   </footer>
 </body>

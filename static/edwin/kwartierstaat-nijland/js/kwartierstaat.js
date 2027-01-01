@@ -193,7 +193,7 @@
   function tekenDiagram() {
     svg = svgEl('svg', {
       viewBox: `${KADER.x} ${KADER.y} ${KADER.breedte} ${KADER.hoogte}`,
-      role: 'tree', 'aria-label': 'Kwartierstaat van de kinderen van Herman Nijland en Bertha Jubels','aria-describedby': 'diagramhulp'
+      role: 'tree', 'aria-label': 'Kwartierstaat van de kinderen van Herman Nijland en Bertha Jubels'
     });
     const onbekend = svgEl('g', { 'aria-hidden': 'true' });
     svg.append(onbekend);

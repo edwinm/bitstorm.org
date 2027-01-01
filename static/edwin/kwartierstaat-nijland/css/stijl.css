@@ -138,7 +138,6 @@ main:focus { outline: none; }
 
 .zoom { display: flex; align-items: center; gap: .375rem; }
 .zoom button { min-width: 2.75rem; }
-.zoom button span { font-size: 1.375rem; line-height: 1; }
 .zoom button[aria-disabled="true"] { border-color: var(--lijn); color: var(--inkt-zacht); background: #f4f6f8; cursor: default; }
 .zoom output { min-width: 3.5rem; text-align: center; font-variant-numeric: tabular-nums; }
 
@@ -152,13 +151,12 @@ main:focus { outline: none; }
 .vak { cursor: pointer; outline: none; --kleur: var(--t1); --tekst: #fff; }
 .vak:focus-visible { outline: none; box-shadow: none; }
 .vak.gen-4 { --kleur: var(--t2); --tekst: var(--inkt); }
-.vak.gen-5 { --kleur: var(--t3); --tekst: var(--inkt); }
-.vak:is(.gen-6, .gen-7, .gen-8) { --kleur: var(--t4); --tekst: var(--inkt); }
+.vak:is(.gen-5, .gen-7, .gen-8) { --kleur: var(--t3); --tekst: var(--inkt); }
+.vak.gen-6 { --kleur: var(--t4); --tekst: var(--inkt); }
 .vak.gen-1 { --kleur: #fff; --tekst: var(--blauw); }
 
 .vak__vlak { fill: var(--kleur); stroke: #fff; stroke-width: 2.5; }
 .vak.gen-1 .vak__vlak { stroke: var(--blauw); stroke-width: 3; }
-.vak:is(.gen-7, .gen-8) .vak__vlak { fill: var(--t3); }
 .vak__tekst { fill: var(--tekst); text-anchor: middle; pointer-events: none; }
 .vak__tekst .naam { font-weight: 700; }
 .vak__tekst .naam--groot { font-size: 24px; }
@@ -180,16 +178,9 @@ main:focus { outline: none; }
 .focusrand__buiten { stroke: #fff; stroke-width: 11; }
 .focusrand__binnen { stroke: #000; stroke-width: 5; }
 
-.onderschrift { display: grid; gap: .75rem; margin-top: 1.25rem; }
-.legenda { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
+.legenda { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin-top: 1.25rem; }
 .legenda li { display: flex; align-items: center; gap: .5rem; }
 .legenda li::before { content: ""; width: 1.125rem; height: 1.125rem; border-radius: 2px; background: var(--t1); }
-#diagramhulp { max-width: 46rem; font-size: 1rem; color: var(--inkt-zacht); }
-kbd { display: inline-block; min-width: 1.5rem; padding: 0 .3125rem; border: 1px solid var(--inkt-zacht); border-radius: 3px; font: inherit; font-size: .9375rem; line-height: 1.4; text-align: center; color: var(--inkt); }
-/* Op telefoons en tablets is er meestal geen toetsenbord. */
-@media (pointer: coarse) {
-  .toetsuitleg { display: none; }
-}
 
 /* ---------- Lijst per generatie ---------- */
 
@@ -220,11 +211,6 @@ kbd { display: inline-block; min-width: 1.5rem; padding: 0 .3125rem; border: 1px
 .verwijzingen li { padding: 1.25rem 1.375rem; background: var(--vlak); }
 .verwijzingen a { font-size: 1.1875rem; font-weight: 700; }
 .verwijzingen p { margin-top: .375rem; }
-
-/* Pijlen achter links naar buiten en downloads; de alternatieve tekst is leeg, want de link zelf zegt genoeg. */
-.extern::after, .download::after { display: inline-block; margin-left: .3em; text-decoration: none; }
-.extern::after { content: "↗"; content: "↗" / ""; }
-.download::after { content: "↓"; content: "↓" / ""; }
 
 /* ---------- Gegevens van een persoon ---------- */
 
@@ -392,14 +378,18 @@ kbd { display: inline-block; min-width: 1.5rem; padding: 0 .3125rem; border: 1px
 @media (forced-colors: active) {
   .vak__vlak, .leeg path { fill: Canvas; stroke: CanvasText; }
   .vak__tekst, .leeg .vak__tekst { fill: CanvasText; }
+  .vak.gen-1 .vak__vlak { stroke: CanvasText; }
+  .vak--treffer .vak__vlak { fill: Mark; }
+  .vak--treffer .vak__tekst { fill: MarkText; }
   .vak[aria-selected="true"] .vak__vlak { fill: Highlight; }
   .vak[aria-selected="true"] .vak__tekst { fill: HighlightText; }
+  .accent-lijn { stroke: CanvasText; }
   .focusrand__binnen { stroke: Highlight; }
   .legenda li::before { forced-color-adjust: none; }
 }
 
 @media print {
-  .kop__menu, .balk, .zijbalk, .overslaan, .overslaan-diagram, #diagramhulp, #downloads { display: none; }
+  .kop__menu, .balk, .zijbalk, .overslaan, .overslaan-diagram, #downloads { display: none; }
   .diagram { overflow: visible; }
   .diagram svg { width: 100% !important; }
   .rij { break-inside: avoid; }
