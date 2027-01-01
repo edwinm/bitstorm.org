@@ -248,12 +248,13 @@ window.KWARTIERSTAAT = {
       voornamen: 'Gerrit', achternaam: 'Runneboom',
       geb: ['ca. maart 1787', 'Tongeren (Wijhe)'], ged: ['1787-03-06', 'Raalte'],
       ovl: ['1846-06-10', 'Hengeveld (Wijhe)', '57 jaar volgens de akte'],
-      beroep: 'bouwman',
+      beroep: 'boerenknecht (1823), later bouwman',
       bijzonderheden: [
         'Zijn ouders woonden “aan de Runneboom” in Tongeren. Die buurtschap lag in de gemeente Wijhe, maar hoorde bij de parochie Raalte.',
         'In de huwelijksakte van 1823 heet hij Gerrit Gerritsen Keijzer, 36 jaar en geboren in Raalte.',
         'Volgens de leeftijd in de overlijdensakte zou hij rond 1789 geboren zijn. Dat klopt niet: in juni 1789 lieten zijn ouders een dochter dopen.'
       ],
+      documenten: ['doop1787'],
       bronnen: ['d1787', 'h1823', 'o1846', 'g1836', 'h1859'],
       stambomen: [['cauwenberghe', '1126692/gerrit-runneboom']]
     },
@@ -261,7 +262,9 @@ window.KWARTIERSTAAT = {
       voornamen: 'Gerrigje', achternaam: 'Veldhuis',
       geb: ['1799-07-13', 'Olst'],
       ovl: ['1872-02-01', 'Raalte', 'volgens MyHeritage, geen akte gevonden'],
-      bronnen: ['o1846', 'g1836', 'h1859'],
+      beroep: 'dienstmeid (1823)',
+      bijzonderheden: ['In de huwelijksakte van 1823 heet zij Gergjen Veldhuis, 23 jaar en geboren in Olst.'],
+      bronnen: ['h1823', 'o1846', 'g1836', 'h1859'],
       stambomen: [['cauwenberghe', '1126693/gerregien-gerrigje-veldhuis']]
     },
     20: {
@@ -416,17 +419,22 @@ window.KWARTIERSTAAT = {
     },
     35: { voornamen: 'Gerrigen', achternaam: 'Jansen', beroep: 'werkvrouw', bronnen: ['h1820'] },
     36: { voornamen: 'Gerrit', achternaam: 'Runneboom', bronnen: ['o1846', 'mh2'] },
-    37: { voornamen: 'Gerritdina', achternaam: 'Schoots', bronnen: ['o1846', 'mh2'] },
+    37: {
+      voornamen: 'Gerritdina', achternaam: 'Schoots',
+      beroep: 'boerin (1823)',
+      bijzonderheden: ['In de huwelijksakte van haar zoon uit 1823 heet zij Gerridina Gerrits aan de Runneboom.'],
+      bronnen: ['h1823', 'o1846', 'mh2']
+    },
     38: {
       voornamen: 'Teunis', achternaam: 'Veldhuis',
-      geb: ['ca. 1762', 'Olst', 'afgeleid uit de overlijdensakte'],
+      geb: ['ca. 1761', 'Olst', 'afgeleid uit de overlijdensakte'],
       ovl: ['1837-02-07', 'Olst', '75 jaar'],
-      beroep: 'daghuurder',
-      bronnen: ['o1837a', 'mh2']
+      beroep: 'bouwman (1823), later daghuurder',
+      bronnen: ['h1823', 'o1837a', 'mh2']
     },
     39: {
       voornamen: 'Maria', achternaam: 'van der Haar',
-      geb: ['ca. 1759', 'Holten', 'afgeleid uit de overlijdensakte'],
+      geb: ['ca. 1758', 'Holten', 'afgeleid uit de overlijdensakte'],
       ovl: ['1837-03-05', 'Olst', '78 jaar'],
       beroep: 'daghuurdersche',
       bronnen: ['o1837b', 'mh2']
@@ -951,6 +959,11 @@ window.KWARTIERSTAAT = {
       src: 'afbeeldingen/gezinskaart-plijter.jpg', breedte: 1500, hoogte: 1943,
       alt: 'Scan van de voor- en achterkant van de handgeschreven gezinskaart op naam van Martinus Plijter',
       bijschrift: 'Gezinskaart van Martinus Plijter, tweede man van Geertruida Joosten, voor- en achterkant. Stadsarchief Amsterdam.'
+    },
+    doop1787: {
+      src: 'afbeeldingen/doopboek-raalte-1787.jpg', breedte: 1540, hoogte: 370,
+      alt: 'Uitsnede van een bladzijde uit het doopboek van Raalte, met de handgeschreven Latijnse inschrijving van 6 maart 1787',
+      bijschrift: 'Doop van Gerrit Runneboom op 6 maart 1787, uit het rooms-katholieke doopboek van Raalte. Foto: Historische Vereniging Raalte en Henk Melenhorst, via Van Papier Naar Digitaal.'
     }
   },
 

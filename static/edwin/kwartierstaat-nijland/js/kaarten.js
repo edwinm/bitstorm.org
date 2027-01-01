@@ -1,8 +1,8 @@
 /*
- * De gezinskaarten en ledenkaarten als tekst, overgeschreven van de scans.
+ * De gezinskaarten, ledenkaarten en doopinschrijving als tekst, overgeschreven van de scans.
  * De sleutels zijn dezelfde als die van 'documenten' in gegevens.js.
  *
- * soort:     'gezinskaart' of 'ledenkaart'; bepaalt de kleur.
+ * soort:     'gezinskaart', 'ledenkaart' of 'doopboek'; bepaalt de kleur.
  * vakken:    de vakken van de kaart, op een raster van 12 kolommen:
  *            { breed, hoog, titel, naam, regels: [...], lijst: [[datum, tekst], ...] }
  * tabel:     { titel, kolommen: [[nummer, kop], ...], rijkop, rijen: [[...], ...] }
@@ -471,6 +471,30 @@ window.KAARTTEKSTEN = {
       ['uitk.', 'uitkering'],
       ['N.V.V.', 'Nederlands Verbond van Vakverenigingen'],
       ['Wed. v.', 'weduwe van']
+    ]
+  },
+
+  doop1787: {
+    soort: 'doopboek',
+    vakken: [
+      { breed: 2, titel: 'Datum', regels: ['{6ta Martii}'] },
+      { breed: 8, titel: 'Inschrijving', regels: [
+        '{Gerardus F. L. Gerardi Gerardi et}',
+        '{Gerardæ Gerardi aan de Reuneboom}',
+        '{levante Theodora Gerardi Matre}',
+        '{Matris.}'] },
+      { breed: 2, titel: 'Buurtschap', regels: ['{Tongeren}'] },
+      { breed: 12, titel: 'Vertaling uit het Latijn', regels: [
+        '6 maart. Gerardus, wettige zoon van Gerardus Gerardi en Gerarda Gerardi aan de Reuneboom. Ten doop gehouden door Theodora Gerardi, de moeder van de moeder. Tongeren.'] }
+    ],
+    uitleg: [
+      ['Koppen', 'In het doopboek staan geen koppen. Die zijn voor deze site toegevoegd, net als de vertaling. Het jaar 1787 staat bovenaan de bladzijde.'],
+      ['Gerardus', 'Latijnse vorm van Gerrit. De pastoor schreef de voornamen in het Latijn.'],
+      ['Gerardi', 'vadersnaam: kind van Gerardus, in het Nederlands Gerrits of Gerritsen'],
+      ['F. L.', 'filius legitimus: wettige zoon'],
+      ['levante', 'degene die het kind boven de doopvont hield'],
+      ['Matre Matris', 'de moeder van de moeder, dus zijn grootmoeder'],
+      ['Reuneboom', 'de Runneboom, waar het gezin woonde en waar de familienaam vandaan komt']
     ]
   }
 };

@@ -664,7 +664,7 @@
 1 BIRT
 2 DATE ABT MAR 1787
 2 PLAC Tongeren,Wijhe,Ov,NL
-1 OCCU bouwman
+1 OCCU boerenknecht (1823), later bouwman
 1 CHR
 2 DATE 6 MAR 1787
 2 PLAC Raalte,Ov,NL
@@ -688,6 +688,7 @@
 3 TEXT Toegevoegd door een Smart Match te bevestigen
 2 EVEN Smart Matching
 3 ROLE 1126692
+1 NOTE In de huwelijksakte van 1823: Gerrit Gerritsen Keijzer, 36 jaar, geboren in Raalte.
 1 RIN MH:I18
 1 _UID 6B33723DD4C3E3FB602FFE3172891A00
 0 @I19@ INDI
@@ -702,11 +703,14 @@
 1 DEAT Y
 2 DATE 1 FEB 1872
 2 PLAC Raalte,Ov,NL
+1 OCCU dienstmeid (1823)
 1 FAMS @F9@
 1 FAMC @F500046@
 1 SOUR @S3@
 2 QUAY 0
 1 SOUR @S13@
+2 QUAY 0
+1 SOUR @S61@
 2 QUAY 0
 1 SOUR @S500012@
 2 PAGE https://www.myheritage.nl/profile-OYYV7V2GBPBHZMDQZA374OT2QBIK4LY-1126693/gerregien-gerrigje-veldhuis
@@ -715,6 +719,7 @@
 3 TEXT Toegevoegd door een Smart Match te bevestigen
 2 EVEN Smart Matching
 3 ROLE 1126693
+1 NOTE In de huwelijksakte van 1823: Gergjen Veldhuis, 23 jaar, geboren in Olst.
 1 RIN MH:I19
 1 _UID 6B33723DD4C523FB702FFE3172891A00
 0 @I20@ INDI
@@ -8227,11 +8232,16 @@ Aangiftedatum: 25-01-1862
 1 DEAT Y
 2 DATE 7 FEB 1837
 2 PLAC Olst,Ov,NL
+1 OCCU bouwman
+2 DATE 1823
+2 NOTE Vermeld in de huwelijksakte van zijn dochter, Wijhe 8-1-1823
 1 OCCU daghuurder
 2 DATE FROM 1837
 2 PLAC Olst
 2 NOTE Vermeld in zijn overlijdensakte, Olst 7-2-1837
 1 FAMS @F500046@
+1 SOUR @S61@
+2 QUAY 0
 1 RIN MH:I500259
 1 _UID 6B34C5182EF70431FD9247CA35DC19FB
 0 @I500260@ INDI
@@ -8324,7 +8334,11 @@ Aangiftedatum: 25-01-1862
 2 SURN Schoots
 1 SEX F
 1 DEAT Y
+1 OCCU boerin (1823)
 1 FAMS @F500047@
+1 SOUR @S61@
+2 QUAY 0
+1 NOTE In de huwelijksakte van haar zoon uit 1823: Gerridina Gerrits aan de Runneboom.
 1 RIN MH:I500266
 1 _UID 6B34C574A44B75849651DCE939383D6C
 0 @I500267@ INDI

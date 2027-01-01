@@ -609,7 +609,7 @@
     $('lichtbak-beeld').replaceChildren(...(alsTekst
       ? kaartAlsTekst(kaartteksten[getoond])
       : [el('img', { src, alt, width: breedte, height: hoogte })]));
-    maakVerschuifbaar(alsTekst && 'Tekst van de kaart');
+    maakVerschuifbaar(alsTekst && 'Tekst van het document');
     $('lichtbak-beeld').scrollTo(0, 0);
   }
 
