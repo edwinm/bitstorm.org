@@ -159,8 +159,11 @@ window.KWARTIERSTAAT = {
     11: {
       voornamen: 'Wilhelmina', achternaam: 'van den Boogaard',
       geb: ['1843-09-25', 'Appeltern'], ovl: ['1898-12-06', 'Deventer'],
-      bijzonderheden: ['In haar geboorteakte staat geen vader.'],
-      bronnen: ['g1843', 'h1865', 'o1898'],
+      bijzonderheden: [
+        'In haar geboorteakte staat geen vader. Het bevolkingsregister van Deventer noemt ook 24 september 1843 als geboortedatum.',
+        'Haar kinderen Sebastina, Roelof en Allegonda zijn waarschijnlijk genoemd naar familie in Appeltern: haar tante Sebastiana, haar oom Roelof Roelofs en haar moeder Alagonda.'
+      ],
+      bronnen: ['g1843', 'h1865', 'o1898', 'br11'],
       stambomen: [['anders', '1500018/wilhelmina-joosten-geboren-bogaard-van-den']]
     },
     12: {
@@ -295,9 +298,14 @@ window.KWARTIERSTAAT = {
       ]
     },
     23: {
-      voornamen: 'Alagonda', achternaam: 'van den Boogaard',
+      voornamen: 'Alagonda', achternaam: 'van den Boogaard', ook: 'Allegunda van den Bogaerd',
+      ged: ['1805-01-20', 'Appeltern'], ovl: ['1863-08-05', 'Appeltern', '58 jaar'],
       beroep: 'arbeidster', woonde: ['Appeltern'],
-      bronnen: ['g1843', 'o1898']
+      bijzonderheden: [
+        'Rooms-katholiek gedoopt. Getuigen waren Henrica van der Heijden en Antonius Tunnisen.',
+        'Was 38 jaar toen haar dochter Wilhelmina werd geboren. Een huwelijk is niet gevonden. Haar overlijdensakte noemt geen man.'
+      ],
+      bronnen: ['d1805', 'g1843', 'o1863', 'o1898']
     },
     24: {
       voornamen: 'Willem', achternaam: 'Jubels',
@@ -465,6 +473,26 @@ window.KWARTIERSTAAT = {
       bronnen: ['h1832', 'o1838', 'mh2'],
       stambomen: [['cauwenberghe', '1127597/antonia-wilbers']]
     },
+    46: {
+      voornamen: 'Josephus', achternaam: 'van den Boogaard', roepnaam: 'Joost', ook: 'Joseph van den Bogard, Josephus van den Boegaert',
+      ged: ['1756-06-21', 'Appeltern'], ovl: ['1812-08-12', 'Appeltern', '56 jaar'],
+      beroep: 'arbeider',
+      bijzonderheden: [
+        'Rooms-katholiek gedoopt. Getuigen waren Joannes van den Boegaert en Johanna van Dornick.',
+        'In Appeltern woonde nog een Joost van den Boogaard (1777-1831). Dat was een zoon van Jan van den Boogaard en Agnes Jansen.'
+      ],
+      bronnen: ['d1756', 'h1797', 'h1797rk', 'o1812', 'o1863'],
+      stambomen: [['vandoesburg', '9008708/josephus-van-der-boogaard']]
+    },
+    47: {
+      voornamen: 'Hermina', achternaam: 'van der Heijden',
+      geb: ['1764', 'Altforst', 'de plaats staat in haar overlijdensakte'], ged: ['1764-11-09', 'Appeltern'],
+      ovl: ['1850-06-10', 'Appeltern', '85 jaar'],
+      beroep: 'arbeidster',
+      bijzonderheden: ['Rooms-katholiek gedoopt. Overleefde haar man bijna 38 jaar.'],
+      bronnen: ['d1764', 'h1797', 'h1797rk', 'o1850', 'o1863'],
+      stambomen: [['vandoesburg', '9008707/hermina-van-der-heijden']]
+    },
     48: {
       voornamen: 'Willem', achternaam: 'Jubels',
       geb: ['1797-07-21', 'Amsterdam'],
@@ -560,6 +588,45 @@ window.KWARTIERSTAAT = {
     /* Generatie VII: oudgrootouders */
     86: { voornamen: 'Joannes', achternaam: 'Wilbers', onbevestigd: true, bronnen: ['mh2'] },
     87: { voornamen: 'Wilhelma', achternaam: 'Tunissen', onbevestigd: true, bronnen: ['mh2'] },
+    92: {
+      voornamen: 'Segebertus', achternaam: 'van den Boogaard', ook: 'Sebert, Sibbert of Sigisbert van den Bogaert',
+      ovl: ['1775-06-28', 'Appeltern'],
+      bijzonderheden: ['De akten schrijven zijn voornaam steeds anders: Segebertus, Sighbertus, Sibrandus, Sebart, Sibbert en Sigisbert.'],
+      bronnen: ['h1751', 'h1755', 'd1756', 'd1758', 'b1775', 'o1812']
+    },
+    93: {
+      voornamen: 'Joanna', achternaam: 'van Doornick', ook: 'Jenneke van Doornick, Joanna Willems',
+      geb: [null, 'Macharen', 'volgens haar huwelijksinschrijving van 1780'],
+      woonde: ['Haren bij Megen (voor haar eerste huwelijk)', 'Appeltern'],
+      bijzonderheden: [
+        'Heet bij de doop van haar zoon Wilhelmus in 1758 Joanna Willems. Haar vader heette dus waarschijnlijk Willem.',
+        'Hertrouwde in november 1780 in Appeltern met Willem van Geenen. Beide inschrijvingen noemen haar weduwe van Sibbert of Segebertus van den Bogaart.',
+        'Was in 1798 getuige bij de doop van haar kleindochter Segerdina.'
+      ],
+      bronnen: ['h1755', 'd1756', 'd1758', 'h1780', 'h1780rk', 'd1798', 'o1812']
+    },
+    94: {
+      voornamen: 'Gerardus', achternaam: 'van der Heijden', ook: 'Gradus van der Heijden, Gerardus van der Hijden',
+      geb: ['ca. 1737', 'Altforst', 'volgens MyHeritage'],
+      ovl: ['1816-12-20', null, 'volgens MyHeritage, geen akte gevonden'],
+      woonde: ['Altforst'],
+      bijzonderheden: ['Was in 1799 samen met zijn vrouw getuige bij de doop van hun kleindochter Maria van den Boogaard.'],
+      bronnen: ['h1764', 'h1764rk', 'd1764', 'd1799', 'h1819', 'o1850'],
+      stambomen: [['vandoesburg', '9004821/gerardus-van-der-hijdenvan-der-heide']]
+    },
+    95: {
+      voornamen: 'Maria', achternaam: 'Aarts de Kleijn', ook: 'Maria Aarts, Maria de Kleijn',
+      geb: ['ca. 1739', null, 'volgens haar leeftijd bij overlijden'],
+      ovl: ['1807-01-30', 'Altforst', '67 jaar'],
+      woonde: ['Linden (voor haar huwelijk in 1764)', 'Altforst'],
+      bijzonderheden: [
+        'De akten noemen haar Maria Aarts, Maria de Kleijn of Maria Aarts de Klein. Aarts is waarschijnlijk een vadersnaam: dochter van Aart.',
+        'Het overlijdensregister van Altforst noemt haar getrouwd geweest met G. van der Heijden. Zij liet vijf volwassen kinderen na.',
+        'De stamboom Van Doesburg op MyHeritage laat haar op 30 maart 1787 overlijden. Dat was een naamgenote: in 1799 was zij nog getuige bij een doop.'
+      ],
+      bronnen: ['h1764', 'h1764rk', 'd1764', 'd1799', 'b1807', 'h1819', 'o1850'],
+      stambomen: [['vandoesburg', '9004822/maria-aerts-de-kleijn']]
+    },
     96: {
       voornamen: 'Johannes', achternaam: 'Jubels',
       ovl: ['1800-12-05', 'Amsterdam'],
@@ -596,6 +663,15 @@ window.KWARTIERSTAAT = {
     127: { voornamen: 'Wijntje', achternaam: 'Pos', bronnen: ['h1829'] },
 
     /* Generatie VIII: oudovergrootouders */
+    188: {
+      voornamen: 'Hermannus', achternaam: 'van der Heijden', ook: 'Hermanes van der Heide', onbevestigd: true,
+      bijzonderheden: [
+        'De stamboom Van Doesburg noemt hem als vader van Gerardus, zonder datums of bron.',
+        'Op 13 juli 1762 overleed in Altforst een Hermannus van der Heijden. Het is niet zeker dat hij dit is. Wel noemde Gerardus zijn oudste dochter Hermina en drie zonen Hermanus.'
+      ],
+      bronnen: ['b1762'],
+      stambomen: [['vandoesburg', '9011666/hermanes-van-der-heide']]
+    },
     194: {
       voornamen: 'Willem', achternaam: 'Klijssen', woonde: ['Amsterdam'], onbevestigd: true,
       bronnen: ['mh2', 'fs194']
@@ -653,6 +729,10 @@ window.KWARTIERSTAAT = {
       { nr: 4 },
       { naam: 'Gradus Nijland', geb: ['1880', 'Deventer', 'volgens MyHeritage'], ovl: ['1882-01-07', 'Deventer'],
         toelichting: 'Waarschijnlijk de tweelingbroer van Hermanus Hendrikus. Dan is hij geboren op 15 augustus 1879.' }
+    ] },
+    { vrouw: 11, kinderen: [
+      { naam: 'Bernardus van den Boogaard', geb: ['1865-03-06', 'Deventer'], ovl: ['1865-06-10', 'Deventer'],
+        toelichting: 'Geboren een half jaar voor haar huwelijk met Bernardus Joosten. De akte noemt geen vader.' }
     ] },
     { man: 10, vrouw: 11, tr: ['1865-09-07', 'Deventer', 'datum van de akte'], kinderen: [
       { naam: 'Bernardus Joosten', geb: ['1867-09-16', 'Deventer'], ovl: ['1941-05-25', 'Deventer'], beroep: 'trompetter',
@@ -835,6 +915,15 @@ window.KWARTIERSTAAT = {
       { naam: 'Nelke Groenen', geb: ['1799-12', 'Hollanderbroek, Elst'], ged: ['1799-12-25', 'Valburg'] },
       { naam: 'Petrus Groenen', geb: ['1803-06', 'Elst'], ged: ['1803-06-04', 'Hollanderbroek, Eimeren'], ovl: ['1869-01-29', 'Elst'], beroep: 'tabaksplanter, arbeider' }
     ] },
+    { man: 46, vrouw: 47, tr: ['1797-03-07', 'Appeltern', 'rooms-katholiek getrouwd op 16 mei 1797'], kinderen: [
+      { naam: 'Segerdina van den Boogaard', ged: ['1798-02-25', 'Appeltern'] },
+      { naam: 'Maria van den Boogaard', ged: ['1799-06-01', 'Appeltern'], ovl: ['1889-03-06', 'Batenburg'],
+        tr: [['Roelof Roelofs', '1834-06-07', 'Appeltern']] },
+      { naam: 'Sebastiana van den Boogaard', ged: ['1801-01-25', 'Altforst'] },
+      { naam: 'Antonius van den Boogaard', ged: ['1802-10-06', 'Appeltern'] },
+      { naam: 'Henrica van den Boogaard', ged: ['1804-01-03', 'Appeltern'] },
+      { nr: 23 }
+    ] },
     { man: 48, vrouw: 49, tr: ['1816-12-11', 'Amsterdam'], kinderen: [
       { naam: 'Christina Catharina Jubels', geb: ['1818-02-18', 'Amsterdam'], ovl: ['1842-12-18', 'Veenhuizen'] },
       { nr: 24 },
@@ -891,6 +980,33 @@ window.KWARTIERSTAAT = {
       { naam: 'Gerardus Wilbers', geb: ['ca. maart 1768', 'Eimeren'] },
       { naam: 'Joannes Wilbers', geb: ['ca. juli 1774', 'Eimeren'] }
     ] },
+    { man: 92, vrouw: { naam: 'Alegonda van Woesick' }, tr: ['1751-09-18', 'Appeltern'], kinderen: [] },
+    { man: 92, vrouw: 93, tr: ['1754-12-25', 'Appeltern', 'de index noemt 1755, maar in dit trouwboek begon het jaar 1755 op 25 december 1754'], kinderen: [
+      { nr: 46 },
+      { naam: 'Wilhelmus van den Boogaard', ged: ['1758-03-17', 'Appeltern'], tr: [['Mechtildis van Leeuwen', '1799-04-30', 'Appeltern']] },
+      { naam: 'Hendricus van den Boogaard', ged: ['1760-04-14', 'Appeltern'] },
+      { naam: 'Hendrina van den Boogaard', ged: ['1761-08-18', 'Appeltern'] },
+      { naam: 'Everardus van den Boogaard', ged: ['1763-12-04', 'Appeltern'],
+        toelichting: 'Waarschijnlijk de Everardus die op 17 januari 1800 in Appeltern werd begraven.' },
+      { naam: 'Joanna Dorothea van den Boogaard', ged: ['1766-01-20', 'Appeltern'] },
+      { naam: 'Frances van den Boogaard', ged: ['1768-01-27', 'Appeltern'] },
+      { naam: 'Albertus van den Boogaard', ged: ['1773-06-24', 'Appeltern'] }
+    ] },
+    { man: { naam: 'Willem van Geenen' }, vrouw: 93,
+      tr: ['1780-11', 'Appeltern', 'inschrijving van 10 tot 25 november, rooms-katholiek getrouwd op 28 november'], kinderen: [] },
+    { man: 94, vrouw: 95, tr: ['1764-02-18', 'Altforst', 'rooms-katholiek getrouwd op 5 maart 1764 in Appeltern'], kinderen: [
+      { nr: 47 },
+      { naam: 'Joannes van der Heijden', ged: ['1766-09-05', 'Appeltern'] },
+      { naam: 'Arnoldus Aert van der Heijden', geb: ['1768-11-16', 'Altforst'], ged: ['1768-11-16', 'Appeltern'], ovl: ['1838-08-16', 'Megen'],
+        tr: [['Joanna Mechteld van den Kerckhoff'], ['Jacoba Breedijkx', '1819-11-04', 'Megen']] },
+      { naam: 'Hermanus van der Heijden', ged: ['1771-02-11', 'Appeltern'] },
+      { naam: 'Arnoldus van der Heijden', ged: ['1773-10-11', 'Appeltern'],
+        toelichting: 'Volgens de stamboom Van Doesburg op MyHeritage trouwde hij met Annigje van der Seis en overleed hij op 9 juli 1849 in Wilnis. De overlijdensakte noemt zijn ouders niet.' },
+      { naam: 'Aldegondis van der Heijden', ged: ['1775-12-30', 'Appeltern'] },
+      { naam: 'Henrica van der Heijden', ged: ['1777-01-17', 'Appeltern'] },
+      { naam: 'Hermanus van der Heijden', ged: ['1780-06-04', 'Appeltern'] },
+      { naam: 'Hermanus van der Heijden', ged: ['1782-09-29', 'Appeltern'] }
+    ] },
     { man: 96, vrouw: 97, tr: ['1797-04-14', 'Amsterdam'], kinderen: [{ nr: 48 }] },
     { man: 98, vrouw: 99, kinderen: [{ nr: 49 }] },
     { man: 104, vrouw: 105, kinderen: [
@@ -911,6 +1027,7 @@ window.KWARTIERSTAAT = {
     { man: 122, vrouw: 123, kinderen: [{ nr: 61 }] },
     { man: 124, vrouw: 125, kinderen: [{ nr: 62 }] },
     { man: 126, vrouw: 127, kinderen: [{ nr: 63 }] },
+    { man: 188, kinderen: [{ nr: 94 }] },
     { man: 194, vrouw: 195, kinderen: [{ nr: 97 }] }
   ],
 
@@ -983,6 +1100,7 @@ window.KWARTIERSTAAT = {
     maij: ['Maij', 'OYYV7ARYUIMJWCE3GJ3YX4PYLZ75I5Q'],
     mierlo: ['Van Mierlo', 'OYYV7NMESMHGXHH44XGRVDQOSNHKM4I'],
     smitsarts: ['Smits-Arts', 'OYYV7G4RSIXEJVVAGOHPRW7KZQX7JWA'],
+    vandoesburg: ['Van Doesburg', 'OYYV7B3NIHDPSVJISRTGXHYYXTYKPNY'],
     vankooten: ['Van Kooten', 'OYYV7A4PC5AGRAHXL446CFN7RWJYD6Q'],
     vanlaun: ['Van Laun', 'OYYV7WKLVJ56OIUBPJGSI3DLZPNFRGY'],
     wettenkaskens: ['Wetten - Kaskens', 'OYYV7GYUMXU6RTEFCOVCFGAGE7B75TY'],
@@ -1058,6 +1176,28 @@ window.KWARTIERSTAAT = {
     h1823: ['Huwelijk Runneboom (Keijzer) × Veldhuis, Wijhe 8-1-1823', 'https://www.openarchieven.nl/hco:62456E5D-A1EF-4755-9B17-E16FB601B0E9'],
     h1820: ['Huwelijk Nijland × Santkamp, Deventer 3-5-1820', 'https://www.openarchieven.nl/hco:86CED6F3-4E86-4423-99CF-B07A07FFC476'],
     h1816: ['Huwelijk Jubels × Hoogendorp, Amsterdam 11-12-1816', 'https://www.openarchieven.nl/nha:012C2768-D2A1-45F7-B510-F12B377625C2'],
+    br11: ['Bevolkingsregister Deventer, Wilhelmina van den Boogaard', 'https://www.openarchieven.nl/dev:8CF90A4D-1461-4DB0-B834-79407E3F4A74'],
+    o1863: ['Overlijden Alagonda van den Boogaard, Appeltern 5-8-1863', 'https://www.openarchieven.nl/gld:80B53098-6587-44BE-B112-BFAB88AF94C6'],
+    o1850: ['Overlijden Hermina van der Heijden, Appeltern 10-6-1850', 'https://www.openarchieven.nl/gld:23B7DE4F-3AE1-4C88-A65B-7D9311358EA9'],
+    h1819: ['Huwelijk van der Hijden × Breedijkx (zoon Arnoldus), Megen 4-11-1819', 'https://www.openarchieven.nl/bhi:78f53b1a-fd45-01f5-d715-ef3511f170de'],
+    o1812: ['Overlijden Joseph van den Bogard, Appeltern 12-8-1812', 'https://www.openarchieven.nl/gld:F8BF4874-9F5C-4746-B381-E251187D23C6'],
+    b1807: ['Overlijden Maria de Klein, Altforst 30-1-1807', 'https://www.openarchieven.nl/gld:F4D2D461-A32A-4CCD-B6E4-97AA281E1756'],
+    d1805: ['Doop Allegunda van den Bogaerd, Appeltern 20-1-1805', 'https://www.openarchieven.nl/gld:6EFBEE17-010A-400E-92CC-32BDB46CC76C'],
+    d1799: ['Doop Maria van den Boogaard (kleindochter), Appeltern 1-6-1799', 'https://www.openarchieven.nl/gld:1705C717-E610-4DEE-A318-9E0868F7147E'],
+    d1798: ['Doop Segerdina van den Boogaard (kleindochter), Appeltern 25-2-1798', 'https://www.openarchieven.nl/gld:B0E0C07D-30BE-4DD6-8594-EBDC19E93949'],
+    h1797: ['Huwelijk van den Boogaard × van der Heijden, Appeltern 7-3-1797', 'https://www.openarchieven.nl/gld:4413B215-7E07-400A-9A17-BBF43F861DAA'],
+    h1797rk: ['Huwelijk van den Boogaard × van der Heijden, r.k. kerk Appeltern 16-5-1797', 'https://www.openarchieven.nl/gld:D6942895-9CEE-4E1A-9CAF-B094FC29F295'],
+    h1780: ['Huwelijk van Geenen × van Doornick, Appeltern 10-11-1780', 'https://www.openarchieven.nl/gld:208BD27D-4042-466A-BC21-6D6DA002F44D'],
+    h1780rk: ['Huwelijk van Geenen × van Doornick, r.k. kerk Appeltern 28-11-1780', 'https://www.openarchieven.nl/gld:023302CE-6F20-432F-BC9B-B741BC693981'],
+    b1775: ['Overlijden Segebertus van den Boogaert, Appeltern 28-6-1775', 'https://www.openarchieven.nl/gld:027D1862-6B57-4A6A-BD86-931A217840C8'],
+    d1764: ['Doop Hermina van der Heijden, Appeltern 9-11-1764', 'https://www.openarchieven.nl/gld:AE009ECA-5607-42AA-9E4B-E5CB4CF8F087'],
+    h1764: ['Huwelijk van der Heijden × Aarts, Altforst 18-2-1764', 'https://www.openarchieven.nl/gld:2A5BCF3D-42F6-42C2-8880-47F90AC16809'],
+    h1764rk: ['Huwelijk van der Heijden × Aarts, r.k. kerk Appeltern 5-3-1764', 'https://www.openarchieven.nl/gld:B58A4BF8-A1EE-445F-A5DF-C2DD84C3B64A'],
+    b1762: ['Overlijden Hermannus van der Heijden, Altforst 13-7-1762 (mogelijk deze persoon)', 'https://www.openarchieven.nl/gld:69F201D3-2186-418F-8B11-576EEFFA181E'],
+    d1758: ['Doop Wilhelmus van den Boogaard (zoon), Appeltern 17-3-1758', 'https://www.openarchieven.nl/gld:01DEE09B-49ED-4DFC-8353-A940BA133762'],
+    d1756: ['Doop Josephus van den Boegaert, Appeltern 21-6-1756', 'https://www.openarchieven.nl/gld:B9B10238-69A6-47A7-B9C9-EF7F8878FF84'],
+    h1755: ['Huwelijk van den Boogaard × van Doornick, Appeltern 25-12-1754 (index: 1755)', 'https://www.openarchieven.nl/gld:63F9580A-E700-46E8-A007-064D10A6CA89'],
+    h1751: ['Huwelijk van den Boogaard × van Woesick, Appeltern 18-9-1751', 'https://www.openarchieven.nl/gld:9289BCC7-FF2C-43C9-BBCD-39E83C6EBE10'],
     o1800: ['Overlijden Johannes Jubels, Amsterdam 5-12-1800 (Spin- en Werkhuis)', 'https://www.openarchieven.nl/saa:39dc83e1-481a-407a-b28a-4d61311a39ee'],
     d1787: ['Doop Gerrit Runneboom, Raalte 6-3-1787 (r.k. doopboek, scan 5, pdf)', 'https://www.vpnd.nl/bronnen/ov/raalte/raalte_dooprk_178603-178705.pdf'],
     fs97: ['Stijntje Klijssen in de FamilySearch-stamboom', 'https://www.myheritage.nl/research/collection/familysearch-family-tree/colid-40001?itemId=13650503&action=showRecord&perm_id=T_x1v3977xj633792b_6e1377vvx3b92b27'],

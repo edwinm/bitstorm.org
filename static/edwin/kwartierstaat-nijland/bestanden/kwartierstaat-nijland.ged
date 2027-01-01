@@ -13,6 +13,7 @@
 1 DATE 1 JAN 2027
 1 FILE Exported by MyHeritage.com from Kwartierstaat Nijland in Martin Web Site on Wed, 30 Dec 2026
 1 NOTE Export van MyHeritage van 30 december 2026. Op 1 januari 2027 bijgewerkt met gegevens uit het Stadsarchief Amsterdam en met de wijzigingen in de stamboom op MyHeritage.
+2 CONT De familie van den Boogaard uit Appeltern (I500345 tot en met I500376) is op 1 januari 2027 toegevoegd en staat nog niet in de stamboom op MyHeritage.
 1 _PROJECT_GUID 6B33723DD6898401402FFE3172891A00
 1 _EXPORTED_FROM_SITE_ID 1722562062
 0 @I2@ INDI
@@ -395,6 +396,7 @@
 2 DATE 6 DEC 1898
 2 PLAC Deventer
 2 AGE 55
+1 FAMS @F500083@
 1 FAMS @F5@
 1 FAMC @F11@
 1 SOUR @S4@
@@ -403,6 +405,8 @@
 2 QUAY 0
 1 SOUR @S25@
 2 QUAY 0
+1 SOUR @S83@
+2 QUAY 2
 1 SOUR @S500032@
 2 PAGE https://www.myheritage.nl/profile-OYYV7HYR3IEZAE6DA56A4AJRN3LMYTI-1500018/wilhelmina-joosten-geboren-bogaard-van-den
 2 QUAY 3
@@ -864,12 +868,25 @@
 2 GIVN Alagonda
 2 SURN van den Boogaard
 1 SEX F
+1 CHR
+2 DATE 20 JAN 1805
+2 PLAC Appeltern
+1 DEAT Y
+2 DATE 5 AUG 1863
+2 PLAC Appeltern
+2 AGE 58
 1 OCCU arbeidster
 1 FAMS @F11@
+1 FAMC @F500075@
+1 SOUR @S62@
+2 QUAY 2
+1 SOUR @S63@
+2 QUAY 2
 1 SOUR @S4@
 2 QUAY 0
 1 SOUR @S25@
 2 QUAY 0
+1 NOTE Gedoopt als Allegunda van den Bogaerd. Een huwelijk is niet gevonden; haar overlijdensakte noemt geen man.
 1 RIN MH:I22
 1 _UID 6B33723DD4D053FBB02FFE3172891A00
 0 @I23@ INDI
@@ -9303,6 +9320,565 @@ Aangiftedatum: 25-01-1862
 1 SOUR @S52@
 2 QUAY 0
 1 RIN MH:I500344
+0 @I500345@ INDI
+1 NAME Josephus /van den Boogaard/
+2 GIVN Josephus
+2 SURN van den Boogaard
+2 NICK Joost
+1 SEX M
+1 CHR
+2 DATE 21 JUN 1756
+2 PLAC Appeltern
+1 DEAT Y
+2 DATE 12 AUG 1812
+2 PLAC Appeltern
+2 AGE 56
+1 OCCU arbeider
+1 FAMS @F500075@
+1 FAMC @F500076@
+1 SOUR @S64@
+2 QUAY 2
+1 SOUR @S65@
+2 QUAY 2
+1 SOUR @S66@
+2 QUAY 2
+1 SOUR @S67@
+2 QUAY 2
+1 SOUR @S63@
+2 QUAY 2
+1 SOUR @S89@
+2 PAGE https://www.myheritage.nl/profile-OYYV7B3NIHDPSVJISRTGXHYYXTYKPNY-9008708/josephus-van-der-boogaard
+2 QUAY 0
+1 NOTE Niet te verwarren met Joost van den Boogaard (1777-1831) uit Appeltern, zoon van Jan van den Boogaard en Agnes Jansen.
+1 RIN MH:I500345
+0 @I500346@ INDI
+1 NAME Hermina /van der Heijden/
+2 GIVN Hermina
+2 SURN van der Heijden
+1 SEX F
+1 BIRT
+2 DATE 1764
+2 PLAC Altforst
+1 CHR
+2 DATE 9 NOV 1764
+2 PLAC Appeltern
+1 DEAT Y
+2 DATE 10 JUN 1850
+2 PLAC Appeltern
+2 AGE 85
+1 OCCU arbeidster
+1 FAMS @F500075@
+1 FAMC @F500077@
+1 SOUR @S68@
+2 QUAY 2
+1 SOUR @S65@
+2 QUAY 2
+1 SOUR @S66@
+2 QUAY 2
+1 SOUR @S69@
+2 QUAY 2
+1 SOUR @S63@
+2 QUAY 2
+1 SOUR @S89@
+2 PAGE https://www.myheritage.nl/profile-OYYV7B3NIHDPSVJISRTGXHYYXTYKPNY-9008707/hermina-van-der-heijden
+2 QUAY 0
+1 RIN MH:I500346
+0 @I500347@ INDI
+1 NAME Segebertus /van den Boogaard/
+2 GIVN Segebertus
+2 SURN van den Boogaard
+1 SEX M
+1 DEAT Y
+2 DATE 28 JUN 1775
+2 PLAC Appeltern
+1 FAMS @F500078@
+1 FAMS @F500076@
+1 SOUR @S70@
+2 QUAY 2
+1 SOUR @S71@
+2 QUAY 2
+1 SOUR @S64@
+2 QUAY 2
+1 SOUR @S81@
+2 QUAY 2
+1 SOUR @S72@
+2 QUAY 2
+1 SOUR @S67@
+2 QUAY 2
+1 NOTE De akten schrijven zijn voornaam steeds anders: Segebertus, Sighbertus, Sibrandus, Sebart, Sibbert en Sigisbert.
+1 RIN MH:I500347
+0 @I500348@ INDI
+1 NAME Joanna /van Doornick/
+2 GIVN Joanna
+2 SURN van Doornick
+1 SEX F
+1 BIRT
+2 PLAC Macharen
+2 NOTE Volgens haar huwelijksinschrijving van 1780
+1 DEAT Y
+1 FAMS @F500076@
+1 FAMS @F500079@
+1 SOUR @S71@
+2 QUAY 2
+1 SOUR @S64@
+2 QUAY 2
+1 SOUR @S81@
+2 QUAY 2
+1 SOUR @S73@
+2 QUAY 2
+1 SOUR @S74@
+2 QUAY 2
+1 SOUR @S80@
+2 QUAY 2
+1 SOUR @S67@
+2 QUAY 2
+1 NOTE Heet bij de doop van haar zoon Wilhelmus in 1758 Joanna Willems; haar vader heette dus waarschijnlijk Willem. Was in 1798 getuige bij de doop van haar kleindochter Segerdina.
+1 NOTE Kwam bij haar eerste huwelijk uit Haren bij Megen. Beide inschrijvingen van haar tweede huwelijk in 1780 noemen haar weduwe van Sibbert of Segebertus van den Bogaart.
+1 RIN MH:I500348
+0 @I500349@ INDI
+1 NAME Gerardus /van der Heijden/
+2 GIVN Gerardus
+2 SURN van der Heijden
+1 SEX M
+1 BIRT
+2 DATE ABT 1737
+2 PLAC Altforst
+2 NOTE Volgens MyHeritage
+1 DEAT Y
+2 DATE 20 DEC 1816
+2 NOTE Volgens MyHeritage, geen akte gevonden
+1 FAMS @F500077@
+1 FAMC @F500082@
+1 SOUR @S75@
+2 QUAY 2
+1 SOUR @S76@
+2 QUAY 2
+1 SOUR @S68@
+2 QUAY 2
+1 SOUR @S79@
+2 QUAY 2
+1 SOUR @S78@
+2 QUAY 2
+1 SOUR @S69@
+2 QUAY 2
+1 SOUR @S89@
+2 PAGE https://www.myheritage.nl/profile-OYYV7B3NIHDPSVJISRTGXHYYXTYKPNY-9004821/gerardus-van-der-hijdenvan-der-heide
+2 QUAY 0
+1 NOTE Was in 1799 samen met zijn vrouw getuige bij de doop van hun kleindochter Maria van den Boogaard.
+1 RIN MH:I500349
+0 @I500350@ INDI
+1 NAME Maria /Aarts de Kleijn/
+2 GIVN Maria
+2 SURN Aarts de Kleijn
+1 SEX F
+1 BIRT
+2 DATE ABT 1739
+2 NOTE Volgens haar leeftijd bij overlijden
+1 DEAT Y
+2 DATE 30 JAN 1807
+2 PLAC Altforst
+2 AGE 67y
+1 FAMS @F500077@
+1 SOUR @S75@
+2 QUAY 2
+1 SOUR @S76@
+2 QUAY 2
+1 SOUR @S68@
+2 QUAY 2
+1 SOUR @S79@
+2 QUAY 2
+1 SOUR @S77@
+2 QUAY 2
+1 SOUR @S78@
+2 QUAY 2
+1 SOUR @S69@
+2 QUAY 2
+1 SOUR @S89@
+2 PAGE https://www.myheritage.nl/profile-OYYV7B3NIHDPSVJISRTGXHYYXTYKPNY-9004822/maria-aerts-de-kleijn
+2 QUAY 0
+1 NOTE De akten noemen haar Maria Aarts, Maria de Kleijn of Maria Aarts de Klein. Aarts is waarschijnlijk een vadersnaam.
+1 NOTE Kwam bij haar huwelijk in 1764 uit Linden. Het overlijdensregister van Altforst noemt haar getrouwd geweest met G. van der Heijden; zij liet vijf volwassen kinderen na.
+1 NOTE De stamboom Van Doesburg laat haar op 30 maart 1787 overlijden. Dat was een naamgenote: in 1799 was zij nog getuige bij een doop.
+1 RIN MH:I500350
+0 @I500351@ INDI
+1 NAME Hermannus /van der Heijden/
+2 GIVN Hermannus
+2 SURN van der Heijden
+1 SEX M
+1 DEAT Y
+1 FAMS @F500082@
+1 SOUR @S89@
+2 PAGE https://www.myheritage.nl/profile-OYYV7B3NIHDPSVJISRTGXHYYXTYKPNY-9011666/hermanes-van-der-heide
+2 QUAY 0
+1 SOUR @S82@
+2 QUAY 0
+1 NOTE Alleen bekend uit de stamboom Van Doesburg op MyHeritage, als Hermanes van der Heide. Mogelijk de Hermannus van der Heijden die op 13 juli 1762 in Altforst overleed.
+1 RIN MH:I500351
+0 @I500352@ INDI
+1 NAME Segerdina /van den Boogaard/
+2 GIVN Segerdina
+2 SURN van den Boogaard
+1 SEX F
+1 CHR
+2 DATE 25 FEB 1798
+2 PLAC Appeltern
+1 DEAT Y
+1 FAMC @F500075@
+1 SOUR @S80@
+2 QUAY 2
+1 RIN MH:I500352
+0 @I500353@ INDI
+1 NAME Maria /van den Boogaard/
+2 GIVN Maria
+2 SURN van den Boogaard
+1 SEX F
+1 CHR
+2 DATE 1 JUN 1799
+2 PLAC Appeltern
+1 DEAT Y
+2 DATE 6 MAR 1889
+2 PLAC Batenburg
+2 AGE 89
+1 FAMS @F500080@
+1 FAMC @F500075@
+1 SOUR @S79@
+2 QUAY 2
+1 SOUR @S86@
+2 QUAY 2
+1 SOUR @S87@
+2 QUAY 2
+1 RIN MH:I500353
+0 @I500354@ INDI
+1 NAME Sebastiana /van den Boogaard/
+2 GIVN Sebastiana
+2 SURN van den Boogaard
+1 SEX F
+1 CHR
+2 DATE 25 JAN 1801
+2 PLAC Altforst
+1 DEAT Y
+1 FAMC @F500075@
+1 SOUR @S90@
+2 PAGE https://www.openarchieven.nl/gld:78488FF8-1B0E-468B-A4F9-5D9E6010E629
+2 QUAY 2
+1 RIN MH:I500354
+0 @I500355@ INDI
+1 NAME Antonius /van den Boogaard/
+2 GIVN Antonius
+2 SURN van den Boogaard
+1 SEX M
+1 CHR
+2 DATE 6 OCT 1802
+2 PLAC Appeltern
+1 DEAT Y
+1 FAMC @F500075@
+1 SOUR @S90@
+2 PAGE https://www.openarchieven.nl/gld:8B838A12-8251-445D-9961-178A4525013A
+2 QUAY 2
+1 RIN MH:I500355
+0 @I500356@ INDI
+1 NAME Henrica /van den Boogaard/
+2 GIVN Henrica
+2 SURN van den Boogaard
+1 SEX F
+1 CHR
+2 DATE 3 JAN 1804
+2 PLAC Appeltern
+1 DEAT Y
+1 FAMC @F500075@
+1 SOUR @S90@
+2 PAGE https://www.openarchieven.nl/gld:AB7DCAE1-0C11-473F-9B28-FAD9D0964E56
+2 QUAY 2
+1 RIN MH:I500356
+0 @I500357@ INDI
+1 NAME Roelof /Roelofs/
+2 GIVN Roelof
+2 SURN Roelofs
+1 SEX M
+1 BIRT
+2 DATE 15 JUL 1798
+2 PLAC Alphen
+1 DEAT Y
+1 FAMS @F500080@
+1 SOUR @S86@
+2 QUAY 2
+1 NOTE Was weduwnaar van Maria van der Wielen.
+1 RIN MH:I500357
+0 @I500358@ INDI
+1 NAME Wilhelmus /van den Boogaard/
+2 GIVN Wilhelmus
+2 SURN van den Boogaard
+1 SEX M
+1 CHR
+2 DATE 17 MAR 1758
+2 PLAC Appeltern
+1 DEAT Y
+1 FAMS @F500081@
+1 FAMC @F500076@
+1 SOUR @S81@
+2 QUAY 2
+1 SOUR @S88@
+2 QUAY 2
+1 RIN MH:I500358
+0 @I500359@ INDI
+1 NAME Hendricus /van den Boogaard/
+2 GIVN Hendricus
+2 SURN van den Boogaard
+1 SEX M
+1 CHR
+2 DATE 14 APR 1760
+2 PLAC Appeltern
+1 DEAT Y
+1 FAMC @F500076@
+1 SOUR @S90@
+2 PAGE https://www.openarchieven.nl/gld:A6EC6680-C6AC-493E-ABE2-FFC844F31606
+2 QUAY 2
+1 RIN MH:I500359
+0 @I500360@ INDI
+1 NAME Hendrina /van den Boogaard/
+2 GIVN Hendrina
+2 SURN van den Boogaard
+1 SEX F
+1 CHR
+2 DATE 18 AUG 1761
+2 PLAC Appeltern
+1 DEAT Y
+1 FAMC @F500076@
+1 SOUR @S90@
+2 PAGE https://www.openarchieven.nl/gld:B060174E-F944-4884-BE24-0FBCA7622C64
+2 QUAY 2
+1 RIN MH:I500360
+0 @I500361@ INDI
+1 NAME Everardus /van den Boogaard/
+2 GIVN Everardus
+2 SURN van den Boogaard
+1 SEX M
+1 CHR
+2 DATE 4 DEC 1763
+2 PLAC Appeltern
+1 DEAT Y
+1 FAMC @F500076@
+1 SOUR @S90@
+2 PAGE https://www.openarchieven.nl/gld:4863F7E4-DA20-47ED-8479-2E3D40BA5887
+2 QUAY 2
+1 NOTE Waarschijnlijk de Everardus die op 17 januari 1800 in Appeltern werd begraven: https://www.openarchieven.nl/gld:703F5FC1-8B96-47A0-8A08-B219AB9D5542
+1 RIN MH:I500361
+0 @I500362@ INDI
+1 NAME Joanna Dorothea /van den Boogaard/
+2 GIVN Joanna Dorothea
+2 SURN van den Boogaard
+1 SEX F
+1 CHR
+2 DATE 20 JAN 1766
+2 PLAC Appeltern
+1 DEAT Y
+1 FAMC @F500076@
+1 SOUR @S90@
+2 PAGE https://www.openarchieven.nl/gld:03A5A4AA-1B1E-4F63-BB84-DDE73943C1CE
+2 QUAY 2
+1 RIN MH:I500362
+0 @I500363@ INDI
+1 NAME Frances /van den Boogaard/
+2 GIVN Frances
+2 SURN van den Boogaard
+1 SEX U
+1 CHR
+2 DATE 27 JAN 1768
+2 PLAC Appeltern
+1 DEAT Y
+1 FAMC @F500076@
+1 SOUR @S90@
+2 PAGE https://www.openarchieven.nl/gld:3A2A5BE2-BB94-4C31-9AEA-C2A3E472CCCE
+2 QUAY 2
+1 RIN MH:I500363
+0 @I500364@ INDI
+1 NAME Albertus /van den Boogaard/
+2 GIVN Albertus
+2 SURN van den Boogaard
+1 SEX M
+1 CHR
+2 DATE 24 JUN 1773
+2 PLAC Appeltern
+1 DEAT Y
+1 FAMC @F500076@
+1 SOUR @S90@
+2 PAGE https://www.openarchieven.nl/gld:D032F542-5F24-4CFE-98DA-14D6E1E45E78
+2 QUAY 2
+1 RIN MH:I500364
+0 @I500365@ INDI
+1 NAME Alegonda /van Woesick/
+2 GIVN Alegonda
+2 SURN van Woesick
+1 SEX F
+1 DEAT Y
+2 DATE BEF 25 DEC 1754
+1 FAMS @F500078@
+1 SOUR @S70@
+2 QUAY 2
+1 RIN MH:I500365
+0 @I500366@ INDI
+1 NAME Willem /van Geenen/
+2 GIVN Willem
+2 SURN van Geenen
+1 SEX M
+1 BIRT
+2 PLAC Appeltern
+1 DEAT Y
+1 FAMS @F500079@
+1 SOUR @S73@
+2 QUAY 2
+1 SOUR @S74@
+2 QUAY 2
+1 RIN MH:I500366
+0 @I500367@ INDI
+1 NAME Mechtildis /van Leeuwen/
+2 GIVN Mechtildis
+2 SURN van Leeuwen
+1 SEX F
+1 DEAT Y
+1 FAMS @F500081@
+1 SOUR @S88@
+2 QUAY 2
+1 RIN MH:I500367
+0 @I500368@ INDI
+1 NAME Joannes /van der Heijden/
+2 GIVN Joannes
+2 SURN van der Heijden
+1 SEX M
+1 CHR
+2 DATE 5 SEP 1766
+2 PLAC Appeltern
+1 DEAT Y
+1 FAMC @F500077@
+1 SOUR @S90@
+2 PAGE https://www.openarchieven.nl/gld:16199FC7-8E29-4D55-82D3-0BD9997B5A37
+2 QUAY 2
+1 RIN MH:I500368
+0 @I500369@ INDI
+1 NAME Arnoldus Aert /van der Heijden/
+2 GIVN Arnoldus Aert
+2 SURN van der Heijden
+1 SEX M
+1 BIRT
+2 DATE 16 NOV 1768
+2 PLAC Altforst
+1 CHR
+2 DATE 16 NOV 1768
+2 PLAC Appeltern
+1 DEAT Y
+2 DATE 16 AUG 1838
+2 PLAC Megen
+1 FAMC @F500077@
+1 SOUR @S90@
+2 PAGE https://www.openarchieven.nl/gld:A035B0AF-C711-43EE-9F6A-32A677DFB744
+2 QUAY 2
+1 SOUR @S78@
+2 QUAY 2
+1 NOTE Trouwde eerst met Joanna Mechteld van den Kerckhoff en op 4 november 1819 in Megen met Jacoba Breedijkx.
+1 RIN MH:I500369
+0 @I500370@ INDI
+1 NAME Hermanus /van der Heijden/
+2 GIVN Hermanus
+2 SURN van der Heijden
+1 SEX M
+1 CHR
+2 DATE 11 FEB 1771
+2 PLAC Appeltern
+1 DEAT Y
+1 FAMC @F500077@
+1 SOUR @S90@
+2 PAGE https://www.openarchieven.nl/gld:E7A8ED76-19A9-4F91-A925-B87824D3C960
+2 QUAY 2
+1 RIN MH:I500370
+0 @I500371@ INDI
+1 NAME Arnoldus /van der Heijden/
+2 GIVN Arnoldus
+2 SURN van der Heijden
+1 SEX M
+1 CHR
+2 DATE 11 OCT 1773
+2 PLAC Appeltern
+1 DEAT Y
+1 FAMC @F500077@
+1 SOUR @S90@
+2 PAGE https://www.openarchieven.nl/gld:0799D235-A844-4FFF-A145-17A9160F83F1
+2 QUAY 2
+1 NOTE Volgens de stamboom Van Doesburg op MyHeritage trouwde hij met Annigje van der Seis en overleed hij op 9 juli 1849 in Wilnis. De overlijdensakte noemt zijn ouders niet.
+1 RIN MH:I500371
+0 @I500372@ INDI
+1 NAME Aldegondis /van der Heijden/
+2 GIVN Aldegondis
+2 SURN van der Heijden
+1 SEX F
+1 CHR
+2 DATE 30 DEC 1775
+2 PLAC Appeltern
+1 DEAT Y
+1 FAMC @F500077@
+1 SOUR @S90@
+2 PAGE https://www.openarchieven.nl/gld:2F890D92-17E5-4691-B245-6E9E233E0FFF
+2 QUAY 2
+1 RIN MH:I500372
+0 @I500373@ INDI
+1 NAME Henrica /van der Heijden/
+2 GIVN Henrica
+2 SURN van der Heijden
+1 SEX F
+1 CHR
+2 DATE 17 JAN 1777
+2 PLAC Appeltern
+1 DEAT Y
+1 FAMC @F500077@
+1 SOUR @S90@
+2 PAGE https://www.openarchieven.nl/gld:7FB0ACCC-BFC5-4111-BB17-C802AF33C66D
+2 QUAY 2
+1 RIN MH:I500373
+0 @I500374@ INDI
+1 NAME Hermanus /van der Heijden/
+2 GIVN Hermanus
+2 SURN van der Heijden
+1 SEX M
+1 CHR
+2 DATE 4 JUN 1780
+2 PLAC Appeltern
+1 DEAT Y
+1 FAMC @F500077@
+1 SOUR @S90@
+2 PAGE https://www.openarchieven.nl/gld:F361E320-068D-40B0-821F-684094C6978B
+2 QUAY 2
+1 RIN MH:I500374
+0 @I500375@ INDI
+1 NAME Hermanus /van der Heijden/
+2 GIVN Hermanus
+2 SURN van der Heijden
+1 SEX M
+1 CHR
+2 DATE 29 SEP 1782
+2 PLAC Appeltern
+1 DEAT Y
+1 FAMC @F500077@
+1 SOUR @S90@
+2 PAGE https://www.openarchieven.nl/gld:DECEDF1A-7E31-4F28-A548-0CADAFDD48C2
+2 QUAY 2
+1 RIN MH:I500375
+0 @I500376@ INDI
+1 NAME Bernardus /van den Boogaard/
+2 GIVN Bernardus
+2 SURN van den Boogaard
+1 SEX M
+1 BIRT
+2 DATE 6 MAR 1865
+2 PLAC Deventer
+1 DEAT Y
+2 DATE 10 JUN 1865
+2 PLAC Deventer
+1 FAMC @F500083@
+1 SOUR @S84@
+2 QUAY 2
+1 SOUR @S85@
+2 QUAY 2
+1 NOTE Geboren een half jaar voor het huwelijk van zijn moeder met Bernardus Joosten. De geboorteakte noemt geen vader.
+1 RIN MH:I500376
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -10399,6 +10975,114 @@ Aangiftedatum: 25-01-1862
 1 SOUR @S52@
 2 QUAY 0
 1 RIN MH:F500074
+0 @F500075@ FAM
+1 HUSB @I500345@
+1 WIFE @I500346@
+1 CHIL @I500352@
+1 CHIL @I500353@
+1 CHIL @I500354@
+1 CHIL @I500355@
+1 CHIL @I500356@
+1 CHIL @I22@
+1 SOUR @S65@
+2 QUAY 2
+1 SOUR @S66@
+2 QUAY 2
+1 RIN MH:F500075
+1 MARR
+2 DATE 7 MAR 1797
+2 PLAC Appeltern
+2 NOTE Rooms-katholiek getrouwd op 16 mei 1797
+0 @F500076@ FAM
+1 HUSB @I500347@
+1 WIFE @I500348@
+1 CHIL @I500345@
+1 CHIL @I500358@
+1 CHIL @I500359@
+1 CHIL @I500360@
+1 CHIL @I500361@
+1 CHIL @I500362@
+1 CHIL @I500363@
+1 CHIL @I500364@
+1 SOUR @S71@
+2 QUAY 2
+1 RIN MH:F500076
+1 MARR
+2 DATE 25 DEC 1754
+2 PLAC Appeltern
+2 NOTE De index noemt 1755, maar in dit trouwboek begon het jaar 1755 op 25 december 1754
+0 @F500077@ FAM
+1 HUSB @I500349@
+1 WIFE @I500350@
+1 CHIL @I500346@
+1 CHIL @I500368@
+1 CHIL @I500369@
+1 CHIL @I500370@
+1 CHIL @I500371@
+1 CHIL @I500372@
+1 CHIL @I500373@
+1 CHIL @I500374@
+1 CHIL @I500375@
+1 SOUR @S75@
+2 QUAY 2
+1 SOUR @S76@
+2 QUAY 2
+1 RIN MH:F500077
+1 MARR
+2 DATE 18 FEB 1764
+2 PLAC Altforst
+2 NOTE Rooms-katholiek getrouwd op 5 maart 1764 in Appeltern
+0 @F500078@ FAM
+1 HUSB @I500347@
+1 WIFE @I500365@
+1 SOUR @S70@
+2 QUAY 2
+1 RIN MH:F500078
+1 MARR
+2 DATE 18 SEP 1751
+2 PLAC Appeltern
+0 @F500079@ FAM
+1 HUSB @I500366@
+1 WIFE @I500348@
+1 SOUR @S73@
+2 QUAY 2
+1 SOUR @S74@
+2 QUAY 2
+1 RIN MH:F500079
+1 MARR
+2 DATE NOV 1780
+2 PLAC Appeltern
+2 NOTE Inschrijving van 10 tot 25 november 1780, rooms-katholiek getrouwd op 28 november 1780
+0 @F500080@ FAM
+1 HUSB @I500357@
+1 WIFE @I500353@
+1 SOUR @S86@
+2 QUAY 2
+1 RIN MH:F500080
+1 MARR
+2 DATE 7 JUN 1834
+2 PLAC Appeltern
+0 @F500081@ FAM
+1 HUSB @I500358@
+1 WIFE @I500367@
+1 SOUR @S88@
+2 QUAY 2
+1 RIN MH:F500081
+1 MARR
+2 DATE 30 APR 1799
+2 PLAC Appeltern
+0 @F500082@ FAM
+1 HUSB @I500351@
+1 CHIL @I500349@
+1 SOUR @S89@
+2 QUAY 0
+1 RIN MH:F500082
+0 @F500083@ FAM
+1 WIFE @I11@
+1 CHIL @I500376@
+1 SOUR @S84@
+2 QUAY 2
+1 RIN MH:F500083
 0 @S1@ SOUR
 1 TITL Geboorte Jan Nijland, Deventer 17-6-1828
 1 PUBL https://www.openarchieven.nl/hco:EFE0366D-189E-4E39-9B9B-C50155C3B199
@@ -10612,6 +11296,92 @@ Aangiftedatum: 25-01-1862
 0 @S61@ SOUR
 1 TITL Huwelijk Runneboom (Keijzer) × Veldhuis, Wijhe 8-1-1823
 1 PUBL https://www.openarchieven.nl/hco:62456E5D-A1EF-4755-9B17-E16FB601B0E9
+0 @S62@ SOUR
+1 TITL Doop Allegunda van den Bogaerd, Appeltern 20-1-1805
+1 PUBL https://www.openarchieven.nl/gld:6EFBEE17-010A-400E-92CC-32BDB46CC76C
+0 @S63@ SOUR
+1 TITL Overlijden Alagonda van den Boogaard, Appeltern 5-8-1863
+1 PUBL https://www.openarchieven.nl/gld:80B53098-6587-44BE-B112-BFAB88AF94C6
+0 @S64@ SOUR
+1 TITL Doop Josephus van den Boegaert, Appeltern 21-6-1756
+1 PUBL https://www.openarchieven.nl/gld:B9B10238-69A6-47A7-B9C9-EF7F8878FF84
+0 @S65@ SOUR
+1 TITL Huwelijk van den Boogaard × van der Heijden, Appeltern 7-3-1797
+1 PUBL https://www.openarchieven.nl/gld:4413B215-7E07-400A-9A17-BBF43F861DAA
+0 @S66@ SOUR
+1 TITL Huwelijk van den Boogaard × van der Heijden, r.k. kerk Appeltern 16-5-1797
+1 PUBL https://www.openarchieven.nl/gld:D6942895-9CEE-4E1A-9CAF-B094FC29F295
+0 @S67@ SOUR
+1 TITL Overlijden Joseph van den Bogard, Appeltern 12-8-1812
+1 PUBL https://www.openarchieven.nl/gld:F8BF4874-9F5C-4746-B381-E251187D23C6
+0 @S68@ SOUR
+1 TITL Doop Hermina van der Heijden, Appeltern 9-11-1764
+1 PUBL https://www.openarchieven.nl/gld:AE009ECA-5607-42AA-9E4B-E5CB4CF8F087
+0 @S69@ SOUR
+1 TITL Overlijden Hermina van der Heijden, Appeltern 10-6-1850
+1 PUBL https://www.openarchieven.nl/gld:23B7DE4F-3AE1-4C88-A65B-7D9311358EA9
+0 @S70@ SOUR
+1 TITL Huwelijk van den Boogaard × van Woesick, Appeltern 18-9-1751
+1 PUBL https://www.openarchieven.nl/gld:9289BCC7-FF2C-43C9-BBCD-39E83C6EBE10
+0 @S71@ SOUR
+1 TITL Huwelijk van den Boogaard × van Doornick, Appeltern 25-12-1754 (index: 1755)
+1 PUBL https://www.openarchieven.nl/gld:63F9580A-E700-46E8-A007-064D10A6CA89
+0 @S72@ SOUR
+1 TITL Overlijden Segebertus van den Boogaert, Appeltern 28-6-1775
+1 PUBL https://www.openarchieven.nl/gld:027D1862-6B57-4A6A-BD86-931A217840C8
+0 @S73@ SOUR
+1 TITL Huwelijk van Geenen × van Doornick, Appeltern 10-11-1780
+1 PUBL https://www.openarchieven.nl/gld:208BD27D-4042-466A-BC21-6D6DA002F44D
+0 @S74@ SOUR
+1 TITL Huwelijk van Geenen × van Doornick, r.k. kerk Appeltern 28-11-1780
+1 PUBL https://www.openarchieven.nl/gld:023302CE-6F20-432F-BC9B-B741BC693981
+0 @S75@ SOUR
+1 TITL Huwelijk van der Heijden × Aarts, Altforst 18-2-1764
+1 PUBL https://www.openarchieven.nl/gld:2A5BCF3D-42F6-42C2-8880-47F90AC16809
+0 @S76@ SOUR
+1 TITL Huwelijk van der Heijden × Aarts, r.k. kerk Appeltern 5-3-1764
+1 PUBL https://www.openarchieven.nl/gld:B58A4BF8-A1EE-445F-A5DF-C2DD84C3B64A
+0 @S77@ SOUR
+1 TITL Overlijden Maria de Klein, Altforst 30-1-1807
+1 PUBL https://www.openarchieven.nl/gld:F4D2D461-A32A-4CCD-B6E4-97AA281E1756
+0 @S78@ SOUR
+1 TITL Huwelijk van der Hijden × Breedijkx, Megen 4-11-1819
+1 PUBL https://www.openarchieven.nl/bhi:78f53b1a-fd45-01f5-d715-ef3511f170de
+0 @S79@ SOUR
+1 TITL Doop Maria van den Boogaard, Appeltern 1-6-1799
+1 PUBL https://www.openarchieven.nl/gld:1705C717-E610-4DEE-A318-9E0868F7147E
+0 @S80@ SOUR
+1 TITL Doop Segerdina van den Boogaard, Appeltern 25-2-1798
+1 PUBL https://www.openarchieven.nl/gld:B0E0C07D-30BE-4DD6-8594-EBDC19E93949
+0 @S81@ SOUR
+1 TITL Doop Wilhelmus van den Boogaard, Appeltern 17-3-1758
+1 PUBL https://www.openarchieven.nl/gld:01DEE09B-49ED-4DFC-8353-A940BA133762
+0 @S82@ SOUR
+1 TITL Overlijden Hermannus van der Heijden, Altforst 13-7-1762
+1 PUBL https://www.openarchieven.nl/gld:69F201D3-2186-418F-8B11-576EEFFA181E
+0 @S83@ SOUR
+1 TITL Bevolkingsregister Deventer, Wilhelmina van den Boogaard
+1 PUBL https://www.openarchieven.nl/dev:8CF90A4D-1461-4DB0-B834-79407E3F4A74
+0 @S84@ SOUR
+1 TITL Geboorte Bernardus van den Boogaard, Deventer 6-3-1865
+1 PUBL https://www.openarchieven.nl/hco:BEECC229-C610-45E7-80F3-8ABC3D5F869B
+0 @S85@ SOUR
+1 TITL Overlijden Bernardus van den Boogaard, Deventer 10-6-1865
+1 PUBL https://www.openarchieven.nl/hco:AC05E867-8147-4A8F-A76A-B8FCBE311FB3
+0 @S86@ SOUR
+1 TITL Huwelijk Roelofs × van den Boogaard, Appeltern 7-6-1834
+1 PUBL https://www.openarchieven.nl/gld:1C829152-502B-4CFE-9ECE-EA9DE7159D31
+0 @S87@ SOUR
+1 TITL Overlijden Maria van den Boogaard, Batenburg 6-3-1889
+1 PUBL https://www.openarchieven.nl/gld:552DA6D0-98D6-4674-9C6E-70A32BC42780
+0 @S88@ SOUR
+1 TITL Huwelijk van den Boogaard × van Leeuwen, Appeltern 30-4-1799
+1 PUBL https://www.openarchieven.nl/gld:49FFFACB-AFD1-4EAF-B588-61BFE08CB612
+0 @S89@ SOUR
+1 TITL Stamboom Van Doesburg op MyHeritage
+1 PUBL https://www.myheritage.nl/profile-OYYV7B3NIHDPSVJISRTGXHYYXTYKPNY-9008707/hermina-van-der-heijden
+0 @S90@ SOUR
+1 TITL Doopboeken van Appeltern en Altforst (Gelders Archief, toegang 0176), index op Open Archieven
 0 @S500001@ SOUR
 1 _UPD 29 DEC 2026 02:55:38 GMT -0600 
 1 AUTH aukje de vries
