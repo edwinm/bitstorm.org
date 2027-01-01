@@ -86,6 +86,12 @@
 
   const persoonslink = (nr, tekst = weergavenaam(nr), extra = {}) => el('a', { href: `#nr-${nr}`, ...extra }, tekst);
 
+  /** '1 document' of '3 documenten'; leeg als er geen scan is. */
+  function documenttelling(nr) {
+    const aantal = personen[nr].documenten?.length;
+    return aantal ? `${aantal} ${aantal > 1 ? 'documenten' : 'document'}` : '';
+  }
+
   /* ---------- Diagram ---------- */
 
   const SVG = 'http://www.w3.org/2000/svg';
@@ -190,6 +196,32 @@
     return [{ tekst: boven, klasse: 'voornaam' }, { tekst: onder, klasse: 'naam' }, jaren];
   }
 
+  // Hetzelfde icoon als --icoon-tekst in iconen.css ('file-text' van Lucide; de licentie staat daar).
+  const DOCUMENTICOON = ['M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z',
+    'M14 2v5a1 1 0 0 0 1 1h5', 'M10 9H8', 'M16 13H8', 'M16 17H8'];
+
+  /** Houdt achter de laatste regel van een vak een lege plek vrij (een em-spatie) voor het documenticoon. */
+  function reserveerIcoon(vak) {
+    const regel = [...vak.querySelectorAll('text')].at(-1);
+    regel.classList.add('met-icoon');
+    regel.dataset.ruimte = Number(regel.dataset.ruimte) + 6; // het icoon heeft zelf al een lege rand
+    (regel.querySelector('textPath') ?? regel).append('\u00a0\u2003');
+  }
+
+  /** Tekent de iconen op de vrijgehouden plekken. Zo draaien ze mee met de tekst, ook op een boog. */
+  function tekenIconen() {
+    for (const regel of svg.querySelectorAll('.met-icoon')) {
+      const plek = regel.getNumberOfChars() - 1;
+      const begin = regel.getStartPositionOfChar(plek), eind = regel.getEndPositionOfChar(plek);
+      const maat = parseFloat(getComputedStyle(regel).fontSize);
+      regel.after(svgEl('use', {
+        href: '#icoon-document', class: 'vak__icoon', x: -maat / 2, y: -0.85 * maat, width: maat, height: maat,
+        transform: `${regel.getAttribute('transform') ?? ''} translate(${(begin.x + eind.x) / 2} ${(begin.y + eind.y) / 2})`
+          + ` rotate(${regel.getRotationOfChar(plek)})`
+      }));
+    }
+  }
+
   const vakken = new Map();
   let svg, accenten, focusrand;
 
@@ -199,7 +231,7 @@
       role: 'tree', 'aria-label': 'Kwartierstaat van de kinderen van Herman Nijland en Bertha Jubels'
     });
     const onbekend = svgEl('g', { 'aria-hidden': 'true' });
-    svg.append(onbekend);
+    svg.append(svgEl('symbol', { id: 'icoon-document', viewBox: '0 0 24 24' }, ...DOCUMENTICOON.map(d => svgEl('path', { d }))), onbekend);
 
     // Onbekende voorouders: alleen tot en met de laatste volledige ring.
     for (let nr = 2; nr < 64; nr++) {
@@ -217,9 +249,10 @@
         class: `vak tak-${tak(nr)} gen-${generatie(nr)}`, role: 'treeitem', id: `vak-${nr}`, 'data-nr': nr,
         tabindex: nr === 1 ? 0 : -1, 'aria-selected': 'false', 'aria-level': generatie(nr),
         'aria-posinset': inRing.indexOf(nr) + 1, 'aria-setsize': inRing.length,
-        'aria-label': [zichtbaar, !zichtbaar.includes(weergavenaam(nr)) && weergavenaam(nr), nr > 1 && verwantschap(nr)]
+        'aria-label': [zichtbaar, !zichtbaar.includes(weergavenaam(nr)) && weergavenaam(nr), nr > 1 && verwantschap(nr), documenttelling(nr)]
           .filter(Boolean).join(', ')
       }, svgEl('path', { class: 'vak__vlak', d: vakPad(nr) }), vakTekst(nr, regels));
+      if (personen[nr].documenten) reserveerIcoon(vak);
       vakken.set(nr, vak);
       svg.append(vak);
     }
@@ -237,6 +270,7 @@
         tekst.style.fontSize = `${(nu * ruimte / lengte).toFixed(2)}px`;
       }
     }
+    tekenIconen();
 
     svg.addEventListener('click', e => {
       const vak = e.target.closest('.vak');
@@ -373,10 +407,12 @@
         && el('p', { class: 'telling' }, `${bekend.length} van de ${totaal} zijn bekend.`);
       const lijst = el('ul', { class: 'rijen', 'aria-labelledby': `generatie-${gen}` }, bekend.map(nr => {
         const p = personen[nr];
+        const documenten = documenttelling(nr);
         const plaatsen = [...new Set([p.geb?.[1] ?? p.ged?.[1], p.ovl?.[1]].filter(Boolean))].join(' – ');
         return el('li', { class: `rij tak-${tak(nr)}`, 'data-nr': nr },
           el('span', { class: 'rij__nr' }, el('span', { class: 'verborgen' }, 'Nummer '), String(nr)),
-          persoonslink(nr, weergavenaam(nr), { class: 'rij__naam' }),
+          el('span', { class: 'rij__naam' }, persoonslink(nr), documenten
+            && el('span', { class: 'rij__document', role: 'img', 'aria-label': documenten, title: documenten })),
           el('span', { class: 'rij__jaren' }, levensjaren(p)),
           el('span', { class: 'rij__plaats' }, plaatsen || p.woonde?.[0]),
           el('span', { class: 'rij__beroep' }, p.beroep));

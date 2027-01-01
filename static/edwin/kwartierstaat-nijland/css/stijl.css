@@ -160,6 +160,8 @@ main:focus { outline: none; }
 .vak__tekst { fill: var(--tekst); text-anchor: middle; pointer-events: none; }
 .vak__tekst .naam { font-weight: 700; }
 .vak__tekst .naam--groot { font-size: 24px; }
+.met-icoon { white-space: pre; } /* de lege plek voor het icoon aan het eind van de regel moet blijven */
+.vak__icoon { fill: none; stroke: var(--tekst); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 
 .vak:hover:not([aria-selected="true"], .vak--treffer) .vak__vlak { fill: color-mix(in srgb, var(--kleur) 86%, var(--nacht)); }
 .vak.gen-1:hover:not([aria-selected="true"]) .vak__vlak { fill: var(--vlak); }
@@ -383,6 +385,9 @@ main:focus { outline: none; }
   .vak--treffer .vak__tekst { fill: MarkText; }
   .vak[aria-selected="true"] .vak__vlak { fill: Highlight; }
   .vak[aria-selected="true"] .vak__tekst { fill: HighlightText; }
+  .vak__icoon { stroke: CanvasText; }
+  .vak--treffer .vak__icoon { stroke: MarkText; }
+  .vak[aria-selected="true"] .vak__icoon { stroke: HighlightText; }
   .accent-lijn { stroke: CanvasText; }
   .focusrand__binnen { stroke: Highlight; }
   .legenda li::before { forced-color-adjust: none; }

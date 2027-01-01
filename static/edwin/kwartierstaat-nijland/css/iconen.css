@@ -81,7 +81,8 @@
 #lade-sluiten, #lichtbak-sluiten { --icoon: var(--icoon-sluiten); }
 .vergroot__label, #lichtbak-zoom { --icoon: var(--icoon-groter); }
 .lichtbak--groot #lichtbak-zoom { --icoon: var(--icoon-kleiner); }
-.persoon figure .knop, #lichtbak-weergave { --icoon: var(--icoon-tekst); }
+/* In het diagram tekent kwartierstaat.js ditzelfde icoon, als deel van de SVG. */
+.persoon figure .knop, #lichtbak-weergave, .rij__document, .legenda__document { --icoon: var(--icoon-tekst); }
 .lichtbak--tekst #lichtbak-weergave { --icoon: var(--icoon-scan); }
 
 /* ---------- Tekenen ----------
@@ -90,7 +91,7 @@
 
 .kop__menu a::before, .zoeken__veld::before, .zoom button::before, .lade__balk .knop::before,
 .lichtbak__balk .knop::before, .vergroot__label::before, .persoon figure .knop::before,
-.extern::after, .download::after {
+.legenda .legenda__document::before, .extern::after, .download::after, .rij__document::after {
   content: ""; display: inline-block; flex: none; width: 1.2em; height: 1.2em;
   vertical-align: -.25em; vertical-align: calc(.5cap - .6em - .02em);
   background: currentColor; mask: var(--icoon) no-repeat center / contain;
@@ -103,7 +104,7 @@
   .zoom .zoom__tekst::before { display: none; }
 }
 /* Achter een link is het icoon een vaste spatie, geen blokje; zo komt het nooit alleen op een nieuwe regel. */
-.extern::after, .download::after {
+.extern::after, .download::after, .rij__document::after {
   content: "\a0"; content: "\a0" / ""; display: inline; padding-left: 1em; vertical-align: baseline;
   mask: var(--icoon) no-repeat right center / .95em;
 }
@@ -111,7 +112,7 @@
 /* Bij hoog contrast volgt een masker de tekstkleur niet vanzelf. */
 @media (forced-colors: active) {
   .kop__menu a::before, .extern::after, .download::after { background: LinkText; }
-  .zoeken__veld::before, .vergroot__label::before { background: CanvasText; }
+  .zoeken__veld::before, .vergroot__label::before, .rij__document::after, .legenda .legenda__document::before { background: CanvasText; }
   .zoom button::before, .lade__balk .knop::before, .lichtbak__balk .knop::before, .persoon figure .knop::before { background: ButtonText; }
 }
 
