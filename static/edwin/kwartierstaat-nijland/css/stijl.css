@@ -152,7 +152,7 @@ main:focus { outline: none; }
 .vak:focus-visible { outline: none; box-shadow: none; }
 .vak.gen-4 { --kleur: var(--t2); --tekst: var(--inkt); }
 .vak:is(.gen-5, .gen-7, .gen-8) { --kleur: var(--t3); --tekst: var(--inkt); }
-.vak.gen-6 { --kleur: var(--t4); --tekst: var(--inkt); }
+.vak:is(.gen-6, .gen-9) { --kleur: var(--t4); --tekst: var(--inkt); }
 .vak.gen-1 { --kleur: #fff; --tekst: var(--blauw); }
 
 .vak__vlak { fill: var(--kleur); stroke: #fff; stroke-width: 2.5; }

@@ -39,7 +39,7 @@ window.KWARTIERSTAAT = {
         'Staat in het Amsterdamse register ‘Tewerkgestelden ’40-’45’ (1944): hij werd in de oorlog tewerkgesteld. Stadsarchief Amsterdam, archief 5236, deel 1347.',
         'De sterfdatum komt van de persoonskaart van Bertha: het huwelijk werd op 25 september 1984 in Amstelveen ontbonden door overlijden.'
       ],
-      documenten: ['nijland', 'plijter'],
+      documenten: ['huwelijk1934', 'nijland', 'plijter'],
       bronnen: ['gkn', 'gkp', 'h1934', 'kr', 'h1928', 'pk'],
       stambomen: [['maij', '1500016/hermanus-johannus-nijland']]
     },
@@ -55,7 +55,7 @@ window.KWARTIERSTAAT = {
         'Ging op 25 januari 1932, 21 jaar oud, het huis uit en kreeg een eigen gezinskaart. Ze woonde in bij anderen, op Nieuwe Leliestraat 58, Hasebroekstraat 51 en P.C. Hooftstraat 51. In september 1933 kwam ze terug bij haar ouders. In mei 1934 trouwde ze.',
         'Haar persoonskaart loopt tot 7 maart 1986 (Berthold Brechtstraat) en vermeldt geen sterfdatum.'
       ],
-      documenten: ['nijland', 'bertha', 'jubels'],
+      documenten: ['huwelijk1934', 'nijland', 'bertha', 'jubels'],
       bronnen: ['gkn', 'gkb', 'gkj', 'h1934', 'kr', 'pk']
     },
 
@@ -106,7 +106,7 @@ window.KWARTIERSTAAT = {
           'De ANDB ontstond in 1894 na een grote staking, met onder anderen Henri Polak en Jan van Zutphen als oprichters. In 1911 voerde de bond als eerste vakbond in Europa de achturendag in. Berlage ontwierp het bondsgebouw, ‘De Burcht’. Johannes was geen bekende man, maar wel lid van een beweging die veel heeft betekend.'
         ]
       },
-      documenten: ['jubels', 'ledenkaart1', 'ledenkaart2'],
+      documenten: ['huwelijk1904', 'jubels', 'ledenkaart1', 'ledenkaart2'],
       bronnen: ['h1904', 'h1934', 'gkj', 'gkj54', 'ak6', 'andb1', 'andb2', 'andbgesch', 'andbburcht'],
       stambomen: [
         ['leeuwerik', '1501109/johannus-jacobus-jubels'],
@@ -124,7 +124,7 @@ window.KWARTIERSTAAT = {
         'Hertrouwde drie jaar na de dood van Johannes, 77 jaar oud.',
         'Haar archiefkaart eindigt met het vertrek naar Blaricum in 1969. Waar en wanneer zij overleed, is nog niet gevonden.'
       ],
-      documenten: ['jubels', 'jurgens1847'],
+      documenten: ['huwelijk1904', 'jubels', 'jurgens1847'],
       bronnen: ['h1904', 'gkj', 'gkl', 'ak7']
     },
 
@@ -177,7 +177,7 @@ window.KWARTIERSTAAT = {
         'Zijn gezinskaart telt ruim twintig verhuizingen in zestien jaar, van oktober 1893 tot oktober 1909. Het gezin woonde steeds in de Jordaan, Oud-West en omgeving.',
         'Van de elf kinderen overleden er zeven voor hun vierde verjaardag.'
       ],
-      documenten: ['jubels1854'],
+      documenten: ['huwelijk1879', 'jubels1854'],
       bronnen: ['h1879', 'h1904', 'gkj54', 'br24', 'br12a', 'br12b', 'br12c', 'br12d'],
       stambomen: [['leeuwerik', '1500882/johannes-jacobus-jubels']]
     },
@@ -185,7 +185,7 @@ window.KWARTIERSTAAT = {
       voornamen: 'Maria Susanna', achternaam: 'Beekman',
       geb: ['1855-08-14', 'Amsterdam'], ovl: ['1924-06-22'],
       beroep: 'dienstbode',
-      documenten: ['jubels1854'],
+      documenten: ['huwelijk1879', 'jubels1854'],
       bronnen: ['h1879', 'h1904', 'gkj54', 'br26'],
       stambomen: [['beekman', '1500673/maria-susanna-beekman']]
     },
@@ -199,7 +199,7 @@ window.KWARTIERSTAAT = {
         'Werd op 8 december 1931 in Amsterdam begraven.',
         'Het gezin heeft twee gezinskaarten. Op de tweede staan familieleden die vanaf 1907 inwoonden.'
       ],
-      documenten: ['jurgens1847', 'jurgens1847b'],
+      documenten: ['huwelijk1873', 'jurgens1847', 'jurgens1847b'],
       bronnen: ['h1873', 'h1904', 'gkl'],
       stambomen: [['beekman', '1500838/leendert-jurgens-jurggens']]
     },
@@ -218,7 +218,7 @@ window.KWARTIERSTAAT = {
           'Haar vader trouwde in mei 1854 met Geertruij Kijser. Een paar weken later, in juni, kwam Sophia bij hen in huis. Daar groeide ze op, met twee halfbroers en twee halfzussen.'
         ]
       },
-      documenten: ['jurgens1847', 'jurgens1847b'],
+      documenten: ['huwelijk1873', 'jurgens1847', 'jurgens1847b'],
       bronnen: ['h1873', 'o1934', 'gkl', 'br15a', 'br15b', 'br62', 'br30a'],
       stambomen: [['beekman', '1500839/sophia-wilhelmina-van-der-nolden']]
     },
@@ -316,6 +316,7 @@ window.KWARTIERSTAAT = {
       bijzonderheden: [
         'Kwam na het overlijden van zijn moeder op 22 augustus 1840 in het weeshuis in Amsterdam, zestien jaar oud. Zijn vader was al in 1829 overleden.'
       ],
+      documenten: ['huwelijk1847'],
       bronnen: ['h1847', 'h1879', 'br24'],
       stambomen: [
         ['leeuwerik', '1500013/willem-jubels'],
@@ -328,6 +329,7 @@ window.KWARTIERSTAAT = {
       geb: ['1821-03-23', 'Amsterdam'],
       ovl: ['1877-12-09', 'Amsterdam', 'volgens MyHeritage, geen akte gevonden'],
       bijzonderheden: ['Het bevolkingsregister van 1853-1863 noemt 28 maart 1822 als geboortedatum.'],
+      documenten: ['huwelijk1847'],
       bronnen: ['h1847', 'h1879', 'br24'],
       stambomen: [
         ['leeuwerik', '1500014/adriana-maria-jubels'],
@@ -340,6 +342,7 @@ window.KWARTIERSTAAT = {
       beroep: 'koperslager, blikslager',
       woonde: ['Anjelierstraat 508, Amsterdam (tussen 1853 en 1863)'],
       bijzonderheden: ['In dezelfde registerperiode woonde het gezin van Willem Jubels en Adriana Maria Kok op Anjelierstraat 506. Hun zoon Johannes Jacobus trouwde in 1879 met zijn dochter Maria Susanna.'],
+      documenten: ['huwelijk1853'],
       bronnen: ['h1853', 'h1879', 'br26', 'br24'],
       stambomen: [
         ['beekman', '1500637/dirk-beekman'],
@@ -351,6 +354,7 @@ window.KWARTIERSTAAT = {
       geb: ['1830-02-22', 'Amsterdam'],
       ovl: ['1866-06-28', 'Amsterdam', 'volgens MyHeritage, geen akte gevonden'],
       woonde: ['Anjelierstraat 508, Amsterdam (tussen 1853 en 1863)'],
+      documenten: ['huwelijk1853'],
       bronnen: ['h1853', 'h1879', 'br26'],
       stambomen: [['beekman', '1500672/susanna-maria-visser']]
     },
@@ -360,6 +364,7 @@ window.KWARTIERSTAAT = {
       ovl: ['1896-06-27', 'Amsterdam', 'volgens MyHeritage, geen akte gevonden'],
       beroep: 'touwslager, later kruier',
       bijzonderheden: ['Was in militaire dienst van 1 mei 1822 tot 10 maart 1827.'],
+      documenten: ['huwelijk1840'],
       bronnen: ['h1840', 'h1873'],
       stambomen: [
         ['wettenkaskens', '2511982/johannes-jurgens'],
@@ -371,6 +376,7 @@ window.KWARTIERSTAAT = {
       geb: ['1806-04-24', 'Sloterdijk'],
       ovl: ['1860-05-18', 'Amsterdam', 'volgens MyHeritage, geen akte gevonden'],
       beroep: 'wasvrouw',
+      documenten: ['huwelijk1840'],
       bronnen: ['h1840', 'h1873'],
       stambomen: [
         ['wettenkaskens', '2511983/anna-margaretha-dresselhuis-dresselhuys-jurgens'],
@@ -499,6 +505,7 @@ window.KWARTIERSTAAT = {
       ovl: ['1829-08-03', 'Amsterdam', 'volgens MyHeritage, geen akte gevonden'],
       beroep: 'schoenmaker, later schoenmakersknecht', beroepElders: 'schoenlapper',
       woonde: ['Tuinstraat 146, Amsterdam (1816)'],
+      documenten: ['huwelijk1816'],
       bronnen: ['h1816', 'h1847', 'mh2']
     },
     49: {
@@ -506,8 +513,10 @@ window.KWARTIERSTAAT = {
       vaktekst: ['Pieternella Chr.', 'Hoogendorp'],
       geb: ['ca. 1793', 'Amsterdam'],
       bijzonderheden: [
-        'De huwelijksakte van 1816 schrijft Pieternella Christina Hoogendorp. Eerder stond zij op MyHeritage als Petronella Christina Hogendorp.'
+        'De huwelijksakte van 1816 schrijft Pieternella Christina Hoogendorp. Eerder stond zij op MyHeritage als Petronella Christina Hogendorp.',
+        'Ze verklaarde bij haar huwelijk dat ze niet kon schrijven.'
       ],
+      documenten: ['huwelijk1816'],
       bronnen: ['h1816', 'h1847']
     },
     50: {
@@ -527,9 +536,13 @@ window.KWARTIERSTAAT = {
     },
     52: {
       voornamen: 'Jan Theodorus', achternaam: 'Beekman',
-      geb: ['1795-06-05', 'Amsterdam'], ged: ['1795-07-03', 'Amsterdam'],
-      beroep: 'metselaar; later sigarenmaker en zilversmidsknecht', beroepElders: 'sjouwerman',
-      bijzonderheden: ['Rooms-katholiek gedoopt. Getuigen waren Jan Hermanus Brans en Alida Munk.'],
+      geb: ['1795-06-05', 'Amsterdam'], ged: ['1795-07-03', 'De Posthoorn, Amsterdam'],
+      beroep: 'zilversmidsknecht (1824); metselaar (1853); sigarenmaker', beroepElders: 'sjouwerman',
+      bijzonderheden: [
+        'Rooms-katholiek gedoopt. Getuigen waren Jan Hermanus Brans en Alida Munk.',
+        'Verklaarde in 1824, en opnieuw bij het huwelijk van zijn zoon Dirk in 1853, dat hij niet kon schrijven.'
+      ],
+      documenten: ['huwelijk1824'],
       bronnen: ['h1824', 'h1853', 'mh2'],
       stambomen: [
         ['beekman', '1500594/jan-theodorus-beekman'],
@@ -541,7 +554,9 @@ window.KWARTIERSTAAT = {
       geb: ['1799-12-14', 'Amsterdam'], ged: ['1799-12-15', 'Noorderkerk, Amsterdam'],
       ovl: ['1853-10-21', 'Amsterdam'],
       beroep: 'werkster',
-      bronnen: ['h1853', 'mh2'],
+      bijzonderheden: ['Verklaarde bij haar huwelijk dat ze niet kon schrijven.'],
+      documenten: ['huwelijk1824'],
+      bronnen: ['h1824', 'h1853', 'mh2'],
       stambomen: [
         ['beekman', '1500635/jannetje-swart'],
         ['vanlaun', '1500039/jannetje-beekman']
@@ -557,12 +572,14 @@ window.KWARTIERSTAAT = {
       voornamen: 'Jakop Filiep', achternaam: 'van der Nolden', ook: 'Jakop Fieliep van der Nolden',
       geb: ['ca. 1795', 'Doesburg', 'afgeleid uit de huwelijksakte'], ovl: ['vóór 1854'],
       beroep: 'opperman',
+      documenten: ['huwelijk1826'],
       bronnen: ['h1826', 'h1854']
     },
     61: {
       voornamen: 'Grietje', achternaam: 'Dekker',
-      geb: ['1794-06-04', 'Amsterdam'], ged: ['1794-07-04', null, 'volgens de huwelijksakte'],
+      geb: ['1794-06-04', 'Amsterdam'], ged: ['1794-07-04', 'Westerkerk, Amsterdam', 'volgens de huwelijksakte'],
       beroep: 'werkster, later winkelierster',
+      documenten: ['huwelijk1826'],
       bronnen: ['h1826', 'h1854', 'br15b']
     },
     62: {
@@ -575,6 +592,7 @@ window.KWARTIERSTAAT = {
         'Kwam uit een boerenfamilie in het vorstendom Lippe. Veel Duitsers werkten in de negentiende eeuw in de suikerraffinaderijen van Amsterdam.',
         'Trouwde drie keer. Na de dood van Geertruij Haselaar hertrouwde hij in 1854 en nog eens in 1857.'
       ],
+      documenten: ['huwelijk1829'],
       bronnen: ['h1829', 'br15a', 'br62', 'h1854t', 'h1857', 'h1860']
     },
     63: {
@@ -582,6 +600,7 @@ window.KWARTIERSTAAT = {
       geb: ['1801-08-04', 'Oud-Loosdrecht'], ovl: ['1853-11', 'Amsterdam'],
       beroep: 'dienstbode',
       woonde: ['Rozengracht, Amsterdam'],
+      documenten: ['huwelijk1829'],
       bronnen: ['h1829', 'br15a', 'br62']
     },
 
@@ -595,15 +614,19 @@ window.KWARTIERSTAAT = {
       bronnen: ['h1751', 'h1755', 'd1756', 'd1758', 'b1775', 'o1812']
     },
     93: {
-      voornamen: 'Joanna', achternaam: 'van Doornick', ook: 'Jenneke van Doornick, Joanna Willems',
-      geb: [null, 'Macharen', 'volgens haar huwelijksinschrijving van 1780'],
-      woonde: ['Haren bij Megen (voor haar eerste huwelijk)', 'Appeltern'],
+      voornamen: 'Joanna', achternaam: 'van Doornick', ook: 'Jenneke van Doornick, Jeanne van Doornik, Joanna Willems, Joanna Fransen',
+      geb: ['ca. 1730', 'Haren', 'gedoopt in 1729 of 1732'],
+      ovl: ['1813-06-06', 'Megen', '86 jaar volgens de akte'],
+      woonde: ['Haren bij Megen (voor haar eerste huwelijk)', 'Appeltern', 'Megen (bij haar zoon Willem)'],
       bijzonderheden: [
-        'Heet bij de doop van haar zoon Wilhelmus in 1758 Joanna Willems. Haar vader heette dus waarschijnlijk Willem.',
-        'Hertrouwde in november 1780 in Appeltern met Willem van Geenen. Beide inschrijvingen noemen haar weduwe van Sibbert of Segebertus van den Bogaart.',
+        'Haar ouders lieten in Haren twee dochters Joanna dopen: op 18 augustus 1729 en op 6 september 1732. Het is niet zeker welke van de twee zij is. De 86 jaar in haar overlijdensakte klopt met geen van beide.',
+        'Haar overlijdensakte noemt Haren als geboorteplaats, haar huwelijksinschrijving van 1780 Macharen.',
+        'Hertrouwde in november 1780 in Appeltern met Willem van Geenen. Beide inschrijvingen noemen haar weduwe van Sibbert of Segebertus van den Bogaart. In 1813 was zij ook van Willem weduwe.',
         'Was in 1798 getuige bij de doop van haar kleindochter Segerdina.'
       ],
-      bronnen: ['h1755', 'd1756', 'd1758', 'h1780', 'h1780rk', 'd1798', 'o1812']
+      documenten: ['overleden1813'],
+      bronnen: ['o1813', 'd1732', 'd1729', 'h1755', 'd1756', 'd1758', 'h1780', 'h1780rk', 'd1798', 'o1812', 'h1815'],
+      stambomen: [['put', '1509452/joanna-willems-van-doernick-born-van-doornik']]
     },
     94: {
       voornamen: 'Gerardus', achternaam: 'van der Heijden', ook: 'Gradus van der Heijden, Gerardus van der Hijden',
@@ -647,7 +670,12 @@ window.KWARTIERSTAAT = {
       bronnen: ['h1824', 'mh2']
     },
     105: { voornamen: 'Anna Margaretha', achternaam: 'Brans', bronnen: ['h1824', 'mh2'] },
-    106: { voornamen: 'Casper', achternaam: 'Swart', beroep: 'turfdrager', bronnen: ['h1824', 'mh2'] },
+    106: {
+      voornamen: 'Casper', achternaam: 'Swart',
+      beroep: 'turfdrager',
+      bijzonderheden: ['Was getuige bij het huwelijk van zijn dochter Jannetje in 1824, 47 jaar oud, en bij dat van zijn kleinzoon Dirk Beekman in 1853, 75 jaar oud. Hij tekende beide keren zelf. Volgens deze leeftijden is hij rond 1777 geboren.'],
+      bronnen: ['h1824', 'h1853', 'mh2']
+    },
     107: {
       voornamen: 'Jacoba', achternaam: 'Boekstue', ook: 'Jacoba Boekstal',
       bijzonderheden: ['De huwelijksakte van 1824 schrijft Boekstue. Eerder stond zij op MyHeritage als Boekstal.'],
@@ -663,6 +691,33 @@ window.KWARTIERSTAAT = {
     127: { voornamen: 'Wijntje', achternaam: 'Pos', bronnen: ['h1829'] },
 
     /* Generatie VIII: oudovergrootouders */
+    186: {
+      voornamen: 'Willem', achternaam: 'van Doornik', ook: 'Willem of Wilhelmus Fransen',
+      ged: ['1705-02-01', 'Berghem', 'waarschijnlijk'],
+      ovl: ['vóór 6 juni 1813'],
+      woonde: ['Berghem (voor zijn huwelijk)', 'Haren bij Megen'],
+      bijzonderheden: [
+        'De overlijdensakte van zijn dochter Joanna uit 1813 noemt hem Guillaume van Doornik. In het trouwboek en het doopboek van Haren heet hij Willem of Wilhelmus Fransen: zoon van Frans.',
+        'Geen akte noemt hem met beide namen. Dat het om dezelfde man gaat, blijkt uit de naam van zijn vrouw en uit latere dopen in Haren. Daar heten zijn kinderen Franciscus, Petrus en Petronella van Dornick of van Doornik.',
+        'Zijn doop is waarschijnlijk die van Guilielmus, zoon van Franciscus Gerit Sebers. Van de andere kinderen uit dat gezin heetten Reijnerus en Adrianus later eerst Fransen en toen Van Doornick, en Ida in 1747 ook Van Doornick. Gerardus en Adrianus Fransen waren getuige bij de doop van kinderen van Willem.',
+        'Op 19 februari 1785 overleed in Megen een Wilhelmus van Doornick. Het is niet zeker dat hij dit was.'
+      ],
+      documenten: ['doop1705', 'trouw1728'],
+      bronnen: ['o1813', 'd1705', 'h1728o', 'h1728', 'd1729', 'd1732', 'd1741', 'd1747', 'd1760', 'd1765', 'b1785']
+    },
+    187: {
+      voornamen: 'Arnoldina', achternaam: 'van Osch', ook: 'Arnolda Willems van Oss',
+      ged: ['1700-01-01', 'Haren', 'waarschijnlijk'],
+      woonde: ['Haren bij Megen'],
+      bijzonderheden: [
+        'De overlijdensakte van haar dochter Joanna uit 1813 noemt haar Arnoldine van Osch. Het trouwboek van Haren schrijft Arnolda Willems van Oss: dochter van Willem.',
+        'Haar doop is waarschijnlijk die van Arnolda, dochter van Willem Gerits. Zij was dan 48 jaar toen haar jongste zoon in 1748 werd gedoopt. Dat kan, maar het is laat.',
+        'Een Arnolda Willems was op 16 augustus 1760 in Haren getuige bij de doop van Joannes van Dornick, een zoon van Franciscus. Waarschijnlijk was zij dit.',
+        'Op 2 juni 1762 overleed in Haren Ercke van Dornik, een volwassen vrouw. Ercke kan een roepnaam voor Arnolda zijn, maar zeker is dat niet.'
+      ],
+      documenten: ['doop1700', 'trouw1728'],
+      bronnen: ['o1813', 'd1700', 'h1728o', 'h1728', 'd1729', 'd1732', 'd1760', 'b1762e']
+    },
     188: {
       voornamen: 'Hermannus', achternaam: 'van der Heijden', ook: 'Hermanes van der Heide', onbevestigd: true,
       bijzonderheden: [
@@ -679,6 +734,53 @@ window.KWARTIERSTAAT = {
     195: {
       voornamen: 'Hester', achternaam: 'van Riensdijk', woonde: ['Amsterdam'], onbevestigd: true,
       bronnen: ['mh2', 'fs195']
+    },
+
+    /* Generatie IX: oudbetovergrootouders */
+    372: {
+      voornamen: 'Franciscus', achternaam: 'Gerit Sebers', ook: 'Frans Gerit Sebers, Franciscus Geerits',
+      uitleg: 'Hij is waarschijnlijk de vader van Willem van Doornik. Het bewijs is indirect: geen akte noemt hem zelf Van Doornik.',
+      ovl: ['1728-08-25', 'Berghem', 'datum van de begrafenis'],
+      woonde: ['Berghem'],
+      bijzonderheden: [
+        'Gerit is waarschijnlijk zijn vadersnaam: Franciscus, zoon van Gerit Sebers.',
+        'Het doopboek van Berghem noemt zijn kinderen Geerits of Sebers. In latere akten heten zij Fransen: zoon of dochter van Frans. Vanaf ongeveer 1740 gebruikten sommigen de naam Van Doornick.',
+        'Petronella Fransen was tussen 1724 en 1741 vaak getuige bij dopen in deze familie. Waarschijnlijk was zij ook een dochter, maar haar doop is niet gevonden.',
+        'Op 3 maart 1704 werd in Berghem een kind van hem begraven. Het begraafboek noemt geen naam.',
+        'De index van Open Archieven geeft 1727 als jaar van zijn begrafenis. In het begraafboek zelf staat hij onder 1728.'
+      ],
+      documenten: ['begraven1728'],
+      bronnen: ['d1698', 'd1701', 'd1705', 'd1715', 'b1728', 'd1741', 'd1747']
+    },
+    373: {
+      voornamen: 'Petronella', achternaam: 'Reijnders',
+      uitleg: 'Zij is waarschijnlijk de moeder van Willem van Doornik. Het bewijs is indirect.',
+      woonde: ['Gemert (herkomst)', 'Berghem'],
+      bijzonderheden: [
+        'Alleen de doopinschrijving van Reijnerus uit 1701 noemt haar vadersnaam Reijnders. Bij Godefridus in 1699 en bij Ida in 1715 staat dat zij uit Gemert kwam.',
+        'Haar huwelijk, doop en overlijden zijn niet gevonden.'
+      ],
+      bronnen: ['d1698', 'd1699', 'd1701', 'd1705', 'd1715']
+    },
+    374: {
+      voornamen: 'Willem', achternaam: 'Gerits', ook: 'Wilhelmus Gerits of Gerarts, waarschijnlijk ook Willem van Oss',
+      uitleg: 'Hij is waarschijnlijk de vader van Arnoldina van Osch. Het bewijs is indirect: geen akte zegt dat Willem Gerits en Willem van Oss dezelfde man zijn.',
+      woonde: ['Haren bij Megen'],
+      bijzonderheden: [
+        'Zes van zijn zeven kinderen hebben dezelfde voornaam als latere kinderen van een Willem van Oss in Haren: Joanna, Arnolda, Arnoldus, Elisabetha, Gerardus en Marcellus. Adriana Gerits, zijn andere dochter, was in 1734 getuige bij de doop van een zoon van Marcellus van Oss.',
+        'Een Willem van Oss was in 1728 getuige bij de ondertrouw van Arnolda en in 1729 bij het huwelijk van Arnoldus.',
+        'Op 3 augustus 1754 werd in Haren een Wilhelmus van Oss begraven. Het is niet zeker dat hij dit was.'
+      ],
+      documenten: ['trouw1697'],
+      bronnen: ['h1697', 'd1700', 'h1701', 'h1728o', 'd1734', 'b1754']
+    },
+    375: {
+      voornamen: 'Elisabeth', achternaam: 'Aerts', ook: 'Elisabeth Arts',
+      uitleg: 'Zij is waarschijnlijk de moeder van Arnoldina van Osch. Het bewijs is indirect.',
+      ovl: ['tussen 16 februari en 21 mei 1701', null, 'haar jongste zoon werd op 16 februari gedoopt en haar man ging op 21 mei opnieuw in ondertrouw'],
+      woonde: ['Haren bij Megen'],
+      documenten: ['trouw1697'],
+      bronnen: ['h1697', 'd1700', 'd1701h', 'h1701']
     }
   },
 
@@ -918,7 +1020,8 @@ window.KWARTIERSTAAT = {
     { man: 46, vrouw: 47, tr: ['1797-03-07', 'Appeltern', 'rooms-katholiek getrouwd op 16 mei 1797'], kinderen: [
       { naam: 'Segerdina van den Boogaard', ged: ['1798-02-25', 'Appeltern'] },
       { naam: 'Maria van den Boogaard', ged: ['1799-06-01', 'Appeltern'], ovl: ['1889-03-06', 'Batenburg'],
-        tr: [['Roelof Roelofs', '1834-06-07', 'Appeltern']] },
+        beroep: 'arbeidster', tr: [['Roelof Roelofs', '1834-06-07', 'Appeltern']],
+        toelichting: 'Kinderen, geboren in Appeltern: Maria (13 maart 1835), Josephus Hermanus (16 mei 1838) en Hermina (27 augustus 1840). Roelof was arbeider en weduwnaar van Maria van der Wielen. Hij overleed op 20 februari 1873 in Appeltern.' },
       { naam: 'Sebastiana van den Boogaard', ged: ['1801-01-25', 'Altforst'] },
       { naam: 'Antonius van den Boogaard', ged: ['1802-10-06', 'Appeltern'] },
       { naam: 'Henrica van den Boogaard', ged: ['1804-01-03', 'Appeltern'] },
@@ -983,16 +1086,20 @@ window.KWARTIERSTAAT = {
     { man: 92, vrouw: { naam: 'Alegonda van Woesick' }, tr: ['1751-09-18', 'Appeltern'], kinderen: [] },
     { man: 92, vrouw: 93, tr: ['1754-12-25', 'Appeltern', 'de index noemt 1755, maar in dit trouwboek begon het jaar 1755 op 25 december 1754'], kinderen: [
       { nr: 46 },
-      { naam: 'Wilhelmus van den Boogaard', ged: ['1758-03-17', 'Appeltern'], tr: [['Mechtildis van Leeuwen', '1799-04-30', 'Appeltern']] },
+      { naam: 'Wilhelmus van den Boogaard', ged: ['1758-03-17', 'Appeltern'], ovl: ['1820-01-18', 'Megen'], beroep: 'visser',
+        tr: [['Mechtildis van Leeuwen', '1799-04-30', 'Appeltern']],
+        toelichting: 'Zijn moeder overleed in 1813 bij hem thuis in Megen. Mechtildis kwam uit Oijen en overleed op 24 februari 1818 in Megen, 54 jaar oud.' },
       { naam: 'Hendricus van den Boogaard', ged: ['1760-04-14', 'Appeltern'] },
       { naam: 'Hendrina van den Boogaard', ged: ['1761-08-18', 'Appeltern'] },
       { naam: 'Everardus van den Boogaard', ged: ['1763-12-04', 'Appeltern'],
         toelichting: 'Waarschijnlijk de Everardus die op 17 januari 1800 in Appeltern werd begraven.' },
       { naam: 'Joanna Dorothea van den Boogaard', ged: ['1766-01-20', 'Appeltern'] },
       { naam: 'Frances van den Boogaard', ged: ['1768-01-27', 'Appeltern'] },
-      { naam: 'Albertus van den Boogaard', ged: ['1773-06-24', 'Appeltern'] }
+      { naam: 'Albertus van den Boogaard', ged: ['1773-06-24', 'Appeltern'], ovl: ['1835-01-17', 'Megen'], beroep: 'klompenmaker, visser',
+        tr: [['Elisabeth van Oirschot', '1815-05-02', 'Megen']],
+        toelichting: 'Elisabeth werd op 19 januari 1785 in Berghem geboren en overleed op 4 december 1869 in Megen. Zijn overlijdensakte noemt zijn vader Lambert, maar zijn huwelijksakte noemt hem Sebert.' }
     ] },
-    { man: { naam: 'Willem van Geenen' }, vrouw: 93,
+    { man: { naam: 'Willem van Geenen', ovl: ['vóór 6 juni 1813'] }, vrouw: 93,
       tr: ['1780-11', 'Appeltern', 'inschrijving van 10 tot 25 november, rooms-katholiek getrouwd op 28 november'], kinderen: [] },
     { man: 94, vrouw: 95, tr: ['1764-02-18', 'Altforst', 'rooms-katholiek getrouwd op 5 maart 1764 in Appeltern'], kinderen: [
       { nr: 47 },
@@ -1027,8 +1134,52 @@ window.KWARTIERSTAAT = {
     { man: 122, vrouw: 123, kinderen: [{ nr: 61 }] },
     { man: 124, vrouw: 125, kinderen: [{ nr: 62 }] },
     { man: 126, vrouw: 127, kinderen: [{ nr: 63 }] },
+    { man: 186, vrouw: 187, tr: ['1728-05-30', 'Haren', 'ondertrouw op 15 mei'], kinderen: [
+      { nr: 93 },
+      { naam: 'Elisabetha van Doornik', ged: ['1731-03-03', 'Haren'], ovl: ['1745-02-28', 'Haren'],
+        toelichting: 'Het doopboek noemt alle kinderen Fransen.' },
+      { naam: 'Franciscus van Doornik', ged: ['1734-03-16', 'Haren'] },
+      { naam: 'Petrus van Doornik', ged: ['1736-11-09', 'Haren'] },
+      { naam: 'Anna van Doornik', ged: ['1738-04-12', 'Haren'] },
+      { naam: 'Maria van Doornik', ged: ['1740-05-23', 'Haren'] },
+      { naam: 'Petronella van Doornik', ged: ['1745-11-03', 'Haren'] },
+      { naam: 'Arnoldus van Doornik', ged: ['1748-05-30', 'Haren'] }
+    ] },
     { man: 188, kinderen: [{ nr: 94 }] },
-    { man: 194, vrouw: 195, kinderen: [{ nr: 97 }] }
+    { man: 194, vrouw: 195, kinderen: [{ nr: 97 }] },
+    { man: 372, vrouw: 373, kinderen: [
+      { naam: 'Gerardus Fransen', ged: ['1698-09-30', 'Berghem'],
+        tr: [['Joanna Jansen', 'vóór 1724'], ['Petronella Hendrick Willems', '1729-12-04', 'Berghem']] },
+      { naam: 'Godefridus Fransen', ged: ['1699-05-20', 'Berghem'],
+        toelichting: 'Gedoopt nog geen acht maanden na Gerardus, dus waarschijnlijk te vroeg geboren.' },
+      { naam: 'Lucas Fransen', ged: ['1700-07-17', 'Berghem'] },
+      { naam: 'Reijnerus van Doornick', ged: ['1701-08-27', 'Berghem'],
+        toelichting: 'Heette eerst Reijnerus Fransen, in 1747 Reinerus Francisci van Doornick.' },
+      { naam: 'Anna Maria Fransen', ged: ['1703-08-29', 'Berghem'] },
+      { nr: 186 },
+      { naam: 'Margaretha Fransen', ged: ['1706-09-22', 'Berghem'] },
+      { naam: 'Petrus Fransen', ged: ['1709-07-31', 'Berghem'] },
+      { naam: 'Adrianus van Doornik', ged: ['1711-08-15', 'Berghem'],
+        tr: [['Cornelia van Beugen', '1735-02-21', 'Haren']],
+        toelichting: 'Heette bij zijn huwelijk Fransen en in 1741 Van Dornik.' },
+      { naam: 'Helena Fransen', ged: ['1714-02-03', 'Berghem'] },
+      { naam: 'Ida van Doornick', ged: ['1715-09-09', 'Berghem'],
+        tr: [['Gerardus Petri van Seelant', 'vóór december 1747']] }
+    ] },
+    { man: 374, vrouw: 375, tr: ['1697-01-24', 'Haren', 'ondertrouw op 5 januari'], kinderen: [
+      { naam: 'Joanna van Oss', ged: ['1697-10-27', 'Haren'], toelichting: 'Het doopboek noemt alle kinderen Gerits of Gerarts.' },
+      { nr: 187 },
+      { naam: 'Arnoldus van Oss', ged: ['1701-02-16', 'Haren'], tr: [['Aquila Jansen', '1729-10-30', 'Haren']] }
+    ] },
+    { man: 374, vrouw: { naam: 'Godefrida Joachims', toelichting: 'Mogelijk is zij de Godefrida Willems van Oss die op 23 november 1732 in Haren overleed. Het begraafboek noemt geen familie.' },
+      tr: ['1701-05-29', 'Haren', 'ondertrouw op 21 mei'], kinderen: [
+      { naam: 'Elisabetha van Oss', ged: ['1702-03-02', 'Haren'], tr: [['Nicolaus van de Camp', '1725-02-04', 'Haren']] },
+      { naam: 'Adriana Gerits', ged: ['1703-10-22', 'Haren'] },
+      { naam: 'Gerardus van Oss', ged: ['1706-02-05', 'Haren'] },
+      { naam: 'Marcellus van Oss', ged: ['1711-01-18', 'Haren'],
+        tr: [['Maria Bans', 'vóór november 1732'], ['Nicolaa van Beugen', '1737', 'Haren']],
+        toelichting: 'Heette later meestal Marcellinus. Zijn eerste vrouw werd op 16 december 1736 in Haren begraven; op 25 januari 1737 ging hij opnieuw in ondertrouw.' }
+    ] }
   ],
 
   documenten: {
@@ -1081,6 +1232,91 @@ window.KWARTIERSTAAT = {
       src: 'afbeeldingen/doopboek-raalte-1787.jpg', breedte: 1540, hoogte: 370,
       alt: 'Uitsnede van een bladzijde uit het doopboek van Raalte, met de handgeschreven Latijnse inschrijving van 6 maart 1787',
       bijschrift: 'Doop van Gerrit Runneboom op 6 maart 1787, uit het rooms-katholieke doopboek van Raalte. Foto: Historische Vereniging Raalte en Henk Melenhorst, via Van Papier Naar Digitaal.'
+    },
+    trouw1697: {
+      src: 'afbeeldingen/trouwboek-haren-1697.jpg', breedte: 1184, hoogte: 1091,
+      alt: 'Uitsnede uit het trouwboek van Haren, met de handgeschreven Latijnse inschrijvingen van de ondertrouw op 5 januari en het huwelijk op 24 januari 1697',
+      bijschrift: 'Ondertrouw en huwelijk van Willem Gerits en Elisabeth Aerts, 5 en 24 januari 1697, uit het trouwboek van Haren. BHIC.'
+    },
+    doop1700: {
+      src: 'afbeeldingen/doopboek-haren-1700.jpg', breedte: 1167, hoogte: 610,
+      alt: 'Uitsnede uit het doopboek van Haren, met de handgeschreven Latijnse inschrijving van 1 januari 1700',
+      bijschrift: 'Doop van Arnolda, dochter van Willem Gerits, op 1 januari 1700. Waarschijnlijk is zij Arnoldina van Osch. Uit het doopboek van Haren. BHIC.'
+    },
+    doop1705: {
+      src: 'afbeeldingen/doopboek-berghem-1705.jpg', breedte: 1320, hoogte: 471,
+      alt: 'Uitsnede uit het doopboek van Berghem, met de handgeschreven Latijnse inschrijving van 1 februari 1705',
+      bijschrift: 'Doop van Guilielmus, zoon van Franciscus Gerit Sebers, op 1 februari 1705. Waarschijnlijk is hij Willem van Doornik. Uit het doopboek van Berghem. BHIC.'
+    },
+    trouw1728: {
+      src: 'afbeeldingen/trouwboek-haren-1728.jpg', breedte: 1220, hoogte: 1012,
+      alt: 'Uitsnede uit het trouwboek van Haren, met de handgeschreven Latijnse inschrijvingen van de ondertrouw op 15 mei en het huwelijk op 30 mei 1728',
+      bijschrift: 'Ondertrouw en huwelijk van Willem Fransen en Arnolda Willems van Oss, 15 en 30 mei 1728, uit het trouwboek van Haren. BHIC.'
+    },
+    begraven1728: {
+      src: 'afbeeldingen/begraafboek-berghem-1728.jpg', breedte: 1165, hoogte: 491,
+      alt: 'Uitsnede uit het begraafboek van Berghem, met de handgeschreven regels van juli tot september 1728',
+      bijschrift: 'Begrafenis van Franciscus Gerit Sebers op 25 augustus 1728, uit het begraafboek van Berghem. BHIC.'
+    },
+    overleden1813: {
+      src: 'afbeeldingen/overlijden-megen-1813.jpg', breedte: 1500, hoogte: 2029,
+      alt: 'Scan van de Franstalige overlijdensakte van Jeanne van Doornik, deels gedrukt en deels met de hand ingevuld',
+      bijschrift: 'Overlijdensakte van Joanna van Doornick, Megen, 6 juni 1813, in het Frans. Haar ouders staan erin. BHIC.'
+    },
+    huwelijk1816: {
+      src: 'afbeeldingen/huwelijk-amsterdam-1816.jpg', breedte: 1500, hoogte: 2078,
+      alt: 'Scan van de huwelijksakte van Willem Jubels en Pieternella Christina Hoogendorp, met handtekeningen onderaan',
+      bijschrift: 'Huwelijksakte van Willem Jubels en Pieternella Christina Hoogendorp, Amsterdam, 11 december 1816. Noord-Hollands Archief.'
+    },
+    huwelijk1824: {
+      src: 'afbeeldingen/huwelijk-amsterdam-1824.jpg', breedte: 1500, hoogte: 2163,
+      alt: 'Scan van de huwelijksakte van Jan Theodorus Beekman en Jannetje Swart, met handtekeningen onderaan',
+      bijschrift: 'Huwelijksakte van Jan Theodorus Beekman en Jannetje Swart, Amsterdam, 10 november 1824. Noord-Hollands Archief.'
+    },
+    huwelijk1826: {
+      src: 'afbeeldingen/huwelijk-amsterdam-1826.jpg', breedte: 1500, hoogte: 2108,
+      alt: 'Scan van de huwelijksakte van Jakop Fieliep van der Nolden en Grietje Dekker, met handtekeningen onderaan',
+      bijschrift: 'Huwelijksakte van Jakop Filiep van der Nolden en Grietje Dekker, Amsterdam, 27 december 1826. Noord-Hollands Archief.'
+    },
+    huwelijk1829: {
+      src: 'afbeeldingen/huwelijk-amsterdam-1829.jpg', breedte: 1500, hoogte: 2148,
+      alt: 'Scan van de huwelijksakte van Hermann Henrich Grotjohann en Geertruij Haselaar, met handtekeningen onderaan',
+      bijschrift: 'Huwelijksakte van Hermann Henrich Grotjohann en Geertruij Haselaar, Amsterdam, 25 maart 1829. Noord-Hollands Archief.'
+    },
+    huwelijk1840: {
+      src: 'afbeeldingen/huwelijk-amsterdam-1840.jpg', breedte: 1500, hoogte: 2130,
+      alt: 'Scan van de huwelijksakte van Johannes Jurgens en Anna Margaretha Dresselhuis, met handtekeningen onderaan',
+      bijschrift: 'Huwelijksakte van Johannes Jurgens en Anna Margaretha Dresselhuis, Amsterdam, 30 september 1840. Noord-Hollands Archief.'
+    },
+    huwelijk1847: {
+      src: 'afbeeldingen/huwelijk-amsterdam-1847.jpg', breedte: 1500, hoogte: 2444,
+      alt: 'Scan van de huwelijksakte van Willem Jubels en Adriana Maria Kok, met handtekeningen onderaan',
+      bijschrift: 'Huwelijksakte van Willem Jubels en Adriana Maria Kok, Amsterdam, 25 augustus 1847. Noord-Hollands Archief.'
+    },
+    huwelijk1853: {
+      src: 'afbeeldingen/huwelijk-amsterdam-1853.jpg', breedte: 1500, hoogte: 2414,
+      alt: 'Scan van de huwelijksakte van Dirk Beekman en Suzanna Maria Visser, met handtekeningen onderaan',
+      bijschrift: 'Huwelijksakte van Dirk Beekman en Suzanna Maria Visser, Amsterdam, 23 november 1853. Noord-Hollands Archief.'
+    },
+    huwelijk1873: {
+      src: 'afbeeldingen/huwelijk-amsterdam-1873.jpg', breedte: 1500, hoogte: 2429,
+      alt: 'Scan van de huwelijksakte van Leendert Jurgens en Sophia Wilhelmina van der Nolden, met een verbetering en handtekeningen in de kantlijn',
+      bijschrift: 'Huwelijksakte van Leendert Jurgens en Sophia Wilhelmina van der Nolden, Amsterdam, 10 september 1873. Noord-Hollands Archief.'
+    },
+    huwelijk1879: {
+      src: 'afbeeldingen/huwelijk-amsterdam-1879.jpg', breedte: 1500, hoogte: 2358,
+      alt: 'Scan van de huwelijksakte van Johannes Jacobus Jubels en Maria Susanna Beekman, met handtekeningen onderaan',
+      bijschrift: 'Huwelijksakte van Johannes Jacobus Jubels en Maria Susanna Beekman, Amsterdam, 30 juli 1879. Noord-Hollands Archief.'
+    },
+    huwelijk1904: {
+      src: 'afbeeldingen/huwelijk-amsterdam-1904.jpg', breedte: 1500, hoogte: 2415,
+      alt: 'Scan van de huwelijksakte van Johannes Jacobus Jubels en Maria Sophia Jurgens, met een blauw zegel en de handtekeningen van het paar en hun ouders',
+      bijschrift: 'Huwelijksakte van Johannes Jacobus Jubels en Maria Sophia Jurgens, Amsterdam, 28 december 1904. Noord-Hollands Archief.'
+    },
+    huwelijk1934: {
+      src: 'afbeeldingen/huwelijk-amsterdam-1934.jpg', breedte: 1500, hoogte: 2368,
+      alt: 'Scan van de huwelijksakte van Hermanus Johannes Nijland en Bertha Cornelia Jubels, met de handtekeningen van het paar, zijn moeder en haar ouders',
+      bijschrift: 'Huwelijksakte van Herman Nijland en Bertha Jubels, Amsterdam, 9 mei 1934. Noord-Hollands Archief.'
     }
   },
 
@@ -1099,6 +1335,7 @@ window.KWARTIERSTAAT = {
     leeuwerik: ['Leeuwerik', 'OYYV6OQCN5WUTBMIZA4UHHZIKHWIOLY'],
     maij: ['Maij', 'OYYV7ARYUIMJWCE3GJ3YX4PYLZ75I5Q'],
     mierlo: ['Van Mierlo', 'OYYV7NMESMHGXHH44XGRVDQOSNHKM4I'],
+    put: ['Put', 'OYYV7IFOKXKH5KYHCLUR6GQ5JGARF5Y'],
     smitsarts: ['Smits-Arts', 'OYYV7G4RSIXEJVVAGOHPRW7KZQX7JWA'],
     vandoesburg: ['Van Doesburg', 'OYYV7B3NIHDPSVJISRTGXHYYXTYKPNY'],
     vankooten: ['Van Kooten', 'OYYV7A4PC5AGRAHXL446CFN7RWJYD6Q'],
@@ -1180,6 +1417,8 @@ window.KWARTIERSTAAT = {
     o1863: ['Overlijden Alagonda van den Boogaard, Appeltern 5-8-1863', 'https://www.openarchieven.nl/gld:80B53098-6587-44BE-B112-BFAB88AF94C6'],
     o1850: ['Overlijden Hermina van der Heijden, Appeltern 10-6-1850', 'https://www.openarchieven.nl/gld:23B7DE4F-3AE1-4C88-A65B-7D9311358EA9'],
     h1819: ['Huwelijk van der Hijden × Breedijkx (zoon Arnoldus), Megen 4-11-1819', 'https://www.openarchieven.nl/bhi:78f53b1a-fd45-01f5-d715-ef3511f170de'],
+    h1815: ['Huwelijk van den Bogaard × van Oirschot (zoon Albertus), Megen 2-5-1815', 'https://www.openarchieven.nl/bhi:579fcdb9-1e2a-92ff-8e4c-d881b9af5641'],
+    o1813: ['Overlijden Jeanne van Doornik, Megen 6-6-1813', 'https://www.openarchieven.nl/bhi:5bd60d48-b89a-8399-0440-e91755b1158b'],
     o1812: ['Overlijden Joseph van den Bogard, Appeltern 12-8-1812', 'https://www.openarchieven.nl/gld:F8BF4874-9F5C-4746-B381-E251187D23C6'],
     b1807: ['Overlijden Maria de Klein, Altforst 30-1-1807', 'https://www.openarchieven.nl/gld:F4D2D461-A32A-4CCD-B6E4-97AA281E1756'],
     d1805: ['Doop Allegunda van den Bogaerd, Appeltern 20-1-1805', 'https://www.openarchieven.nl/gld:6EFBEE17-010A-400E-92CC-32BDB46CC76C'],
@@ -1190,14 +1429,36 @@ window.KWARTIERSTAAT = {
     h1780: ['Huwelijk van Geenen × van Doornick, Appeltern 10-11-1780', 'https://www.openarchieven.nl/gld:208BD27D-4042-466A-BC21-6D6DA002F44D'],
     h1780rk: ['Huwelijk van Geenen × van Doornick, r.k. kerk Appeltern 28-11-1780', 'https://www.openarchieven.nl/gld:023302CE-6F20-432F-BC9B-B741BC693981'],
     b1775: ['Overlijden Segebertus van den Boogaert, Appeltern 28-6-1775', 'https://www.openarchieven.nl/gld:027D1862-6B57-4A6A-BD86-931A217840C8'],
+    d1765: ['Doop Woutherus van Doornik (kleinzoon), Haren 5-9-1765', 'https://www.openarchieven.nl/bhi:84f62b8c-844a-d406-c200-c9d7641592a6'],
     d1764: ['Doop Hermina van der Heijden, Appeltern 9-11-1764', 'https://www.openarchieven.nl/gld:AE009ECA-5607-42AA-9E4B-E5CB4CF8F087'],
     h1764: ['Huwelijk van der Heijden × Aarts, Altforst 18-2-1764', 'https://www.openarchieven.nl/gld:2A5BCF3D-42F6-42C2-8880-47F90AC16809'],
     h1764rk: ['Huwelijk van der Heijden × Aarts, r.k. kerk Appeltern 5-3-1764', 'https://www.openarchieven.nl/gld:B58A4BF8-A1EE-445F-A5DF-C2DD84C3B64A'],
     b1762: ['Overlijden Hermannus van der Heijden, Altforst 13-7-1762 (mogelijk deze persoon)', 'https://www.openarchieven.nl/gld:69F201D3-2186-418F-8B11-576EEFFA181E'],
+    d1760: ['Doop Joannes van Dornick (kleinzoon), Haren 16-8-1760', 'https://www.openarchieven.nl/bhi:9ce0246a-e354-5583-0182-5d279dd83a25'],
     d1758: ['Doop Wilhelmus van den Boogaard (zoon), Appeltern 17-3-1758', 'https://www.openarchieven.nl/gld:01DEE09B-49ED-4DFC-8353-A940BA133762'],
     d1756: ['Doop Josephus van den Boegaert, Appeltern 21-6-1756', 'https://www.openarchieven.nl/gld:B9B10238-69A6-47A7-B9C9-EF7F8878FF84'],
     h1755: ['Huwelijk van den Boogaard × van Doornick, Appeltern 25-12-1754 (index: 1755)', 'https://www.openarchieven.nl/gld:63F9580A-E700-46E8-A007-064D10A6CA89'],
     h1751: ['Huwelijk van den Boogaard × van Woesick, Appeltern 18-9-1751', 'https://www.openarchieven.nl/gld:9289BCC7-FF2C-43C9-BBCD-39E83C6EBE10'],
+    d1732: ['Doop Joanna Fransen, Haren 6-9-1732', 'https://www.openarchieven.nl/bhi:f1aa6b68-4628-11e3-a747-d206bceb4d38'],
+    d1729: ['Doop Joanna Fransen, Haren 18-8-1729', 'https://www.openarchieven.nl/bhi:f1aa0a60-4628-11e3-a747-d206bceb4d38'],
+    h1728: ['Huwelijk Fransen × van Oss, Haren 30-5-1728', 'https://www.openarchieven.nl/bhi:76594e1a-4629-11e3-a747-d206bceb4d38'],
+    h1728o: ['Ondertrouw Fransen × van Oss, Haren 15-5-1728', 'https://www.openarchieven.nl/bhi:7658ef74-4629-11e3-a747-d206bceb4d38'],
+    b1785: ['Overlijden Wilhelmus van Doornick, Megen 19-2-1785 (mogelijk deze persoon)', 'https://www.openarchieven.nl/bhi:7e70a1e9-965b-818a-c817-151826450e9d'],
+    b1762e: ['Overlijden Ercke van Dornik, Haren 2-6-1762 (mogelijk deze persoon)', 'https://www.openarchieven.nl/bhi:0d4ec2c8-8dbb-0b15-4e28-990ee407f677'],
+    b1754: ['Begrafenis Wilhelmus van Oss, Haren 3-8-1754 (mogelijk deze persoon)', 'https://www.openarchieven.nl/bhi:2278fca9-ccbc-04de-d2cd-cbc9ba9cc421'],
+    d1747: ['Doop Petronilla van Seelant (dochter van Ida van Doornick), Berghem 2-12-1747', 'https://www.openarchieven.nl/bhi:9f02881a-b921-bf26-d025-1d84a4b71a7e'],
+    d1741: ['Doop Petronilla van Dornik (dochter van Adrianus), Haren 20-2-1741', 'https://www.openarchieven.nl/bhi:f15b952e-4628-11e3-a747-d206bceb4d38'],
+    d1734: ['Doop Gerardus van Oss (zoon van Marcellus), Haren 17-12-1734', 'https://www.openarchieven.nl/bhi:f1e665c8-4628-11e3-a747-d206bceb4d38'],
+    b1728: ['Begrafenis Franciscus Gerit Sebers, Berghem 25-8-1728 (index: 1727)', 'https://www.openarchieven.nl/bhi:cd409a0b-bf1a-ab50-52f0-868ad5e37865'],
+    d1715: ['Doop Ida Sebers, Berghem 9-9-1715', 'https://www.openarchieven.nl/bhi:67150a8c-66c6-5ba2-2b5a-50ae4c690181'],
+    d1705: ['Doop Guilielmus Sebers, Berghem 1-2-1705', 'https://www.openarchieven.nl/bhi:db6f9e1a-ecc6-d241-18c8-3fa2adb95c20'],
+    d1701: ['Doop Reijnerus Sebers, Berghem 27-8-1701', 'https://www.openarchieven.nl/bhi:a06ca154-4c57-3cbf-3207-04bd74f46c31'],
+    h1701: ['Huwelijk Gerits × Joachims, Haren 29-5-1701', 'https://www.openarchieven.nl/bhi:7646fe22-4629-11e3-a747-d206bceb4d38'],
+    d1701h: ['Doop Arnoldus Gerarts, Haren 16-2-1701', 'https://www.openarchieven.nl/bhi:f1ae37e8-4628-11e3-a747-d206bceb4d38'],
+    d1700: ['Doop Arnolda Gerarts, Haren 1-1-1700', 'https://www.openarchieven.nl/bhi:f1ae0840-4628-11e3-a747-d206bceb4d38'],
+    d1699: ['Doop Godefridus Geerits, Berghem 20-5-1699', 'https://www.openarchieven.nl/bhi:4292458a-af70-76a6-b461-064270b90f09'],
+    d1698: ['Doop Gerardus Geerits, Berghem 30-9-1698', 'https://www.openarchieven.nl/bhi:39326c14-f0e8-fc25-c939-a27fcadbc927'],
+    h1697: ['Huwelijk Gerits × Arts, Haren 24-1-1697', 'https://www.openarchieven.nl/bhi:7641605c-4629-11e3-a747-d206bceb4d38'],
     o1800: ['Overlijden Johannes Jubels, Amsterdam 5-12-1800 (Spin- en Werkhuis)', 'https://www.openarchieven.nl/saa:39dc83e1-481a-407a-b28a-4d61311a39ee'],
     d1787: ['Doop Gerrit Runneboom, Raalte 6-3-1787 (r.k. doopboek, scan 5, pdf)', 'https://www.vpnd.nl/bronnen/ov/raalte/raalte_dooprk_178603-178705.pdf'],
     fs97: ['Stijntje Klijssen in de FamilySearch-stamboom', 'https://www.myheritage.nl/research/collection/familysearch-family-tree/colid-40001?itemId=13650503&action=showRecord&perm_id=T_x1v3977xj633792b_6e1377vvx3b92b27'],

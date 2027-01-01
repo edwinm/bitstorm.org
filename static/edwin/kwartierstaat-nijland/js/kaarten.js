@@ -1,8 +1,8 @@
 /*
- * De gezinskaarten, ledenkaarten en doopinschrijving als tekst, overgeschreven van de scans.
+ * De gezinskaarten, ledenkaarten, kerkboeken en akten als tekst, overgeschreven van de scans.
  * De sleutels zijn dezelfde als die van 'documenten' in gegevens.js.
  *
- * soort:     'gezinskaart', 'ledenkaart' of 'doopboek'; bepaalt de kleur.
+ * soort:     'gezinskaart', 'ledenkaart', 'kerkboek' of 'akte'; bepaalt de kleur.
  * vakken:    de vakken van de kaart, op een raster van 12 kolommen:
  *            { breed, hoog, titel, naam, regels: [...], lijst: [[datum, tekst], ...] }
  * tabel:     { titel, kolommen: [[nummer, kop], ...], rijkop, rijen: [[...], ...] }
@@ -475,7 +475,7 @@ window.KAARTTEKSTEN = {
   },
 
   doop1787: {
-    soort: 'doopboek',
+    soort: 'kerkboek',
     vakken: [
       { breed: 2, titel: 'Datum', regels: ['{6ta Martii}'] },
       { breed: 8, titel: 'Inschrijving', regels: [
@@ -495,6 +495,483 @@ window.KAARTTEKSTEN = {
       ['levante', 'degene die het kind boven de doopvont hield'],
       ['Matre Matris', 'de moeder van de moeder, dus zijn grootmoeder'],
       ['Reuneboom', 'de Runneboom, waar het gezin woonde en waar de familienaam vandaan komt']
+    ]
+  },
+
+  /* ---------- Kerkboeken en een akte uit Haren, Berghem en Megen (BHIC) ---------- */
+
+  trouw1697: {
+    soort: 'kerkboek',
+    vakken: [
+      { breed: 12, titel: 'Ondertrouw van een ander paar', regels: [
+        '{1697  5 January}',
+        '{Contraxerunt sponsalia Joes Arts et gertrudis gerits coram me Cornelio Verschout pastore & testibus Antonio Peeters et Henrico Cornelissen}'] },
+      { breed: 6, titel: 'Ondertrouw', regels: [
+        '{Item Contraxerunt sponsalia coram ijsdem prenominatis Willem gerits et Elisabetz Arts}'] },
+      { breed: 6, titel: 'Huwelijk', regels: [
+        '{24 Contraxerunt matrimonium coram me Cornelio Verschout Parocho Willem gerits & Elisabetz Arts. testibus Petro vanden heuvel et francisco ploeyden (?)}'] },
+      { breed: 12, titel: 'Vertaling uit het Latijn', regels: [
+        '1697, 5 januari. Joannes Arts en Gertrudis Gerits gingen in ondertrouw voor mij, pastoor Cornelius Verschout, en de getuigen Antonius Peeters en Henricus Cornelissen.',
+        'Ook Willem Gerits en Elisabeth Arts gingen in ondertrouw, voor dezelfde personen.',
+        '24 januari. Willem Gerits en Elisabeth Arts trouwden voor mij, pastoor Cornelius Verschout. Getuigen waren Petrus van den Heuvel en Franciscus Ploeyden.'] }
+    ],
+    uitleg: [
+      ['Koppen', 'In het trouwboek staan geen koppen. Die zijn voor deze site toegevoegd, net als de vertaling.'],
+      ['sponsalia', 'ondertrouw: de belofte om te trouwen'],
+      ['matrimonium', 'huwelijk'],
+      ['coram', 'voor, in aanwezigheid van'],
+      ['testibus', 'met als getuigen'],
+      ['Joes', 'afkorting van Joannes']
+    ]
+  },
+
+  doop1700: {
+    soort: 'kerkboek',
+    vakken: [
+      { breed: 2, titel: 'Jaar', regels: ['{Aº 1700}'] },
+      { breed: 10, titel: 'Inschrijving', regels: [
+        '{1 Janu: bapta est Arnolda filia}',
+        '{Wilhelmi gerarts et Elisabetz}',
+        '{~~Jan […]~~ Aerts coniugum susceperunt}',
+        '{Joannes Aerts et Elisabetz}',
+        '{gerit Willems}'] },
+      { breed: 12, titel: 'Vertaling uit het Latijn', regels: [
+        'In het jaar 1700, 1 januari. Gedoopt is Arnolda, dochter van de echtgenoten Wilhelmus Gerarts en Elisabeth Aerts. Ten doop gehouden door Joannes Aerts en Elisabeth Gerit Willems.'] }
+    ],
+    uitleg: [
+      ['Koppen', 'In het doopboek staan geen koppen. Die zijn voor deze site toegevoegd, net als de vertaling.'],
+      ['Arnolda', 'Waarschijnlijk is dit Arnoldina van Osch (187). Het bewijs is indirect.'],
+      ['Aerts', 'De pastoor schreef eerst een andere naam. Die streepte hij door en hij zette ‘Aerts’ erboven.'],
+      ['bapta est', 'baptizata est: is gedoopt'],
+      ['susceperunt', 'zij hielden het kind boven de doopvont: de peetouders']
+    ]
+  },
+
+  doop1705: {
+    soort: 'kerkboek',
+    vakken: [
+      { breed: 3, titel: 'Datum', regels: ['{februarius. 1.}'] },
+      { breed: 9, titel: 'Inschrijving', regels: [
+        '{Bapt: a me P. Hack}',
+        '{Guilielmus}',
+        '{fil: legit: francisci geerit sebers et}',
+        '{Petronellæ uxoris suæ susc: guilielmus}',
+        '{sebers et}'] },
+      { breed: 12, titel: 'Vertaling uit het Latijn', regels: [
+        '1 februari. Door mij, P. Hack, is gedoopt Guilielmus, wettige zoon van Franciscus Geerit Sebers en zijn vrouw Petronella. Ten doop gehouden door Guilielmus Sebers en …'] }
+    ],
+    uitleg: [
+      ['Koppen', 'In het doopboek staan geen koppen. Die zijn voor deze site toegevoegd, net als de vertaling. Het jaar 1705 staat niet op deze uitsnede.'],
+      ['Guilielmus', 'Latijnse vorm van Willem. Waarschijnlijk is dit Willem van Doornik (186). Het bewijs is indirect.'],
+      ['fil: legit:', 'filius legitimus: wettige zoon'],
+      ['susc:', 'suscepit of susceperunt: hielden het kind boven de doopvont'],
+      ['sebers et', 'Na ‘en’ staat niets. De pastoor heeft de naam van de tweede peetouder niet ingevuld.']
+    ]
+  },
+
+  trouw1728: {
+    soort: 'kerkboek',
+    vakken: [
+      { breed: 6, titel: 'Ondertrouw, 15 mei', regels: [
+        '{1728}',
+        '{15. Maji coram me J.H.R. sponsalia contraxerunt Willem fransen ex Berchem & Arnolda Willems van oss. ex Haren testes fuerunt Willem van Oss & Antonius Schippers.}'] },
+      { breed: 6, titel: 'Huwelijk, 30 mei', regels: [
+        '{30. Maji 1728 post trinas dnicis diebus denunciationes matrimonio juncti sunt coram R. D. Lievermans vigore commissionis meæ Willem fransen ex Berchem & Arnolda Willems van oss. ex Haeren testes fuerunt J B V Duyffelick (?) & ~~mulier ex (?)~~ M C Rinckens (?)}'] },
+      { breed: 12, titel: 'Vertaling uit het Latijn', regels: [
+        '15 mei 1728. Voor mij, J.H.R., gingen in ondertrouw Willem Fransen uit Berghem en Arnolda Willems van Oss uit Haren. Getuigen waren Willem van Oss en Antonius Schippers.',
+        '30 mei 1728. Na drie afkondigingen op zondagen zijn in het huwelijk verbonden, voor de eerwaarde heer Lievermans en met mijn volmacht, Willem Fransen uit Berghem en Arnolda Willems van Oss uit Haren. Getuigen waren J.B.V. Duyffelick en M.C. Rinckens.'] }
+    ],
+    uitleg: [
+      ['Koppen', 'In het trouwboek staan geen koppen. Die zijn voor deze site toegevoegd, net als de vertaling.'],
+      ['18 mei', 'Tussen de twee inschrijvingen staat die van een ander paar: Joannes Tyssen en Anna Hendrix. Die is hier weggelaten.'],
+      ['J.H.R.', 'de voorletters van de pastoor die het boek bijhield'],
+      ['Fransen', 'vadersnaam: zoon van Frans. Later heette het gezin Van Doornik.'],
+      ['Willems', 'vadersnaam: dochter van Willem'],
+      ['dnicis diebus', 'dominicis diebus: op zondagen'],
+      ['R. D.', 'Reverendo Domino: de eerwaarde heer']
+    ]
+  },
+
+  begraven1728: {
+    soort: 'kerkboek',
+    vakken: [
+      { breed: 3, titel: 'Datum', regels: ['{August. 2}', '{25}'] },
+      { breed: 9, titel: 'Inschrijving', regels: [
+        '{# Joannes petri van dep (?) – vig (?)}',
+        '{# franciscus gerit sebers}'] },
+      { breed: 12, titel: 'Vertaling uit het Latijn', regels: [
+        '2 augustus. Joannes Petri van Dep.',
+        '25 augustus. Franciscus Gerit Sebers.'] }
+    ],
+    uitleg: [
+      ['Koppen', 'In het begraafboek staan geen koppen. Die zijn voor deze site toegevoegd, net als de vertaling.'],
+      ['Jaar', 'Het jaar 1728 staat hoger op de bladzijde, buiten deze uitsnede. De index van Open Archieven geeft 1727. Dat is een fout.'],
+      ['Andere regels', 'Erboven en eronder staan andere begrafenissen. Die zijn hier weggelaten.'],
+      ['#', 'Dit teken staat bij een deel van de namen. De betekenis is niet bekend.']
+    ]
+  },
+
+  overleden1813: {
+    soort: 'akte',
+    vakken: [
+      { breed: 12, titel: 'Kop', regels: [
+        '{Le 6. Juin.}',
+        '{Jeanne van Doornik, veuve de feu Guillme van Geenen.}'] },
+      { breed: 12, titel: 'Akte', regels: [
+        'L’AN mil huit cent {Treize}, le {Six Juin} à {Dix} heures du {Soir}, devant nous Maire, Officier de l’État civil de la commune de {Megen}, Département des Bouches du Rhin, sont comparus {Charles Smitz Chirurgien}, demeurant à {Megen}, âgé de {quarante Sept} ans, qui a dit être {le Chirurgien} de {la} défunte; et {Renier Stockum Chandelier}, demeurant à {Megen}, âgé de {quarante Sept} ans, qui a dit être {le Voisin} de {la} défunte; lesquels nous ont déclaré, que {Jeanne van Doornik, veuve de feu Guillaume van Geenen}, fille de {feu Guillaume van Doornik} et de {Arnoldine van Osch}, âgée de {quatre vingt Six Ans}, née à {Haren}, Département {des Bouches du Rhin}, demeurant en dernier lieu à {Megen}, Département {des Bouches du Rhin}, est décédé le {Six Juin}, mil huit cent {Treize}, domicile {chez Son fils Guillme van den Bogerd à Dix} heures du {Soir}.',
+        'Après qu’il a été donné lecture du présent Acte de Décès aux déclarans, ils ont {Signé avec nous}.'] },
+      { breed: 6, titel: 'Handtekeningen van de aangevers', regels: ['{Signature des Declarans.}', '{R. Stockum}', '{C. Smitz}'] },
+      { breed: 6, titel: 'Handtekening van de burgemeester', regels: ['Le Maire, Officier de l’État civil.', '{F. Goessen (?)}'] },
+      { breed: 12, titel: 'Vertaling uit het Frans', regels: [
+        'In het jaar 1813, op 6 juni om tien uur ’s avonds, zijn voor ons, burgemeester en ambtenaar van de burgerlijke stand van de gemeente Megen, departement Monden van de Rijn, verschenen: Charles Smitz, chirurgijn, wonend in Megen, 47 jaar, die zei de chirurgijn van de overledene te zijn, en Renier Stockum, kaarsenmaker, wonend in Megen, 47 jaar, die zei de buurman van de overledene te zijn.',
+        'Zij verklaarden dat Jeanne van Doornik, weduwe van wijlen Guillaume van Geenen, dochter van wijlen Guillaume van Doornik en van Arnoldine van Osch, 86 jaar oud, geboren in Haren, laatst wonend in Megen, op 6 juni 1813 om tien uur ’s avonds is overleden in het huis van haar zoon Guillaume van den Bogerd.',
+        'Nadat deze overlijdensakte aan de aangevers was voorgelezen, hebben zij met ons getekend.'] }
+    ],
+    uitleg: [
+      ['Frans', 'Van 1810 tot 1813 hoorde Nederland bij Frankrijk. Daarom is de akte in het Frans en zijn de voornamen Frans gemaakt.'],
+      ['Jeanne', 'Joanna van Doornick (93)'],
+      ['Guillaume', 'Franse vorm van Willem, soms afgekort tot ‘Guillme’. Zo heten hier haar vader, haar tweede man en haar zoon.'],
+      ['86 jaar', 'Dit klopt niet met haar doop in 1729 of 1732. Ze was 83 of 80 jaar.'],
+      ['Koppen', 'De koppen en de vertaling zijn voor deze site toegevoegd.']
+    ]
+  },
+
+  /* ---------- Huwelijksakten uit Amsterdam (Noord-Hollands Archief) ---------- */
+
+  huwelijk1816: {
+    soort: 'akte',
+    vakken: [
+      { breed: 12, titel: 'Aanhef', regels: [
+        'Op heden den {Elfden December} des Jaars Achttienhonderd en Zestien, des {Voormidd.} ten {Elf} uren, zijn voor ons {Mr C Backer de Jonge} Raad en Lid van de Kommissie tot den Burgerlijken Stand der Stad Amsterdam, verschenen, ten einde een Huwelijk aan te gaan,'] },
+      { breed: 6, titel: 'Bruidegom', regels: [
+        '{Willem Jubels van Amsterdam Schoenmaker oud negentien Jaren, wonende alhier, minderjarige Zoon van Johannes Jubels overleden en Stijntje Klijssen, buiten beroep, mede wonende alhier ter Eene Zijde}'] },
+      { breed: 6, titel: 'Bruid', regels: [
+        '{en Pieternella Christina Hoogendorp van Amsterdam, buiten beroep oud drie en twintig Jaren wonende alhier, meerderjarige dochter van Jan Hoogendorp overleden, en Christina Sierag overleden, mede alhier woonachtig, ter andere Zijde}'] },
+      { breed: 12, titel: 'Toestemming', regels: [
+        '{En verklaarde ons de beide moederen der aanstaande Echtgenoten, thans alhier tegenwoordig, hunne toestemming te geven tot het voorschreve huwelijk}'] },
+      { breed: 12, titel: 'Afkondigingen en stukken', regels: [
+        'De voorafgaande Acten, welke, nevens het zesde Hoofdstuk van het Huwelijk, volgens de Wet van 25 Ventose van het Jaar Elf, voorgelezen zijn, bestaan, ten eersten: in een Extract uit het Register der Afkondigingen, behoorlijk {alhier geschied den Eersten en achtste December laatstleden, ten tweeden de Doopcedullen der verloofden, ten derden de beide doodcedullen hunner Vaderen}'] },
+      { breed: 12, titel: 'Jawoord en getuigen', regels: [
+        'Waarna wij hun, bij name en afzonderlijk, hebben afgevraagd: of zij elkander aannamen als Man en Vrouw; het welk door hun, ieder in het bijzonder, met ja beantwoord zijnde, hebben wij in naam der Wet uitspraak gedaan: dat zij door het Huwelijk zijn verëenigd; alles ingevolge het derde Hoofdstuk der Wet van 20 Ventose van het Jaar Elf, en in tegenwoordigheid van {Hendrik van Alken buiten beroep oud twee en Zestig Jaren, Jan Hendrik Regnierse Schoenmakersknegt oud Zes en twintig Jaren, Willem van Dijk Zakjesplakker oud Zeven en vijftig Jaren, en Jan Fonk timmerman oud Zes (?) en twintig Jaren alle wonende alhier}'] },
+      { breed: 12, titel: 'Slot en handtekeningen', regels: [
+        'Zijnde deze Acte door ons vervaardigd en voorgelezen aan de Comparanten, welke met ons hebben geteekend. {uitgezonderd de Echtgenoote, die verklaarde niet te kunnen schrijven}',
+        '{W Jubels}, {H V Alken}, {J H Reinierse}, {W van Dijk}, {Jan Fonk}, {C Backer de Jonge}'] }
+    ],
+    uitleg: [
+      ['Koppen', 'In de akte staan geen koppen. Die zijn voor deze site toegevoegd.'],
+      ['alhier', 'hier, dus in Amsterdam'],
+      ['Sierag', 'De akte noemt Christina Sierag ‘overleden’. Dat is waarschijnlijk een vergissing: kort daarna staat dat beide moeders erbij waren en toestemming gaven.'],
+      ['laatstleden', 'De afkondigingen waren op 1 en 8 december 1816.'],
+      ['Doopcedul', 'bewijs van doop; een doodcedul is een bewijs van overlijden'],
+      ['Zakjesplakker', 'maakte papieren zakjes'],
+      ['Ventose', 'maand in de Franse republikeinse kalender. Het jaar Elf liep van september 1802 tot september 1803.']
+    ]
+  },
+
+  huwelijk1824: {
+    soort: 'akte',
+    vakken: [
+      { breed: 12, titel: 'Aanhef', regels: [
+        'Op heden den {Tienden November} des Jaars Achttienhonderd Vier-en-Twintig, des {morgens} ten {Elf} uren, zijn voor ons {Mr C Backer de Jonge} Lid van den Raad dezer Stad, als daartoe ingevolge het Besluit van Z. M. van 14 Febr. 1823, Nº. 59, gedelegeerd, verschenen, ten einde een Huwelijk aan te gaan,'] },
+      { breed: 6, titel: 'Bruidegom', regels: [
+        '{Jan Theodorus Beekman Zilversmidsknecht, geb. en wonende alhier, oud negen en twintig Jaren, (gedt Posthoorn 3 July 1795) weduwenaar van Wilhelmina van den Berg, Zoon van Dirck Beekman overleden en Anna Margaretha Brans geen beroep wonende alhier ter Eene}'] },
+      { breed: 6, titel: 'Bruid', regels: [
+        '{Jannetje Swart, werkster geb. en wonende alhier oud vier en twintig Jaren, (gedt Noorderkerk 15 Decbr. 1799) Dochter van Casper Swart Turfdrager en Jacoba Boekstue (?) wonende alhier ter andere Zijde}'] },
+      { breed: 12, titel: 'Afkondigingen, stukken en toestemming', regels: [
+        'De voorafgaande Acten, welke, nevens het zesde Hoofdstuk van het Huwelijk, volgens de Wet van 25 Ventose van het Jaar Elf, voorgelezen zijn, bestaan, ten eersten: in een Extract uit het Register der Afkondigingen, behoorlijk {alhier geschied den 31 October en 7 dezer, ten 2den de doopcedullen der verloofden, ten 3den doodcedul van de vorige vrouw des bruidegoms, ten 4den die Zijns vaders, en konsenteerden Zijn moeder en de ouders der bruid in deze Echt}'] },
+      { breed: 12, titel: 'Jawoord en getuigen', regels: [
+        'Waarna wij hun, bij name en afzonderlijk, hebben afgevraagd: of zij elkander aannamen als Man en Vrouw; het welk door hun, ieder in het bijzonder, met ja beantwoord zijnde, hebben wij in naam der Wet uitspraak gedaan: dat zij door het Huwelijk zijn verëenigd; alles ingevolge het derde Hoofdstuk der Wet van 20 Ventose van het Jaar Elf, en in tegenwoordigheid van {Johannes Josephus van der Veer (?) Zilversmid oud acht en twintig, Casper Swart Turfdrager oud Zeven en Veertig, Gerrit Geerkens Zilversmid oud Een en Zestig (?), en Jan Toorenman schilder (?), oud Vier en Veertig (?) Jaren alle wonende alhier}'] },
+      { breed: 12, titel: 'Slot en handtekeningen', regels: [
+        'Zijnde deze Acte door ons vervaardigd en voorgelezen aan de Comparanten, welke met ons hebben geteekend. {behalve de Gehuwden, die verklaarden niet te kunnen schrijven}',
+        '{C. Swart}, {J van der Veer (?)}, {G. Geerkens}, {J Toorenman}, {C Backer de Jonge}'] }
+    ],
+    uitleg: [
+      ['Koppen', 'In de akte staan geen koppen. Die zijn voor deze site toegevoegd.'],
+      ['alhier', 'hier, dus in Amsterdam'],
+      ['gedt', 'gedoopt. De datum is die van de doop, niet van de geboorte.'],
+      ['Posthoorn', 'De Posthoorn, een rooms-katholieke kerk in Amsterdam'],
+      ['7 dezer', '7 van deze maand, dus 7 november 1824'],
+      ['Doopcedul', 'bewijs van doop; een doodcedul is een bewijs van overlijden'],
+      ['C. Swart', 'De vader van de bruid was getuige en zette zijn handtekening. Bruid en bruidegom konden niet schrijven.'],
+      ['Ventose', 'maand in de Franse republikeinse kalender. Het jaar Elf liep van september 1802 tot september 1803.']
+    ]
+  },
+
+  huwelijk1826: {
+    soort: 'akte',
+    vakken: [
+      { breed: 12, titel: 'Aanhef', regels: [
+        'Op heden den {Zeven en Twintig December} des Jaars Achttienhonderd Zes-en-Twintig, des {morgens} ten {Elf} uren, zijn voor ons {Mr C: Backer de Jonge} Lid van den Raad dezer Stad, als daartoe ingevolge het Besluit van Z. M. van 14 Febr. 1823, Nº. 59, gedelegeerd, verschenen, ten einde een Huwelijk aan te gaan,'] },
+      { breed: 6, titel: 'Bruidegom', regels: [
+        '{Jakop Fieliep van der Nolden, opperman, geboren te Doesborgh, wonende Alhier, oud Een en dertig Jaren, Meerderjarige Zoon van Derk van der Nolden, geen beroep, wonende te Leyden, en wylen Sophia Jacoba Ox, ter Eene;}'] },
+      { breed: 6, titel: 'Bruid', regels: [
+        '{En Grietje Dekker, werkster, Geboren en wonende Alhier, oud Twee en Dertig Jaren (gedt Westerkerk 4 July 1794) Meerderjarige Dochter van Nikolaas Dekker, en Maria Heins, beide overleden ter andere Zyde.}'] },
+      { breed: 12, titel: 'Toestemming', regels: ['{En konsenteerde de vader des Bruidegoms personeel in deze Echt.}'] },
+      { breed: 12, titel: 'Afkondigingen en stukken', regels: [
+        'De voorafgaande Acten, welke, nevens het zesde Hoofdstuk van het Huwelijk, volgens de Wet van 25 Ventose van het Jaar Elf, voorgelezen zijn, bestaan, ten eersten: in een Extract uit het Register der Afkondigingen, behoorlijk {Alhier geschied den 17 en 24 dezer}',
+        '{ten 2en de Doop Cedullen der verloofden. De Bruidegom verklaarde ons met Zynen Vader en de ondergeteekende getuigen onder aanbod van eede den Dood Zyner Moeder.}',
+        '{ten 3en de Dood Cedullen van de ouders der Bruid die ons mede in opgemelde voege verklaarde den Dood harer Groot ouders.}'] },
+      { breed: 12, titel: 'Jawoord en getuigen', regels: [
+        'Waarna wij hun, bij name en afzonderlijk, hebben afgevraagd: of zij elkander aannamen als Man en Vrouw; het welk door hun, ieder in het bijzonder, met ja beantwoord zijnde, hebben wij in naam der Wet uitspraak gedaan: dat zij door het Huwelijk zijn verëenigd; alles ingevolge het derde Hoofdstuk der Wet van 20 Ventose van het Jaar Elf, en in tegenwoordigheid van {Pieter Brouwer, Kastenmaker, oud veertig, Justus van der Velden, Schoenmaker, oud vier en dertig, Hendricus Meyer, Schoenmaker, oud Een en Dertig en Fredrik Kniese, Timmerman, oud Vyf en Dertig Jaren Alle wonende Alhier}'] },
+      { breed: 12, titel: 'Slot en handtekeningen', regels: [
+        'Zijnde deze Acte door ons vervaardigd en voorgelezen aan de Comparanten, welke met ons hebben geteekend.',
+        '{j f van der nolden}, {greetje dekker}, {Dirk van der nolle}, {P. Brouwer}, {J. van Der Velden}, {F. Knies}, {H Meijer}, {C Backer de Jonge}'] }
+    ],
+    uitleg: [
+      ['Koppen', 'In de akte staan geen koppen. Die zijn voor deze site toegevoegd.'],
+      ['alhier', 'hier, dus in Amsterdam'],
+      ['opperman', 'hulp van een metselaar'],
+      ['gedt', 'gedoopt. De datum is die van de doop, niet van de geboorte.'],
+      ['personeel', 'persoonlijk: zijn vader was erbij'],
+      ['dezer', 'van deze maand, dus december 1826'],
+      ['Dirk', 'De vader van de bruidegom heet in de akte Derk van der Nolden. Hij tekende met ‘Dirk van der nolle’.'],
+      ['Doop Cedul', 'bewijs van doop; een Dood Cedul is een bewijs van overlijden'],
+      ['Ventose', 'maand in de Franse republikeinse kalender. Het jaar Elf liep van september 1802 tot september 1803.']
+    ]
+  },
+
+  huwelijk1829: {
+    soort: 'akte',
+    vakken: [
+      { breed: 12, titel: 'Aanhef', regels: [
+        'Op heden den {Vyf en Twintig Maart} des Jaars Achttienhonderd Negen-en-Twintig, des {morgens} ten {Elf} uren, zijn voor ons Ondergeteekende, als Lid van den Raad dezer Stad, daartoe ingevolge de Besluiten van Z. M. van 14 Febr. 1823, Nº. 59 en van 11 Jan. 1828, Nº. 108, gedelegeerd, verschenen, ten einde een Huwelijk aan te gaan,'] },
+      { breed: 6, titel: 'Bruidegom', regels: [
+        '{Hermann Henrich Grotjohann, Suikerbakkersknecht Geboren te Eerden, Ambt Varenholz (Lippe) wonende Alhier oud Vier en Twintig Jaren, Meerderjarige Zoon van Johann Herman Grotjohann, Landman, en Marie Sophie Nolten, wonende te Eerden, ter Eene;}'] },
+      { breed: 6, titel: 'Bruid', regels: [
+        '{En Geertruij Haselaar. Dienstbode, Geboren te Oud Loosdrecht, wonende Alhier, oud Zeven en Twintig Jaren Meerderjarige Dochter van Aalbert Haselaar, en Wyntje Pos, beide overleden, ter andere Zyde.}'] },
+      { breed: 12, titel: 'Afkondigingen, stukken en toestemming', regels: [
+        'De voorafgaande Acten, welke, nevens het zesde Hoofdstuk van het Huwelijk, volgens de Wet van 25 Ventose van het Jaar Elf, voorgelezen zijn, bestaan, ten eersten: in een Extract uit het Register der Afkondigingen, behoorlijk zonder verhindering {Alhier geschied den Vyftienden en Twee en Twintig dezer.}',
+        '{ten 2en de Doop Cedullen der Verloofden.}',
+        '{ten 3en Konsent van de Ouders des Bruidegoms.}',
+        '{ten 4en de Dood Cedullen der Ouders van de Bruid: die ons met de ondergemelde Getuigen onder aanbod van eede verklaarde den dood harer Groot Ouders.}'] },
+      { breed: 12, titel: 'Jawoord en getuigen', regels: [
+        'waarna wij hun, bij name en afzonderlijk, hebben afgevraagd: of zij elkander aannamen als Man en Vrouw; het welk door hun, ieder in het bijzonder, met ja beantwoord zijnde, hebben wij in naam der Wet uitspraak gedaan: dat zij door het Huwelijk zijn verëenigd; alles ingevolge het derde Hoofdstuk der Wet van 20 Ventose van het Jaar Elf, en in tegenwoordigheid van {Hendricus Antonius Jansen, Koopman, oud Negen en Dertig, Johann Fredrik Wehrbein, Tapper, oud Drie en dertig, Cornelis Spurs (?), geen beroep, oud Vier en Veertig, en Johann Hermann Möhle, Suikerrafinadeursknecht, oud Een en dertig Jaren. Allen wonende Alhier}'] },
+      { breed: 12, titel: 'Slot en handtekeningen', regels: [
+        'Zijnde deze Acte door ons vervaardigd en voorgelezen aan de Comparanten, welke met ons hebben geteekend.',
+        '{H H Groottjohnn}, {gt haselaar}, {H A Jansen}, {J. F. Wehrbein}, {Corns Spurs (?)}, {J H Mehle (?)}, {Van Winter}'] }
+    ],
+    uitleg: [
+      ['Koppen', 'In de akte staan geen koppen. Die zijn voor deze site toegevoegd.'],
+      ['alhier', 'hier, dus in Amsterdam'],
+      ['Eerden', 'Erder, een dorp in het vorstendom Lippe in Duitsland'],
+      ['Suikerbakker', 'werkte in een suikerraffinaderij'],
+      ['Konsent', 'schriftelijke toestemming'],
+      ['dezer', 'van deze maand, dus maart 1829'],
+      ['Doop Cedul', 'bewijs van doop; een Dood Cedul is een bewijs van overlijden'],
+      ['Ventose', 'maand in de Franse republikeinse kalender. Het jaar Elf liep van september 1802 tot september 1803.']
+    ]
+  },
+
+  huwelijk1840: {
+    soort: 'akte',
+    vakken: [
+      { breed: 12, titel: 'Aanhef', regels: [
+        'Op heden den {Dertigsten September} Achttienhonderd Veertig, zijn voor ons ondergeteekende Ambtenaar van den Burgerlijken Stand der Stad Amsterdam, in het huis der Gemeente, verschenen, ten einde een Huwelijk aan te gaan'] },
+      { breed: 6, titel: 'Bruidegom', regels: [
+        '{Johannes Jurgens, touwslager, geboren en wonende alhier oud zes en dertig jaren, meerderjarige zoon van Jan Jurgens en Cornelia Lena, beide overleden ter Eene, en}'] },
+      { breed: 6, titel: 'Bruid', regels: [
+        '{Anna Margaretha Dresselhuis, waschvrouw, geboren te Sloterdijk, wonende alhier oud vier en dertig jaren, meerderjarige dochter van Frans Willem Dresselhuis en Sara Faber, beide overleden ter andere zijde.}'] },
+      { breed: 12, titel: 'Afkondigingen en stukken', regels: [
+        'En zijn tot dat einde aan ons overgelegd, vooreerst: de Akten waaruit blijkt, dat de {beide} afkondiging{en} onverhinderd {zijn} geschied, alhier {den twintigsten en zeven en twintigsten dezer. – ten tweeden de doop Cedullen der verloofden}'] },
+      { breed: 12, titel: 'Jawoord en getuigen', regels: [
+        'Waarna wij hun hebben afgevraagd of zij elkander aannemen tot Echtgenooten, en getrouwelijk alle de pligten zullen vervullen, welke door de Wet aan den Huwelijken Staat verbonden zijn: hetwelk door hen, uitdrukkelijk met JA, beantwoord zijnde, hebben wij in naam der Wet uitspraak gedaan, dat zij door het Huwelijk aan elkander zijn verbonden. In tegenwoordigheid van: {Nicolaas van der Horst, Smid oud zeven en veertig, Nicolaas van der Horst, Smid oud vier en twintig, Jan Abraham Mulder winkelier oud vijf en vijftig, en Hendrik Berg, mandenmaker oud Een en dertig jaren wonende allen alhier}'] },
+      { breed: 12, titel: 'Slot en handtekeningen', regels: [
+        'En is hiervan door ons opgemaakt deze Akte, welke na voorlezing, door de Komparanten, de Getuigen en ons is onderteekend.',
+        '{J Jurgens}, {A: Margaretha Dresselhuis}, {N vanderhorst}, {N van der Horst}, {J. A. Mulder}, {H Berg}, {Deutz}'] }
+    ],
+    uitleg: [
+      ['Koppen', 'In de akte staan geen koppen. Die zijn voor deze site toegevoegd.'],
+      ['alhier', 'hier, dus in Amsterdam'],
+      ['touwslager', 'maakte touw'],
+      ['dezer', 'van deze maand, dus september 1840'],
+      ['doop Cedul', 'bewijs van doop']
+    ]
+  },
+
+  huwelijk1847: {
+    soort: 'akte',
+    vakken: [
+      { breed: 12, titel: 'Aanhef', regels: [
+        'Op heden {Vyfentwintig Augustus} Achttienhonderd Zeven-en-Veertig, zijn voor ons ondergeteekende Ambtenaar van den Burgerlijken Stand der Stad Amsterdam, in het huis der Gemeente, verschenen, ten einde een Huwelijk aan te gaan'] },
+      { breed: 6, titel: 'Bruidegom', regels: [
+        '{Willem Jubels, Wynkoopersknecht, geboren en wonende Alhier, oud Drieentwintig jaren, meerderjarige Zoon van Willem Jubels, en Petronella Christina Hogendorp, beide overleden. ter Eene;}'] },
+      { breed: 6, titel: 'Bruid', regels: [
+        '{Adriana Maria Kok, zonder beroep, geboren en wonende Alhier, oud Zesentwintig jaren meerderjarige Dochter van Anthonie Kok, opkorter, wonende Alhier en Maria Pelgrim overleden. ter andere Zyde.}'] },
+      { breed: 12, titel: 'Toestemming', regels: [
+        '{En verklaarde de Vader der Bruid, Alhier tegenwoordig, toetestemmen in dezen Echt.}'] },
+      { breed: 12, titel: 'Afkondigingen en stukken', regels: [
+        'De {beide} afkondiging{en} tot dit Huwelijk {zyn} onverhinderd geschied, alhier {den vyftienden en tweeentwintigsten dezer. Voorts zyn aan ons overgelegd ten eersten de Geboorte Cedullen, der Verloofden. ten tweeden. de Doodcedullen van de Ouders des Bruidegoms, en de Moeder der Bruid}'] },
+      { breed: 12, titel: 'Jawoord en getuigen', regels: [
+        'Waarna wij hun hebben afgevraagd of zij elkander aannemen tot Echtgenooten, en getrouwelijk alle de pligten zullen vervullen, welke door de Wet aan den Huwelijken Staat verbonden zijn: hetwelk door hen, uitdrukkelijk met JA, beantwoord zijnde, hebben wij in naam der Wet uitspraak gedaan, dat zij door het Huwelijk aan elkander zijn verbonden. In tegenwoordigheid van: {David de Lo, Oom des Echtgenoots, Winkelier, oud Een en vyftig, Jacques de Lo, corchettenmaker, oud Negen en Veertig, Johannes Koch, tapper, oud vyftig, en Adrianus Richard Veldhuis, kleermaker, oud Zesentwintig jaren. wonende Allen Alhier.}'] },
+      { breed: 12, titel: 'Slot en handtekeningen', regels: [
+        'En is hiervan door ons opgemaakt deze Akte, welke na voorlezing, door de Komparanten, de Getuigen en ons is onderteekend.',
+        '{W Jubels}, {A M Kok}, {A Kok}, {D. De Lo}, {J De Lo}, {J: Koch}, {A R Veldhuis}, {Jan Brouwer Ancher}'] }
+    ],
+    uitleg: [
+      ['Koppen', 'In de akte staan geen koppen. Die zijn voor deze site toegevoegd.'],
+      ['alhier', 'hier, dus in Amsterdam'],
+      ['dezer', 'van deze maand, dus augustus 1847'],
+      ['Cedul', 'bewijs: een Geboorte Cedul van geboorte, een Doodcedul van overlijden'],
+      ['Oom', 'David de Lo was een oom van de bruidegom. Hoe precies, staat er niet bij.'],
+      ['tapper', 'kroegbaas']
+    ]
+  },
+
+  huwelijk1853: {
+    soort: 'akte',
+    vakken: [
+      { breed: 12, titel: 'Aanhef', regels: [
+        'Op heden {Drie en twintig November} Achttienhonderd Drie-en-Vijftig, zijn voor ons ondergeteekende Ambtenaar van den Burgerlijken Stand der Stad Amsterdam, in het huis der Gemeente, verschenen, ten einde een Huwelijk aan te gaan'] },
+      { breed: 6, titel: 'Bruidegom', regels: [
+        '{Dirk Beekman koperslager geboren en wonende alhier, oud twee en twintig jaren, minderjarige zoon van Jan Theodorus Beekman metselaar wonende alhier en Jannetje Swart overleden ter Eenre}'] },
+      { breed: 6, titel: 'Bruid', regels: [
+        '{Suzanna Maria Visser zonder beroep geboren en wonende alhier, oud drie en twintig jaren, meerderjarige dochter van Johannes Visser timmerman wonende alhier en Maria van den Droog overleden ter andere zijde.}'] },
+      { breed: 12, titel: 'Toestemming', regels: [
+        '{En verklaarden de beide vaders voor ons tegenwoordig toe te stemmen in dezen Echt.}'] },
+      { breed: 12, titel: 'Afkondigingen en stukken', regels: [
+        'De {beide} afkondiging{en} tot dit Huwelijk {zijn} onverhinderd geschied, alhier {den dertienden en twintigsten dezer. voorts zijn aan ons overgelegd ten eersten de geboorte-acten der verloofden, ten tweeden de doodacten hunner moeders.}'] },
+      { breed: 12, titel: 'Jawoord en getuigen', regels: [
+        'Waarna wij hun hebben afgevraagd of zij elkander aannemen tot Echtgenooten, en getrouwelijk alle de pligten zullen vervullen, welke door de Wet aan den Huwelijken Staat verbonden zijn: hetwelk door hen, uitdrukkelijk met JA, beantwoord zijnde, hebben wij in naam der Wet uitspraak gedaan, dat zij door het Huwelijk aan elkander zijn verbonden. In tegenwoordigheid van: {Jacobus Johannes Kuipers schoenmaker oud drie en dertig, Gerardus Hendricus Mollenkramer tabakswerker oud dertig, Casper Swart turfdrager oud vijf en zeventig en Jacobus Hansen metselaar oud zeven en dertig jaren, wonende allen alhier}'] },
+      { breed: 12, titel: 'Slot en handtekeningen', regels: [
+        'En is hiervan door ons opgemaakt deze Akte, welke na voorlezing, door de Komparanten, de Getuigen en ons is onderteekend. {uitgezonderd de vader des Echtgenoots, die verklaarde niet te kunnen schrijven}',
+        '{D Beekman}, {S: M Visser}, {J Visser}, {J J Kuiper}, {G: H: Mollenkramer}, {C. Swart}, {Jacobus Hansen}, {[…]}'] }
+    ],
+    uitleg: [
+      ['Koppen', 'In de akte staan geen koppen. Die zijn voor deze site toegevoegd.'],
+      ['alhier', 'hier, dus in Amsterdam'],
+      ['ter Eenre', 'aan de ene kant'],
+      ['dezer', 'van deze maand, dus november 1853'],
+      ['C. Swart', 'Casper Swart, turfdrager, was de grootvader van de bruidegom. Hij was in 1824 ook getuige bij het huwelijk van Dirks ouders.'],
+      ['Droog', 'De akte schrijft Maria van den Droog, de site Van der Droog.'],
+      ['[…]', 'Het laatste teken is de paraaf van de ambtenaar.']
+    ]
+  },
+
+  huwelijk1873: {
+    soort: 'akte',
+    vakken: [
+      { breed: 12, titel: 'Aanhef', regels: [
+        'Op heden {den Tienden September} Achttienhonderd Drie-en-Zeventig, zijn voor ons ondergeteekende Ambtenaar van den Burgerlijken Stand van Amsterdam, in het huis der Gemeente, verschenen, ten einde een Huwelijk aan te gaan'] },
+      { breed: 6, titel: 'Bruidegom', regels: [
+        '{Leendert Jurgens kruijer geboren en wonende alhier oud vyfentwintig jaren meerderjarige zoon van Johannes Jurgens kruijer wonende alhier en Anna Margaretha Dresselhuis overleden ter Eene En}'] },
+      { breed: 6, titel: 'Bruid', regels: [
+        '{Sophia Wilhelmina van der Nolden zonder beroep geboren en wonende alhier oud twintig jaren minderjarige dochter van en Erkend door Nicolaas van der Nolden zonder beroep wonende alhier en Sophia Willemina Grotjohan overleden ter andere zyde}'] },
+      { breed: 12, titel: 'Toestemming', regels: [
+        '{En verklaarden ~~de~~ beider Vaders ~~van Bruidegom (?)~~ voor ons tegenwoordig toetestemmen in dezen Echt}'] },
+      { breed: 12, titel: 'Afkondigingen en stukken', regels: [
+        'De {beide} afkondiging{en} tot dit Huwelijk {zyn} onverhinderd geschied, alhier {den Eenendertigsten Augustus laatstleden en den Zevenden dezer Voorts zyn aan ons overgelegd ten Eersten de geboorte acten der Verloofden ten tweeden de dood acte van de Moeder des Bruidegoms}'] },
+      { breed: 12, titel: 'In de kantlijn', regels: [
+        '{Goedgekeurd de doorhaling van drie woorden en de bovenstelling van Een woord}',
+        '{L Jurgens}, {S W van der Nolden}, {Jurgens}, {N. van der Nolden (?)}, {J. Jurgens}, {J. Jurgens}, {Ph C. Meijer}, {N M Berkhoff}, {Wettenberg (?)}'] },
+      { breed: 12, titel: 'Jawoord en getuigen', regels: [
+        'Waarna wij hun hebben afgevraagd of zij elkander aannemen tot Echtgenooten, en getrouwelijk alle de pligten zullen vervullen, welke door de Wet aan den Huwelijken Staat verbonden zijn: hetwelk door hen, uitdrukkelijk met JA, beantwoord zijnde, hebben wij in naam der Wet uitspraak gedaan, dat zij door het Huwelijk aan elkander zijn verbonden. In tegenwoordigheid van: {Johannes Jurgens kruijer oud vier en veertig (?) Jan Jurgens als voren oud Zevendertig (?) beiden broeders des Echtgenoots Nicolaas Martinus Berkhoff zonder beroep oud vier en twintig en Philippus Cornelis Meyer diamantslyper oud achtentwintig jaren wonende allen alhier}'] },
+      { breed: 12, titel: 'Slot en handtekeningen', regels: [
+        'En is hiervan door ons opgemaakt deze Akte, welke na voorlezing, door de Komparanten, de Getuigen en ons is onderteekend.',
+        '{L Jurgens}, {S W van der Nolden}, {Jurgens}, {N van der Nolden (?)}, {J. Jurgens}, {J: Jurgens}, {Ph C. Meijer}, {N M Berkhoff}, {Wettenberg (?)}'] }
+    ],
+    uitleg: [
+      ['Koppen', 'In de akte staan geen koppen. Die zijn voor deze site toegevoegd.'],
+      ['alhier', 'hier, dus in Amsterdam'],
+      ['kruijer', 'kruier: vervoerde goederen, vaak met een handkar'],
+      ['Erkend door', 'Haar ouders waren niet getrouwd. Haar vader erkende haar later als zijn dochter.'],
+      ['beider', 'Dit woord staat boven de regel, op de plaats van het doorgehaalde ‘de’.'],
+      ['dezer', 'van deze maand, dus september 1873'],
+      ['als voren', 'zoals hiervoor: ook Jan was kruier']
+    ]
+  },
+
+  huwelijk1879: {
+    soort: 'akte',
+    vakken: [
+      { breed: 2, titel: 'Nummer', regels: ['Nº. {1396}'] },
+      { breed: 10, titel: 'Aanhef', regels: [
+        'Op heden {Dertig Julij} Achttienhonderd Negen-en-Zeventig, zijn voor ons ondergeteekende Ambtenaar van den Burgerlijken Stand van Amsterdam, in het huis der Gemeente, verschenen, ten einde een Huwelijk aan te gaan'] },
+      { breed: 6, titel: 'Bruidegom', regels: [
+        '{Johannes Jacobus Jubels, kistenmaker, geboren en wonende alhier, oud vijfentwintig jaren, meerderjarige Zoon van Willem Jubels aanspreker, wonende alhier en Adriana Maria Kok, overleden, ter Eenre en}'] },
+      { breed: 6, titel: 'Bruid', regels: [
+        '{Maria Susanna Beekman, dienstbode, geboren en wonende alhier, oud drieentwintig jaren, meerderjarige dochter van Dirk Beekman, koperslager, wonende alhier en Susanna Maria Visser, overleden, ter andere Zijde.}'] },
+      { breed: 12, titel: 'Toestemming', regels: [
+        '{En verklaarden de beide vaders, voor ons tegenwoordig, toe te stemmen in dezen echt.}'] },
+      { breed: 12, titel: 'Afkondigingen en stukken', regels: [
+        'De {beide} afkondiging{en} tot dit Huwelijk {zijn} onverhinderd geschied, alhier {den twintigsten en Zevenentwintigsten dezer. Voorts zijn aan ons overgelegd, ten eersten: de geboorte acten der verloofden, ten tweeden: de doodacten van de beide moeders.}'] },
+      { breed: 12, titel: 'Jawoord en getuigen', regels: [
+        'Waarna wij hun hebben afgevraagd of zij elkander aannemen tot Echtgenooten, en getrouwelijk alle de pligten zullen vervullen, welke door de Wet aan den Huwelijken Staat verbonden zijn: hetwelk door hen, uitdrukkelijk met JA, beantwoord zijnde, hebben wij in naam der Wet uitspraak gedaan, dat zij door het Huwelijk aan elkander zijn verbonden. In tegenwoordigheid van: {Willem Jubels, broeder des echtgenoots, kruijer, oud negenentwintig, Willem Jan Morison, timmerman, oud Zevenentwintig, Dirk Maas, timmerman, oud Zesenvijftig en Cornelis Pieter Smink, werkman, oud negenenveertig jaren, wonende allen alhier}'] },
+      { breed: 12, titel: 'Slot en handtekeningen', regels: [
+        'En is hiervan door ons opgemaakt deze Akte, welke na voorlezing, door de Komparanten, de Getuigen en ons is onderteekend.',
+        '{J J Jubels}, {M S Beekman}, {W Jubels}, {D Beekman}, {W. Jubels}, {W J Morison}, {D Maas}, {C: P Smink}, {[…]}'] }
+    ],
+    uitleg: [
+      ['Koppen', 'In de akte staan geen koppen. Die zijn voor deze site toegevoegd.'],
+      ['alhier', 'hier, dus in Amsterdam'],
+      ['aanspreker', 'bracht het nieuws van een overlijden rond en regelde begrafenissen'],
+      ['ter Eenre', 'aan de ene kant'],
+      ['dezer', 'van deze maand, dus juli 1879'],
+      ['Morison', 'Willem Jan Morison was een zwager van de bruidegom. Hij trouwde in 1874 met een van diens zussen.'],
+      ['[…]', 'De laatste handtekening is die van de ambtenaar.']
+    ]
+  },
+
+  huwelijk1904: {
+    soort: 'akte',
+    vakken: [
+      { breed: 2, titel: 'Nummer', regels: ['Nº. {4224}'] },
+      { breed: 10, titel: 'Aanhef', regels: [
+        'Heden {achtentwintig December} negentienhonderd vier, zijn voor ons, Ambtenaar van den burgerlijken stand van Amsterdam, in het openbaar, in het huis der gemeente, verschenen, ten einde een huwelijk aan te gaan:'] },
+      { breed: 6, titel: 'Bruidegom', regels: [
+        '{Johannes Jacobus Jubels, diamantversteller, geboren en wonende alhier, oud tweeentwintig jaren, minderjarige zoon van Johannes Jacobus Jubels, werkman en Maria Susanna Beekman, wonende alhier, ter eenre en}'] },
+      { breed: 6, titel: 'Bruid', regels: [
+        '{Maria Sophia Jurgens, zonder beroep, geboren en wonende alhier, oud vierentwintig jaren, meerderjarige dochter van Leendert Jurgens, werkman en Sophia Wilhelmina van der Nolden, wonende alhier, ter andere zijde.}'] },
+      { breed: 12, titel: 'Toestemming', regels: [
+        '{En verklaarden beider ouders voor ons tegenwoordig toe te stemmen in dezen echt}'] },
+      { breed: 12, titel: 'Afkondigingen', regels: [
+        'De beide afkondigingen tot dit huwelijk zijn onverhinderd geschied, alhier {den achttienden en vijfentwintigsten dezer.}'] },
+      { breed: 12, titel: 'Jawoord en getuigen', regels: [
+        'Wij hebben hun afgevraagd of zij elkander nemen tot echtgenooten, en getrouwelijk alle de plichten zullen vervullen, welke door de wet aan den huwelijken staat verbonden zijn. Nadat deze vraag door hen bevestigend beantwoord werd, hebben wij, in naam der wet, uitspraak gedaan dat zij door het huwelijk aan elkander zijn verbonden.',
+        'Als getuigen waren tegenwoordig: {Leendert Jurgens, broeder der echtgenoote, gasfitter, oud dertig jaren, Willem Jubels, broeder des echtgenoots, diamantbewerker, oud vierentwintig jaren, Lodewijk Franciscus van Rooijen, klerk, oud vijfentwintig jaren en Petrus Paulus Cornelis de Vries, diamantbewerker, oud eenendertig jaren, wonende allen alhier.}'] },
+      { breed: 12, titel: 'Slot en handtekeningen', regels: [
+        'En is hiervan door ons opgemaakt deze akte, die, na voorlezing, door de comparanten, de getuigen en ons is onderteekend.',
+        '{J J Jubels}, {M S Jurgens}, {J J Jubels}, {M S Beekman}, {L Jurgens}, {S W van der Nolden}, {L. Jurgens Jr}, {W. Jubels}, {L F van Rooijen}, {P. P. C. de Vries}, {J Bredée (?)}'] }
+    ],
+    uitleg: [
+      ['Koppen', 'In de akte staan geen koppen. Die zijn voor deze site toegevoegd.'],
+      ['Getekend', 'Het paar en hun vier ouders hebben allemaal zelf getekend.'],
+      ['alhier', 'hier, dus in Amsterdam'],
+      ['minderjarig', 'Tot 1905 was iemand pas met 23 jaar meerderjarig. De bruidegom was 22.'],
+      ['versteller', 'Een diamantversteller zette de diamant vast, zodat de slijper hem kon bewerken.'],
+      ['gasfitter', 'legde gasleidingen aan'],
+      ['dezer', 'van deze maand, dus december 1904'],
+      ['Stempel', 'Rechtsboven staat een zegel van 50 cent. Op officiële stukken moest belasting worden betaald: het zegelrecht.']
+    ]
+  },
+
+  huwelijk1934: {
+    soort: 'akte',
+    vakken: [
+      { breed: 2, titel: 'Nummer', regels: ['Nº. {245}'] },
+      { breed: 10, titel: 'Aanhef', regels: [
+        'Heden {negen Mei} negentienhonderd vier en dertig, verschenen voor mij, Ambtenaar van den Burgerlijken Stand van Amsterdam, ten einde een huwelijk aan te gaan:'] },
+      { breed: 6, titel: 'Bruidegom', regels: [
+        '{Hermanus Johannes Nijland, handlanger, geboren te Mülheim aan de Ruhr-Styrum in Duitschland, wonende alhier, oud vijfentwintig jaren, meerderjarige zoon van: Hermanus Hendrikus Nijland, overleden en Geertruida Joosten, oud éénenvijftig jaren, werkster, wonende te Apeldoorn en}'] },
+      { breed: 6, titel: 'Bruid', regels: [
+        '{Bertha Cornelia Jubels, zonder beroep, geboren en wonende alhier, oud drieëntwintig jaren, meerderjarige dochter van: Johannes Jacobus Jubels, oud éénenvijftig jaren, banklooper en Maria Sophia Jurgens, oud drieënvijftig jaren, zonder beroep, beiden wonende alhier.}'] },
+      { breed: 12, titel: 'Toestemming', regels: [
+        '{De moeder des bruidegoms en de ouders der bruid verklaarden mij toestemming tot dit huwelijk te geven.}'] },
+      { breed: 12, titel: 'Afkondiging', regels: [
+        'De afkondiging tot dit huwelijk is onverhinderd geschied, alhier {den achtentwintigsten April laatstleden.}'] },
+      { breed: 12, titel: 'Jawoord en getuigen', regels: [
+        'Bruidegom en bruid verklaarden mij, elkander aan te nemen tot echtgenooten en getrouwelijk alle plichten te zullen vervullen, welke door de wet aan den huwelijken staat zijn verbonden. Daarop heb ik, in naam der wet, verklaard, dat zij door het huwelijk aan elkander zijn verbonden.',
+        'Als getuigen waren tegenwoordig: {Sophia Wilhelmina Jubels, oud zesentwintig jaren en Maria Suzanna Jubels, oud vijfentwintig jaren, beiden zuster der bruid, zonder beroep en wonende alhier}'] },
+      { breed: 12, titel: 'Slot en handtekeningen', regels: [
+        'Waarvan akte, welke overeenkomstig de wet is voorgelezen.',
+        '{H. J. Nijland}, {B. C. Jubels}, {G Joosten}, {J J Jubels}, {M S Jurgens}, {S. W. Jubels}, {M. S Jubels}, {Van Soest}'] }
+    ],
+    uitleg: [
+      ['Koppen', 'In de akte staan geen koppen. Die zijn voor deze site toegevoegd.'],
+      ['Getekend', 'Herman en Bertha tekenden zelf, net als zijn moeder en haar ouders.'],
+      ['alhier', 'hier, dus in Amsterdam'],
+      ['handlanger', 'hulp van een vakman, bijvoorbeeld een metselaar'],
+      ['banklooper', 'bracht geld en papieren rond voor een bank'],
+      ['Van Soest', 'de ambtenaar van de burgerlijke stand']
     ]
   }
 };

@@ -13,7 +13,7 @@
 1 DATE 1 JAN 2027
 1 FILE Exported by MyHeritage.com from Kwartierstaat Nijland in Martin Web Site on Wed, 30 Dec 2026
 1 NOTE Export van MyHeritage van 30 december 2026. Op 1 januari 2027 bijgewerkt met gegevens uit het Stadsarchief Amsterdam en met de wijzigingen in de stamboom op MyHeritage.
-2 CONT De familie van den Boogaard uit Appeltern (I500345 tot en met I500376) is op 1 januari 2027 toegevoegd en staat nog niet in de stamboom op MyHeritage.
+2 CONT De familie van den Boogaard uit Appeltern en haar voorouders uit Haren en Berghem (I500345 tot en met I500410) zijn op 1 januari 2027 toegevoegd, ook in de stamboom op MyHeritage.
 1 _PROJECT_GUID 6B33723DD6898401402FFE3172891A00
 1 _EXPORTED_FROM_SITE_ID 1722562062
 0 @I2@ INDI
@@ -9413,11 +9413,24 @@ Aangiftedatum: 25-01-1862
 2 SURN van Doornick
 1 SEX F
 1 BIRT
-2 PLAC Macharen
-2 NOTE Volgens haar huwelijksinschrijving van 1780
+2 DATE ABT 1730
+2 PLAC Haren
+2 NOTE Gedoopt op 18 augustus 1729 of op 6 september 1732
 1 DEAT Y
+2 DATE 6 JUN 1813
+2 PLAC Megen
+2 AGE 86
 1 FAMS @F500076@
 1 FAMS @F500079@
+1 FAMC @F500084@
+1 SOUR @S91@
+2 QUAY 2
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:f1aa0a60-4628-11e3-a747-d206bceb4d38
+2 QUAY 1
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:f1aa6b68-4628-11e3-a747-d206bceb4d38
+2 QUAY 1
 1 SOUR @S71@
 2 QUAY 2
 1 SOUR @S64@
@@ -9432,7 +9445,14 @@ Aangiftedatum: 25-01-1862
 2 QUAY 2
 1 SOUR @S67@
 2 QUAY 2
-1 NOTE Heet bij de doop van haar zoon Wilhelmus in 1758 Joanna Willems; haar vader heette dus waarschijnlijk Willem. Was in 1798 getuige bij de doop van haar kleindochter Segerdina.
+1 SOUR @S94@
+2 QUAY 2
+1 SOUR @S101@
+2 PAGE https://www.myheritage.nl/profile-OYYV7IFOKXKH5KYHCLUR6GQ5JGARF5Y-1509452/joanna-willems-van-doernick-born-van-doornik
+2 QUAY 0
+1 NOTE Haar ouders lieten in Haren twee dochters Joanna dopen, in 1729 en in 1732. Het is niet zeker welke van de twee zij is. De 86 jaar in haar overlijdensakte klopt met geen van beide.
+1 NOTE Haar overlijdensakte noemt Haren als geboorteplaats, haar huwelijksinschrijving van 1780 Macharen. Zij overleed bij haar zoon Willem in Megen.
+1 NOTE Heet bij de doop van haar zoon Wilhelmus in 1758 Joanna Willems. Was in 1798 getuige bij de doop van haar kleindochter Segerdina.
 1 NOTE Kwam bij haar eerste huwelijk uit Haren bij Megen. Beide inschrijvingen van haar tweede huwelijk in 1780 noemen haar weduwe van Sibbert of Segebertus van den Bogaart.
 1 RIN MH:I500348
 0 @I500349@ INDI
@@ -9539,6 +9559,7 @@ Aangiftedatum: 25-01-1862
 2 DATE 6 MAR 1889
 2 PLAC Batenburg
 2 AGE 89
+1 OCCU arbeidster
 1 FAMS @F500080@
 1 FAMC @F500075@
 1 SOUR @S79@
@@ -9599,10 +9620,16 @@ Aangiftedatum: 25-01-1862
 2 DATE 15 JUL 1798
 2 PLAC Alphen
 1 DEAT Y
+2 DATE 20 FEB 1873
+2 PLAC Appeltern
+2 AGE 74
+1 OCCU arbeider
 1 FAMS @F500080@
 1 SOUR @S86@
 2 QUAY 2
-1 NOTE Was weduwnaar van Maria van der Wielen.
+1 SOUR @S99@
+2 QUAY 2
+1 NOTE Was weduwnaar van Maria van der Wielen. Zoon van Lambertus Roelofs en Maria van (der) IJk.
 1 RIN MH:I500357
 0 @I500358@ INDI
 1 NAME Wilhelmus /van den Boogaard/
@@ -9613,11 +9640,17 @@ Aangiftedatum: 25-01-1862
 2 DATE 17 MAR 1758
 2 PLAC Appeltern
 1 DEAT Y
+2 DATE 18 JAN 1820
+2 PLAC Megen
+2 AGE 61
+1 OCCU visser
 1 FAMS @F500081@
 1 FAMC @F500076@
 1 SOUR @S81@
 2 QUAY 2
 1 SOUR @S88@
+2 QUAY 2
+1 SOUR @S95@
 2 QUAY 2
 1 RIN MH:I500358
 0 @I500359@ INDI
@@ -9700,10 +9733,20 @@ Aangiftedatum: 25-01-1862
 2 DATE 24 JUN 1773
 2 PLAC Appeltern
 1 DEAT Y
+2 DATE 17 JAN 1835
+2 PLAC Megen
+2 AGE 63
+1 OCCU klompenmaker, visser
+1 FAMS @F500085@
 1 FAMC @F500076@
 1 SOUR @S90@
 2 PAGE https://www.openarchieven.nl/gld:D032F542-5F24-4CFE-98DA-14D6E1E45E78
 2 QUAY 2
+1 SOUR @S94@
+2 QUAY 2
+1 SOUR @S96@
+2 QUAY 2
+1 NOTE Zijn overlijdensakte noemt zijn vader Lambert, maar zijn huwelijksakte noemt hem Sebert. De index van de huwelijksakte leest daar Albert; op de scan staat Sebert.
 1 RIN MH:I500364
 0 @I500365@ INDI
 1 NAME Alegonda /van Woesick/
@@ -9724,10 +9767,13 @@ Aangiftedatum: 25-01-1862
 1 BIRT
 2 PLAC Appeltern
 1 DEAT Y
+2 DATE BEF 6 JUN 1813
 1 FAMS @F500079@
 1 SOUR @S73@
 2 QUAY 2
 1 SOUR @S74@
+2 QUAY 2
+1 SOUR @S91@
 2 QUAY 2
 1 RIN MH:I500366
 0 @I500367@ INDI
@@ -9735,10 +9781,20 @@ Aangiftedatum: 25-01-1862
 2 GIVN Mechtildis
 2 SURN van Leeuwen
 1 SEX F
+1 BIRT
+2 DATE ABT 1764
+2 PLAC Oijen
+2 NOTE Volgens haar leeftijd en geboorteplaats in de overlijdensakte
 1 DEAT Y
+2 DATE 24 FEB 1818
+2 PLAC Megen
+2 AGE 54
 1 FAMS @F500081@
 1 SOUR @S88@
 2 QUAY 2
+1 SOUR @S97@
+2 QUAY 2
+1 NOTE Dochter van Cornelis van Leeuwen en Maria.
 1 RIN MH:I500367
 0 @I500368@ INDI
 1 NAME Joannes /van der Heijden/
@@ -9879,6 +9935,613 @@ Aangiftedatum: 25-01-1862
 2 QUAY 2
 1 NOTE Geboren een half jaar voor het huwelijk van zijn moeder met Bernardus Joosten. De geboorteakte noemt geen vader.
 1 RIN MH:I500376
+0 @I500377@ INDI
+1 NAME Willem /van Doornik/
+2 GIVN Willem
+2 SURN van Doornik
+1 SEX M
+1 CHR
+2 DATE 1 FEB 1705
+2 PLAC Berghem
+2 NOTE Waarschijnlijk; zie de aantekening
+1 DEAT Y
+2 DATE BEF 6 JUN 1813
+1 FAMS @F500084@
+1 FAMC @F500086@
+1 SOUR @S91@
+2 QUAY 2
+1 SOUR @S92@
+2 QUAY 2
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:84f62b8c-844a-d406-c200-c9d7641592a6
+2 QUAY 1
+1 SOUR @S102@
+2 PAGE https://www.openarchieven.nl/bhi:db6f9e1a-ecc6-d241-18c8-3fa2adb95c20
+2 QUAY 1
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:f15b952e-4628-11e3-a747-d206bceb4d38
+2 QUAY 1
+1 SOUR @S102@
+2 PAGE https://www.openarchieven.nl/bhi:9f02881a-b921-bf26-d025-1d84a4b71a7e
+2 QUAY 1
+1 SOUR @S103@
+2 QUAY 0
+1 NOTE Kwam bij zijn huwelijk uit Berghem. De overlijdensakte van zijn dochter Joanna uit 1813 noemt hem Guillaume van Doornik. In het trouwboek en het doopboek van Haren heet hij Willem of Wilhelmus Fransen: zoon van Frans.
+1 NOTE Waarschijnlijk de Guilielmus die op 1 februari 1705 in Berghem is gedoopt als zoon van Franciscus Gerit Sebers. Reijnerus, Adrianus en Ida uit dat gezin heetten later Van Doornick.
+1 NOTE Gerardus en Adrianus Fransen waren getuige bij de doop van zijn kinderen. Het bewijs voor zijn ouders is indirect.
+1 NOTE Op 19 februari 1785 overleed in Megen een Wilhelmus van Doornick. Het is niet zeker dat hij dit was.
+1 NOTE Geen akte noemt beide namen. Dat het om dezelfde man gaat, blijkt uit de naam van zijn vrouw en uit latere dopen in Haren, waarin Franciscus, Petrus en Petronella van Dornick of van Doornik heten.
+1 RIN MH:I500377
+0 @I500378@ INDI
+1 NAME Arnoldina /van Osch/
+2 GIVN Arnoldina
+2 SURN van Osch
+1 SEX F
+1 CHR
+2 DATE 1 JAN 1700
+2 PLAC Haren
+2 NOTE Waarschijnlijk; zie de aantekening
+1 DEAT Y
+1 FAMS @F500084@
+1 FAMC @F500087@
+1 SOUR @S91@
+2 QUAY 2
+1 SOUR @S92@
+2 QUAY 2
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:9ce0246a-e354-5583-0182-5d279dd83a25
+2 QUAY 1
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:f1ae0840-4628-11e3-a747-d206bceb4d38
+2 QUAY 1
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:0d4ec2c8-8dbb-0b15-4e28-990ee407f677
+2 QUAY 0
+1 NOTE Waarschijnlijk de Arnolda die op 1 januari 1700 in Haren is gedoopt als dochter van Willem Gerits. Zij was dan 48 jaar bij de doop van haar jongste zoon in 1748. Het bewijs voor haar ouders is indirect.
+1 NOTE Op 2 juni 1762 overleed in Haren Ercke van Dornik, een volwassen vrouw. Ercke kan een roepnaam voor Arnolda zijn, maar zeker is dat niet.
+1 NOTE Kwam uit Haren. De overlijdensakte van haar dochter Joanna uit 1813 noemt haar Arnoldine van Osch. Het trouwboek van Haren schrijft Arnolda Willems van Oss: dochter van Willem.
+1 NOTE Waarschijnlijk de Arnolda Willems die op 16 augustus 1760 in Haren getuige was bij de doop van Joannes van Dornick, een zoon van Franciscus.
+1 RIN MH:I500378
+0 @I500379@ INDI
+1 NAME Elisabetha /van Doornik/
+2 GIVN Elisabetha
+2 SURN van Doornik
+1 SEX F
+1 CHR
+2 DATE 3 MAR 1731
+2 PLAC Haren
+1 DEAT Y
+2 DATE 28 FEB 1745
+2 PLAC Haren
+2 AGE 13
+1 FAMC @F500084@
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:f15f5786-4628-11e3-a747-d206bceb4d38
+2 QUAY 2
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:6ee65ea9-6ee5-2448-720b-171f7a9e12ad
+2 QUAY 2
+1 NOTE Heet in het doopboek en het begraafboek Fransen.
+1 RIN MH:I500379
+0 @I500380@ INDI
+1 NAME Franciscus /van Doornik/
+2 GIVN Franciscus
+2 SURN van Doornik
+1 SEX M
+1 CHR
+2 DATE 16 MAR 1734
+2 PLAC Haren
+1 DEAT Y
+1 FAMC @F500084@
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:f15f97f0-4628-11e3-a747-d206bceb4d38
+2 QUAY 2
+1 NOTE Heet in het doopboek Fransen.
+1 RIN MH:I500380
+0 @I500381@ INDI
+1 NAME Petrus /van Doornik/
+2 GIVN Petrus
+2 SURN van Doornik
+1 SEX M
+1 CHR
+2 DATE 9 NOV 1736
+2 PLAC Haren
+1 DEAT Y
+1 FAMC @F500084@
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:f1aa9ba6-4628-11e3-a747-d206bceb4d38
+2 QUAY 2
+1 NOTE Heet in het doopboek Fransen.
+1 RIN MH:I500381
+0 @I500382@ INDI
+1 NAME Anna /van Doornik/
+2 GIVN Anna
+2 SURN van Doornik
+1 SEX F
+1 CHR
+2 DATE 12 APR 1738
+2 PLAC Haren
+1 DEAT Y
+1 FAMC @F500084@
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:f1aac98c-4628-11e3-a747-d206bceb4d38
+2 QUAY 2
+1 NOTE Heet in het doopboek Fransen.
+1 RIN MH:I500382
+0 @I500383@ INDI
+1 NAME Maria /van Doornik/
+2 GIVN Maria
+2 SURN van Doornik
+1 SEX F
+1 CHR
+2 DATE 23 MAY 1740
+2 PLAC Haren
+1 DEAT Y
+1 FAMC @F500084@
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:f1aaf894-4628-11e3-a747-d206bceb4d38
+2 QUAY 2
+1 NOTE Heet in het doopboek Fransen.
+1 RIN MH:I500383
+0 @I500384@ INDI
+1 NAME Petronella /van Doornik/
+2 GIVN Petronella
+2 SURN van Doornik
+1 SEX F
+1 CHR
+2 DATE 3 NOV 1745
+2 PLAC Haren
+1 DEAT Y
+1 FAMC @F500084@
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:f1abc3f0-4628-11e3-a747-d206bceb4d38
+2 QUAY 2
+1 NOTE Heet in het doopboek Fransen.
+1 RIN MH:I500384
+0 @I500385@ INDI
+1 NAME Arnoldus /van Doornik/
+2 GIVN Arnoldus
+2 SURN van Doornik
+1 SEX M
+1 CHR
+2 DATE 30 MAY 1748
+2 PLAC Haren
+1 DEAT Y
+1 FAMC @F500084@
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:f1ace5dc-4628-11e3-a747-d206bceb4d38
+2 QUAY 2
+1 NOTE Heet in het doopboek Fransen.
+1 RIN MH:I500385
+0 @I500386@ INDI
+1 NAME Elisabeth /van Oirschot/
+2 GIVN Elisabeth
+2 SURN van Oirschot
+1 SEX F
+1 BIRT
+2 DATE 19 JAN 1785
+2 PLAC Berghem
+1 DEAT Y
+2 DATE 4 DEC 1869
+2 PLAC Megen
+1 FAMS @F500085@
+1 SOUR @S94@
+2 QUAY 2
+1 SOUR @S98@
+2 QUAY 2
+1 NOTE Dochter van Jan van Oirschot en Peternel Nieuwenhuizen.
+1 RIN MH:I500386
+0 @I500387@ INDI
+1 NAME Maria /Roelofs/
+2 GIVN Maria
+2 SURN Roelofs
+1 SEX F
+1 BIRT
+2 DATE 13 MAR 1835
+2 PLAC Appeltern
+1 DEAT Y
+1 FAMC @F500080@
+1 SOUR @S100@
+2 PAGE https://www.openarchieven.nl/gld:8C26B02A-A28B-479B-B5EA-A65065B5BED5
+2 QUAY 2
+1 RIN MH:I500387
+0 @I500388@ INDI
+1 NAME Josephus Hermanus /Roelofs/
+2 GIVN Josephus Hermanus
+2 SURN Roelofs
+1 SEX M
+1 BIRT
+2 DATE 16 MAY 1838
+2 PLAC Appeltern
+1 DEAT Y
+1 FAMC @F500080@
+1 SOUR @S100@
+2 PAGE https://www.openarchieven.nl/gld:53273057-C34D-4874-95E8-A3BAB336BE58
+2 QUAY 2
+1 RIN MH:I500388
+0 @I500389@ INDI
+1 NAME Hermina /Roelofs/
+2 GIVN Hermina
+2 SURN Roelofs
+1 SEX F
+1 BIRT
+2 DATE 27 AUG 1840
+2 PLAC Appeltern
+1 DEAT Y
+1 FAMC @F500080@
+1 SOUR @S100@
+2 PAGE https://www.openarchieven.nl/gld:0A49359A-8E72-45FF-8D7B-99724FB7E353
+2 QUAY 2
+1 RIN MH:I500389
+0 @I500390@ INDI
+1 NAME Franciscus /Gerit Sebers/
+2 GIVN Franciscus
+2 SURN Gerit Sebers
+1 SEX M
+1 DEAT Y
+2 DATE 25 AUG 1728
+2 PLAC Berghem
+2 NOTE Datum van de begrafenis
+1 FAMS @F500086@
+1 SOUR @S102@
+2 PAGE https://www.openarchieven.nl/bhi:cd409a0b-bf1a-ab50-52f0-868ad5e37865
+2 QUAY 2
+1 SOUR @S102@
+2 PAGE https://www.openarchieven.nl/bhi:a06ca154-4c57-3cbf-3207-04bd74f46c31
+2 QUAY 2
+1 SOUR @S102@
+2 PAGE https://www.openarchieven.nl/bhi:b6ba5192-cc98-a7ba-c601-97ab2bab77e5
+2 QUAY 1
+1 NOTE Waarschijnlijk de vader van Willem van Doornik. Het bewijs is indirect: geen akte noemt hem zelf Van Doornik.
+1 NOTE Het doopboek van Berghem noemt zijn kinderen Geerits of Sebers. In latere akten heten zij Fransen en vanaf ongeveer 1740 soms Van Doornick.
+1 NOTE De index geeft 1727 als jaar van zijn begrafenis. In het begraafboek staat hij onder 1728.
+1 NOTE Op 3 maart 1704 werd in Berghem een kind van hem begraven, zonder naam. Petronella Fransen, getuige bij dopen tussen 1724 en 1741, was waarschijnlijk ook een dochter; haar doop is niet gevonden.
+1 RIN MH:I500390
+0 @I500391@ INDI
+1 NAME Petronella /Reijnders/
+2 GIVN Petronella
+2 SURN Reijnders
+1 SEX F
+1 DEAT Y
+1 FAMS @F500086@
+1 SOUR @S102@
+2 PAGE https://www.openarchieven.nl/bhi:a06ca154-4c57-3cbf-3207-04bd74f46c31
+2 QUAY 2
+1 SOUR @S102@
+2 PAGE https://www.openarchieven.nl/bhi:4292458a-af70-76a6-b461-064270b90f09
+2 QUAY 2
+1 SOUR @S102@
+2 PAGE https://www.openarchieven.nl/bhi:67150a8c-66c6-5ba2-2b5a-50ae4c690181
+2 QUAY 2
+1 NOTE Waarschijnlijk de moeder van Willem van Doornik. Het bewijs is indirect.
+1 NOTE Alleen de doop van Reijnerus in 1701 noemt haar vadersnaam Reijnders. Bij Godefridus in 1699 en bij Ida in 1715 staat dat zij uit Gemert kwam.
+1 RIN MH:I500391
+0 @I500392@ INDI
+1 NAME Gerardus /Fransen/
+2 GIVN Gerardus
+2 SURN Fransen
+1 SEX M
+1 CHR
+2 DATE 30 SEP 1698
+2 PLAC Berghem
+1 DEAT Y
+1 FAMC @F500086@
+1 SOUR @S102@
+2 PAGE https://www.openarchieven.nl/bhi:39326c14-f0e8-fc25-c939-a27fcadbc927
+2 QUAY 2
+1 SOUR @S102@
+2 PAGE https://www.openarchieven.nl/bhi:0f39d2a4-3724-41ce-0675-5359cb79a6ba
+2 QUAY 1
+1 NOTE Heet in het doopboek Geerits. Had in 1724 een zoon met Joanna Jansen en trouwde op 4 december 1729 in Berghem met Petronella Hendrick Willems.
+1 RIN MH:I500392
+0 @I500393@ INDI
+1 NAME Godefridus /Fransen/
+2 GIVN Godefridus
+2 SURN Fransen
+1 SEX M
+1 CHR
+2 DATE 20 MAY 1699
+2 PLAC Berghem
+1 DEAT Y
+1 FAMC @F500086@
+1 SOUR @S102@
+2 PAGE https://www.openarchieven.nl/bhi:4292458a-af70-76a6-b461-064270b90f09
+2 QUAY 2
+1 NOTE Heet in het doopboek Geerits. Gedoopt nog geen acht maanden na Gerardus, dus waarschijnlijk te vroeg geboren.
+1 RIN MH:I500393
+0 @I500394@ INDI
+1 NAME Lucas /Fransen/
+2 GIVN Lucas
+2 SURN Fransen
+1 SEX M
+1 CHR
+2 DATE 17 JUL 1700
+2 PLAC Berghem
+1 DEAT Y
+1 FAMC @F500086@
+1 SOUR @S102@
+2 PAGE https://www.openarchieven.nl/bhi:f8c97fa1-9050-d46c-0e9b-c2fdc5a0aecb
+2 QUAY 2
+1 NOTE Heet in het doopboek Geerits.
+1 RIN MH:I500394
+0 @I500395@ INDI
+1 NAME Reijnerus /van Doornick/
+2 GIVN Reijnerus
+2 SURN van Doornick
+1 SEX M
+1 CHR
+2 DATE 27 AUG 1701
+2 PLAC Berghem
+1 DEAT Y
+1 FAMC @F500086@
+1 SOUR @S102@
+2 PAGE https://www.openarchieven.nl/bhi:a06ca154-4c57-3cbf-3207-04bd74f46c31
+2 QUAY 2
+1 SOUR @S102@
+2 PAGE https://www.openarchieven.nl/bhi:9f02881a-b921-bf26-d025-1d84a4b71a7e
+2 QUAY 1
+1 NOTE Heet in het doopboek Sebers, als getuige in 1724 Reijnerus Fransen en in 1747 Reinerus Francisci van Doornick.
+1 RIN MH:I500395
+0 @I500396@ INDI
+1 NAME Anna Maria /Fransen/
+2 GIVN Anna Maria
+2 SURN Fransen
+1 SEX F
+1 CHR
+2 DATE 29 AUG 1703
+2 PLAC Berghem
+1 DEAT Y
+1 FAMC @F500086@
+1 SOUR @S102@
+2 PAGE https://www.openarchieven.nl/bhi:7455e8dd-ebf6-da3b-7982-3ddf47b98ee6
+2 QUAY 2
+1 NOTE Heet in het doopboek Sebers.
+1 RIN MH:I500396
+0 @I500397@ INDI
+1 NAME Margaretha /Fransen/
+2 GIVN Margaretha
+2 SURN Fransen
+1 SEX F
+1 CHR
+2 DATE 22 SEP 1706
+2 PLAC Berghem
+1 DEAT Y
+1 FAMC @F500086@
+1 SOUR @S102@
+2 PAGE https://www.openarchieven.nl/bhi:ff6cf929-785b-8eb0-cc81-992ac589592f
+2 QUAY 2
+1 NOTE Heet in het doopboek Sebers.
+1 RIN MH:I500397
+0 @I500398@ INDI
+1 NAME Petrus /Fransen/
+2 GIVN Petrus
+2 SURN Fransen
+1 SEX M
+1 CHR
+2 DATE 31 JUL 1709
+2 PLAC Berghem
+1 DEAT Y
+1 FAMC @F500086@
+1 SOUR @S102@
+2 PAGE https://www.openarchieven.nl/bhi:d8140e07-a248-81e4-ddfb-618efbeb0bb9
+2 QUAY 2
+1 NOTE Heet in het doopboek Geerits.
+1 RIN MH:I500398
+0 @I500399@ INDI
+1 NAME Adrianus /van Doornik/
+2 GIVN Adrianus
+2 SURN van Doornik
+1 SEX M
+1 CHR
+2 DATE 15 AUG 1711
+2 PLAC Berghem
+1 DEAT Y
+1 FAMC @F500086@
+1 SOUR @S102@
+2 PAGE https://www.openarchieven.nl/bhi:d73a08d0-6129-e547-d491-1f017abc9664
+2 QUAY 2
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:76604bd4-4629-11e3-a747-d206bceb4d38
+2 QUAY 1
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:f15b952e-4628-11e3-a747-d206bceb4d38
+2 QUAY 1
+1 NOTE Heet in het doopboek Geerits. Trouwde op 21 februari 1735 in Haren als Adrianus Fransen met Cornelia van Beugen. Bij de doop van zijn dochter Petronilla in 1741 heet hij Van Dornik.
+1 RIN MH:I500399
+0 @I500400@ INDI
+1 NAME Helena /Fransen/
+2 GIVN Helena
+2 SURN Fransen
+1 SEX F
+1 CHR
+2 DATE 3 FEB 1714
+2 PLAC Berghem
+1 DEAT Y
+1 FAMC @F500086@
+1 SOUR @S102@
+2 PAGE https://www.openarchieven.nl/bhi:f7dbc2c1-253b-0dea-e279-0a90d396e902
+2 QUAY 2
+1 NOTE Heet in het doopboek Sebers.
+1 RIN MH:I500400
+0 @I500401@ INDI
+1 NAME Ida /van Doornick/
+2 GIVN Ida
+2 SURN van Doornick
+1 SEX F
+1 CHR
+2 DATE 9 SEP 1715
+2 PLAC Berghem
+1 DEAT Y
+1 FAMC @F500086@
+1 SOUR @S102@
+2 PAGE https://www.openarchieven.nl/bhi:67150a8c-66c6-5ba2-2b5a-50ae4c690181
+2 QUAY 2
+1 SOUR @S102@
+2 PAGE https://www.openarchieven.nl/bhi:9f02881a-b921-bf26-d025-1d84a4b71a7e
+2 QUAY 1
+1 NOTE Heet in het doopboek Sebers. Had in 1747 als Ida Francisci van Doornick in Berghem een dochter met Gerardus Petri van Seelant.
+1 RIN MH:I500401
+0 @I500402@ INDI
+1 NAME Willem /Gerits/
+2 GIVN Willem
+2 SURN Gerits
+1 SEX M
+1 DEAT Y
+1 FAMS @F500087@
+1 FAMS @F500088@
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:7641605c-4629-11e3-a747-d206bceb4d38
+2 QUAY 2
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:7646fe22-4629-11e3-a747-d206bceb4d38
+2 QUAY 2
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:7658ef74-4629-11e3-a747-d206bceb4d38
+2 QUAY 1
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:2278fca9-ccbc-04de-d2cd-cbc9ba9cc421
+2 QUAY 0
+1 NOTE Waarschijnlijk de vader van Arnoldina van Osch. Het bewijs is indirect: geen akte zegt dat Willem Gerits en Willem van Oss dezelfde man zijn.
+1 NOTE Zes van zijn zeven kinderen hebben dezelfde voornaam als latere kinderen van een Willem van Oss in Haren: Joanna, Arnolda, Arnoldus, Elisabetha, Gerardus en Marcellus.
+1 NOTE Een Willem van Oss was in 1728 getuige bij de ondertrouw van Arnolda. Op 3 augustus 1754 werd in Haren een Wilhelmus van Oss begraven; het is niet zeker dat hij dit was.
+1 RIN MH:I500402
+0 @I500403@ INDI
+1 NAME Elisabeth /Aerts/
+2 GIVN Elisabeth
+2 SURN Aerts
+1 SEX F
+1 DEAT Y
+2 DATE BET 16 FEB 1701 AND 21 MAY 1701
+1 FAMS @F500087@
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:7641605c-4629-11e3-a747-d206bceb4d38
+2 QUAY 2
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:f1ae0840-4628-11e3-a747-d206bceb4d38
+2 QUAY 2
+1 NOTE Waarschijnlijk de moeder van Arnoldina van Osch. Het bewijs is indirect. Heet ook Elisabeth Arts.
+1 NOTE Haar jongste zoon werd op 16 februari 1701 gedoopt en haar man ging op 21 mei 1701 opnieuw in ondertrouw.
+1 RIN MH:I500403
+0 @I500404@ INDI
+1 NAME Joanna /van Oss/
+2 GIVN Joanna
+2 SURN van Oss
+1 SEX F
+1 CHR
+2 DATE 27 OCT 1697
+2 PLAC Haren
+1 DEAT Y
+1 FAMC @F500087@
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:f1ae66d2-4628-11e3-a747-d206bceb4d38
+2 QUAY 2
+1 NOTE Heet in het doopboek Gerits.
+1 RIN MH:I500404
+0 @I500405@ INDI
+1 NAME Arnoldus /van Oss/
+2 GIVN Arnoldus
+2 SURN van Oss
+1 SEX M
+1 CHR
+2 DATE 16 FEB 1701
+2 PLAC Haren
+1 DEAT Y
+1 FAMC @F500087@
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:f1ae37e8-4628-11e3-a747-d206bceb4d38
+2 QUAY 2
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:765a8208-4629-11e3-a747-d206bceb4d38
+2 QUAY 1
+1 NOTE Heet in het doopboek Gerarts. Trouwde op 30 oktober 1729 in Haren als Arnoldus Willems van Oss met Aquila Jansen. Getuige was Wilhelmus van Oss.
+1 RIN MH:I500405
+0 @I500406@ INDI
+1 NAME Godefrida /Joachims/
+2 GIVN Godefrida
+2 SURN Joachims
+1 SEX F
+1 DEAT Y
+1 FAMS @F500088@
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:7646fe22-4629-11e3-a747-d206bceb4d38
+2 QUAY 2
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:237af8ff-1840-c5c8-3b4e-d45d743bf967
+2 QUAY 0
+1 NOTE Mogelijk de Godefrida Willems van Oss die op 23 november 1732 in Haren overleed. Het begraafboek noemt geen familie.
+1 RIN MH:I500406
+0 @I500407@ INDI
+1 NAME Elisabetha /van Oss/
+2 GIVN Elisabetha
+2 SURN van Oss
+1 SEX F
+1 CHR
+2 DATE 2 MAR 1702
+2 PLAC Haren
+1 DEAT Y
+1 FAMC @F500088@
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:f1ae9544-4628-11e3-a747-d206bceb4d38
+2 QUAY 2
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:76569012-4629-11e3-a747-d206bceb4d38
+2 QUAY 1
+1 NOTE Heet in het doopboek Gerits. Trouwde op 4 februari 1725 in Haren als Elisabetha Wilhelms van Oss met Nicolaus van de Camp.
+1 RIN MH:I500407
+0 @I500408@ INDI
+1 NAME Adriana /Gerits/
+2 GIVN Adriana
+2 SURN Gerits
+1 SEX F
+1 CHR
+2 DATE 22 OCT 1703
+2 PLAC Haren
+1 DEAT Y
+1 FAMC @F500088@
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:f1aefcbe-4628-11e3-a747-d206bceb4d38
+2 QUAY 2
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:f1e665c8-4628-11e3-a747-d206bceb4d38
+2 QUAY 1
+1 NOTE Was op 17 december 1734 getuige bij de doop van Gerardus, een zoon van Marcellus van Oss.
+1 RIN MH:I500408
+0 @I500409@ INDI
+1 NAME Gerardus /van Oss/
+2 GIVN Gerardus
+2 SURN van Oss
+1 SEX M
+1 CHR
+2 DATE 5 FEB 1706
+2 PLAC Haren
+1 DEAT Y
+1 FAMC @F500088@
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:f1aec8a2-4628-11e3-a747-d206bceb4d38
+2 QUAY 2
+1 NOTE Heet in het doopboek Gerits.
+1 RIN MH:I500409
+0 @I500410@ INDI
+1 NAME Marcellus /van Oss/
+2 GIVN Marcellus
+2 SURN van Oss
+1 SEX M
+1 CHR
+2 DATE 18 JAN 1711
+2 PLAC Haren
+1 DEAT Y
+1 FAMC @F500088@
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:f1ad1390-4628-11e3-a747-d206bceb4d38
+2 QUAY 2
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:769d0be6-4629-11e3-a747-d206bceb4d38
+2 QUAY 1
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:2afd0f0b-1a89-eb27-4b89-e5bc3731ee05
+2 QUAY 1
+1 NOTE Heet in het doopboek Geerarts en later meestal Marcellinus Willems van Oss. Zijn eerste vrouw Maria Bans werd op 16 december 1736 begraven. Op 25 januari 1737 ging hij in Haren in ondertrouw met Nicolaa van Beugen.
+1 RIN MH:I500410
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -11056,6 +11719,9 @@ Aangiftedatum: 25-01-1862
 0 @F500080@ FAM
 1 HUSB @I500357@
 1 WIFE @I500353@
+1 CHIL @I500387@
+1 CHIL @I500388@
+1 CHIL @I500389@
 1 SOUR @S86@
 2 QUAY 2
 1 RIN MH:F500080
@@ -11083,6 +11749,82 @@ Aangiftedatum: 25-01-1862
 1 SOUR @S84@
 2 QUAY 2
 1 RIN MH:F500083
+0 @F500084@ FAM
+1 HUSB @I500377@
+1 WIFE @I500378@
+1 CHIL @I500348@
+1 CHIL @I500379@
+1 CHIL @I500380@
+1 CHIL @I500381@
+1 CHIL @I500382@
+1 CHIL @I500383@
+1 CHIL @I500384@
+1 CHIL @I500385@
+1 SOUR @S92@
+2 QUAY 2
+1 SOUR @S91@
+2 QUAY 2
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:7658ef74-4629-11e3-a747-d206bceb4d38
+2 QUAY 2
+1 RIN MH:F500084
+1 MARR
+2 DATE 30 MAY 1728
+2 PLAC Haren
+2 NOTE Ondertrouw op 15 mei 1728
+0 @F500085@ FAM
+1 HUSB @I500364@
+1 WIFE @I500386@
+1 SOUR @S94@
+2 QUAY 2
+1 RIN MH:F500085
+1 MARR
+2 DATE 2 MAY 1815
+2 PLAC Megen
+0 @F500086@ FAM
+1 HUSB @I500390@
+1 WIFE @I500391@
+1 CHIL @I500392@
+1 CHIL @I500393@
+1 CHIL @I500394@
+1 CHIL @I500395@
+1 CHIL @I500396@
+1 CHIL @I500377@
+1 CHIL @I500397@
+1 CHIL @I500398@
+1 CHIL @I500399@
+1 CHIL @I500400@
+1 CHIL @I500401@
+1 RIN MH:F500086
+0 @F500087@ FAM
+1 HUSB @I500402@
+1 WIFE @I500403@
+1 CHIL @I500404@
+1 CHIL @I500378@
+1 CHIL @I500405@
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:7641605c-4629-11e3-a747-d206bceb4d38
+2 QUAY 2
+1 RIN MH:F500087
+1 MARR
+2 DATE 24 JAN 1697
+2 PLAC Haren
+2 NOTE Ondertrouw op 5 januari 1697
+0 @F500088@ FAM
+1 HUSB @I500402@
+1 WIFE @I500406@
+1 CHIL @I500407@
+1 CHIL @I500408@
+1 CHIL @I500409@
+1 CHIL @I500410@
+1 SOUR @S93@
+2 PAGE https://www.openarchieven.nl/bhi:7646fe22-4629-11e3-a747-d206bceb4d38
+2 QUAY 2
+1 RIN MH:F500088
+1 MARR
+2 DATE 29 MAY 1701
+2 PLAC Haren
+2 NOTE Ondertrouw op 21 mei 1701
 0 @S1@ SOUR
 1 TITL Geboorte Jan Nijland, Deventer 17-6-1828
 1 PUBL https://www.openarchieven.nl/hco:EFE0366D-189E-4E39-9B9B-C50155C3B199
@@ -11382,6 +12124,42 @@ Aangiftedatum: 25-01-1862
 1 PUBL https://www.myheritage.nl/profile-OYYV7B3NIHDPSVJISRTGXHYYXTYKPNY-9008707/hermina-van-der-heijden
 0 @S90@ SOUR
 1 TITL Doopboeken van Appeltern en Altforst (Gelders Archief, toegang 0176), index op Open Archieven
+0 @S91@ SOUR
+1 TITL Overlijden Jeanne van Doornik, Megen 6-6-1813
+1 PUBL https://www.openarchieven.nl/bhi:5bd60d48-b89a-8399-0440-e91755b1158b
+0 @S92@ SOUR
+1 TITL Huwelijk Fransen × van Oss, Haren 30-5-1728
+1 PUBL https://www.openarchieven.nl/bhi:76594e1a-4629-11e3-a747-d206bceb4d38
+0 @S93@ SOUR
+1 TITL Doop-, trouw- en begraafboeken van Haren (BHIC, toegang 1444, inventaris 18 en 32), index op Open Archieven
+0 @S94@ SOUR
+1 TITL Huwelijk van den Bogaard × van Oirschot, Megen 2-5-1815
+1 PUBL https://www.openarchieven.nl/bhi:579fcdb9-1e2a-92ff-8e4c-d881b9af5641
+0 @S95@ SOUR
+1 TITL Overlijden Willem van den Bogaard, Megen 18-1-1820
+1 PUBL https://www.openarchieven.nl/bhi:52e578a5-4620-babd-55b5-1bd55d0d02fe
+0 @S96@ SOUR
+1 TITL Overlijden Albert van den Boogaard, Megen 17-1-1835
+1 PUBL https://www.openarchieven.nl/bhi:afed1378-1a5e-4dc3-0c17-aa77e69e7d06
+0 @S97@ SOUR
+1 TITL Overlijden Mechteld van Leeuwen, Megen 24-2-1818
+1 PUBL https://www.openarchieven.nl/bhi:ff89ebdb-d5ec-1f68-beba-e2092ea2d218
+0 @S98@ SOUR
+1 TITL Overlijden Elisabeth van Oorschot, Megen 4-12-1869
+1 PUBL https://www.openarchieven.nl/bhi:c00f5eb3-6e59-7717-f2fa-1fbee2e29ce3
+0 @S99@ SOUR
+1 TITL Overlijden Rudolphus Roelofs, Appeltern 20-2-1873
+1 PUBL https://www.openarchieven.nl/gld:5BFF299A-3F3C-4F70-94F5-AB6E948EE778
+0 @S100@ SOUR
+1 TITL Geboorteregisters van Appeltern (Gelders Archief, toegang 0207), index op Open Archieven
+0 @S101@ SOUR
+1 TITL Stamboom Put op MyHeritage
+1 PUBL https://www.myheritage.nl/profile-OYYV7IFOKXKH5KYHCLUR6GQ5JGARF5Y-1509452/joanna-willems-van-doernick-born-van-doornik
+0 @S102@ SOUR
+1 TITL Doop-, trouw- en begraafboeken van Berghem (BHIC, toegang 1427, inventaris 1 en 2), index op Open Archieven
+0 @S103@ SOUR
+1 TITL Overlijden Wilhelmus van Doornick, Megen 19-2-1785
+1 PUBL https://www.openarchieven.nl/bhi:7e70a1e9-965b-818a-c817-151826450e9d
 0 @S500001@ SOUR
 1 _UPD 29 DEC 2026 02:55:38 GMT -0600 
 1 AUTH aukje de vries

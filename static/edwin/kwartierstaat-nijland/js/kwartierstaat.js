@@ -18,7 +18,8 @@
     { cijfer: 'V', titel: 'Betovergrootouders', man: 'Betovergrootvader', vrouw: 'Betovergrootmoeder' },
     { cijfer: 'VI', titel: 'Oudouders', man: 'Oudvader', vrouw: 'Oudmoeder' },
     { cijfer: 'VII', titel: 'Oudgrootouders', man: 'Oudgrootvader', vrouw: 'Oudgrootmoeder' },
-    { cijfer: 'VIII', titel: 'Oudovergrootouders', man: 'Oudovergrootvader', vrouw: 'Oudovergrootmoeder' }
+    { cijfer: 'VIII', titel: 'Oudovergrootouders', man: 'Oudovergrootvader', vrouw: 'Oudovergrootmoeder' },
+    { cijfer: 'IX', titel: 'Oudbetovergrootouders', man: 'Oudbetovergrootvader', vrouw: 'Oudbetovergrootmoeder' }
   ];
 
   const TAKKEN = { 4: 'nijland', 5: 'joosten', 6: 'jubels', 7: 'jurgens' };
@@ -90,8 +91,8 @@
   const SVG = 'http://www.w3.org/2000/svg';
   // Straal per generatie: binnenrand en buitenrand, met lettergrootte.
   const RINGEN = [null, [0, 74, 15], [74, 134, 15.5], [134, 204, 15], [204, 294, 14.5], [294, 396, 14],
-    [396, 516, 14], [516, 632, 13.5], [632, 790, 14]];
-  const KADER = { x: -600, y: -640, breedte: 1200, hoogte: 1434 };
+    [396, 516, 14], [516, 632, 13.5], [632, 790, 14], [790, 960, 14]];
+  const KADER = { x: -600, y: -640, breedte: 1200, hoogte: 1586 };
 
   const svgEl = (naam, eigenschappen = {}, ...inhoud) => {
     const element = document.createElementNS(SVG, naam);
@@ -184,7 +185,7 @@
     const jaren = { tekst: [nr, levensjaren(p)].filter(Boolean).join(' · '), klasse: 'jaren' };
     const gen = generatie(nr);
     if (gen <= 3) return [{ tekst: volledigeNaam(nr), klasse: 'naam' }, jaren];
-    if (gen === 8) return [{ tekst: volledigeNaam(nr), klasse: 'naam' }];
+    if (gen >= 8) return [{ tekst: volledigeNaam(nr), klasse: 'naam' }];
     const [boven, onder] = p.vaktekst ?? [p.voornamen, p.achternaam];
     return [{ tekst: boven, klasse: 'voornaam' }, { tekst: onder, klasse: 'naam' }, jaren];
   }
