@@ -95,7 +95,8 @@ window.KWARTIERSTAAT = {
       woonde: ['Amsterdam', 'Hilversum (december 1909 tot januari 1910)'],
       bijzonderheden: [
         'Verhuisde vaak: zijn gezinskaart telt 28 verhuizingen binnen Amsterdam, van juli 1905 tot februari 1938. In 1938 kwam het gezin op Marnixstraat 138. Daar woonde hij in 1946 nog.',
-        'Op de gezinskaart staat bij zijn beroep ook ‘v. Gend en Loos’, het bekende expeditiebedrijf.'
+        'Op de gezinskaart staat bij zijn beroep ook ‘v. Gend en Loos’, het bekende expeditiebedrijf.',
+        'Hoefde in 1901 niet in militaire dienst, omdat een broer al diende. Het militieregister beschrijft hem: 1,735 meter lang, een ovaal gezicht, bruine ogen en blond haar.'
       ],
       verhaal: {
         titel: 'Lid van de diamantbewerkersbond',
@@ -107,7 +108,7 @@ window.KWARTIERSTAAT = {
         ]
       },
       documenten: ['huwelijk1904', 'jubels', 'ledenkaart1', 'ledenkaart2'],
-      bronnen: ['h1904', 'h1934', 'gkj', 'gkj54', 'ak6', 'andb1', 'andb2', 'andbgesch', 'andbburcht'],
+      bronnen: ['h1904', 'h1934', 'gkj', 'gkj54', 'ak6', 'mil6', 'andb1', 'andb2', 'andbgesch', 'andbburcht'],
       stambomen: [
         ['leeuwerik', '1501109/johannus-jacobus-jubels'],
         ['familiesite', '8001571/johannes-jacobus-jubels']
@@ -133,6 +134,10 @@ window.KWARTIERSTAAT = {
       voornamen: 'Jan', achternaam: 'Nijland',
       geb: ['1828-06-17', 'Deventer'], ovl: ['1893-05-19', 'Deventer'],
       beroep: 'landbouwer, later stadsarbeider', beroepElders: 'werkman, landarbeider',
+      bijzonderheden: [
+        'Kreeg met Gerridina twaalf kinderen. Acht van hen werden niet ouder dan acht jaar.',
+        'In het najaar van 1870 stierven binnen vijf weken twee zoons: Johannes op 23 oktober en Gradus op 26 november.'
+      ],
       bronnen: ['g1828', 'h1859', 'o1893'],
       stambomen: [
         ['groenklos', '1000113/jan-nijland'],
@@ -143,6 +148,10 @@ window.KWARTIERSTAAT = {
     9: {
       voornamen: 'Gerridina', achternaam: 'Runneboom',
       geb: ['1836-08-07', 'Wijhe'], ovl: ['1906-11-10', 'Deventer'],
+      bijzonderheden: [
+        'Had dezelfde naam als een ouder zusje uit 1830, dat waarschijnlijk al was overleden.',
+        'Was twaalf keer moeder. Vier van haar kinderen werden volwassen.'
+      ],
       bronnen: ['g1836', 'h1859', 'o1906'],
       stambomen: [['cauwenberghe', '1126643/gerridina-runneboom']]
     },
@@ -150,7 +159,11 @@ window.KWARTIERSTAAT = {
       voornamen: 'Bernardus', achternaam: 'Joosten',
       geb: ['1833-04-12', 'Driel'], ovl: ['1904-09-20', 'Deventer'],
       beroep: 'daglooner',
-      bronnen: ['g1833', 'h1865', 'o1904'],
+      bijzonderheden: [
+        'Had dezelfde naam als een halfbroer uit het eerste huwelijk van zijn vader. Die was in 1831 overleden, vijf jaar oud.',
+        'Was vijf toen zijn moeder overleed. Zijn vader hertrouwde ruim vier maanden later, in mei 1839.'
+      ],
+      bronnen: ['g1833', 'h1865', 'o1904', 'o1838'],
       stambomen: [
         ['kleinekort', '1004406/bernardus-joosten'],
         ['anders', '1500017/bernardus-joosten']
@@ -173,18 +186,25 @@ window.KWARTIERSTAAT = {
       beroep: 'kistenmaker; pakhuisknecht (1884-1888), bakker, later werkman', beroepElders: 'koffiebrander',
       woonde: ['Amsterdam, onder meer Wagenaarstraat 129 (1884-1885), Nieuwe Leliestraat (nummers 164, 184, 187 en 194, 1885-1888) en Marnixstraat 279 (1889-1893)'],
       bijzonderheden: [
-        'De gezinskaart en het bevolkingsregister noemen 20 januari 1854 als geboortedatum.',
+        'Kwam in juli 1878 in zijn werkplaats bij de Lijnbaansgracht met zijn linkerhand in de zaagmachine. De hand werd voor een deel verbrijzeld. Hij lag van 15 tot 29 juli in het Binnengasthuis. Een jaar later trouwde hij.',
+        'Hoefde in 1874 niet in militaire dienst, omdat een broer al diende. Het militieregister beschrijft hem: 1,62 meter lang, een ovaal gezicht, bruine ogen en bruin haar.',
+        'De gezinskaart, het bevolkingsregister en het militieregister noemen 20 januari 1854 als geboortedatum.',
         'Zijn gezinskaart telt ruim twintig verhuizingen in zestien jaar, van oktober 1893 tot oktober 1909. Het gezin woonde steeds in de Jordaan, Oud-West en omgeving.',
         'Van de elf kinderen overleden er zeven voor hun vierde verjaardag.'
       ],
       documenten: ['huwelijk1879', 'jubels1854'],
-      bronnen: ['h1879', 'h1904', 'gkj54', 'br24', 'br12a', 'br12b', 'br12c', 'br12d'],
+      bronnen: ['h1879', 'h1904', 'gkj54', 'pat12', 'mil12', 'br24', 'br12a', 'br12b', 'br12c', 'br12d'],
       stambomen: [['leeuwerik', '1500882/johannes-jacobus-jubels']]
     },
     13: {
       voornamen: 'Maria Susanna', achternaam: 'Beekman',
       geb: ['1855-08-14', 'Amsterdam'], ovl: ['1924-06-22'],
       beroep: 'dienstbode',
+      bijzonderheden: [
+        'Was tien toen haar moeder overleed. Haar vader hertrouwde in november 1867.',
+        'Kreeg elf kinderen. Zeven van hen overleden voor hun vierde verjaardag.',
+        'Kon schrijven: zij tekende in 1879 haar eigen huwelijksakte en in 1904 die van haar zoon.'
+      ],
       documenten: ['huwelijk1879', 'jubels1854'],
       bronnen: ['h1879', 'h1904', 'gkj54', 'br26'],
       stambomen: [['beekman', '1500673/maria-susanna-beekman']]
@@ -195,12 +215,13 @@ window.KWARTIERSTAAT = {
       beroep: 'kruier, later werkman; nachtwaker (1905-1921)',
       woonde: ['Amsterdam, onder meer Passeerdersgracht 13, Elandsgracht 142 en 140 (1903-1906) en Da Costakade 125 (vanaf 1911)'],
       bijzonderheden: [
+        'Was van 4 mei 1867 tot 3 mei 1872 in militaire dienst bij de Grenadiers en Jagers. Het militieregister beschrijft hem: een rond gezicht, blauwe ogen, een kleine neus en blond haar.',
         'De bevolkingsregisters en de gezinskaart noemen 12 of 13 september 1847 als geboortedatum.',
         'Werd op 8 december 1931 in Amsterdam begraven.',
         'Het gezin heeft twee gezinskaarten. Op de tweede staan familieleden die vanaf 1907 inwoonden.'
       ],
       documenten: ['huwelijk1873', 'jurgens1847', 'jurgens1847b'],
-      bronnen: ['h1873', 'h1904', 'gkl'],
+      bronnen: ['h1873', 'h1904', 'gkl', 'mil14'],
       stambomen: [['beekman', '1500838/leendert-jurgens-jurggens']]
     },
     15: {
@@ -208,18 +229,19 @@ window.KWARTIERSTAAT = {
       geb: ['1852-12-23', 'Amsterdam'], ovl: ['1934-12-23', 'Haarlem'],
       woonde: ['Amsterdam, het laatst in de Orteliusstraat (1932-1933)', 'Haarlem, Van ’t Hoffstraat 105 (vanaf eind juli 1933)'],
       bijzonderheden: [
-        'Verhuisde als weduwe naar Haarlem, samen met haar ongetrouwde kinderen Leendert en Anna Margaretha. Ze overleed op haar 82e verjaardag en werd op 27 december 1934 in Amsterdam begraven.'
+        'Verhuisde als weduwe naar Haarlem, samen met haar ongetrouwde kinderen Leendert en Anna Margaretha. Ze overleed op haar 82e verjaardag en werd op 27 december 1934 in Amsterdam begraven.',
+        'Erfde als kind van vier ƒ 12,09 van haar grootvader Grotjohann, omdat haar moeder al was overleden. Haar vader tekende op 28 augustus 1857 voor het geld.'
       ],
       verhaal: {
         titel: 'Erkend door haar vader',
         alineas: [
           'Sophia was een kind van de ongehuwde dienstbode Sophia Wilhelmina Grotjohann. In het bevolkingsregister staat zij eerst als ‘Grootjohan, vader onbekend’. Die naam is doorgehaald en vervangen door ‘Van der Nolden’. Ernaast staat in potlood: ‘kind van Sophia Wilhelmina Grootjohan, bij afzonderlijke acte van den B.S. erkend onder den naam Van der Nolden’.',
-          'Ze woonde eerst met haar moeder bij haar grootouders Grotjohann op de Rozengracht. In augustus 1853 ging haar moeder ergens anders in dienst en in november overleed haar grootmoeder. In december werd Sophia ingeschreven bij een broer van haar vader, in de Boomstraat.',
+          'Ze woonde eerst met haar moeder bij haar grootouders Grotjohann op de Rozengracht. In augustus 1853 ging haar moeder ergens anders in dienst en eind september overleed haar grootmoeder. In december werd Sophia ingeschreven bij een broer van haar vader, in de Boomstraat.',
           'Haar vader trouwde in mei 1854 met Geertruij Kijser. Een paar weken later, in juni, kwam Sophia bij hen in huis. Daar groeide ze op, met twee halfbroers en twee halfzussen.'
         ]
       },
       documenten: ['huwelijk1873', 'jurgens1847', 'jurgens1847b'],
-      bronnen: ['h1873', 'o1934', 'gkl', 'br15a', 'br15b', 'br62', 'br30a'],
+      bronnen: ['h1873', 'o1934', 'gkl', 'br15a', 'br15b', 'br62', 'br30a', 'boe62'],
       stambomen: [['beekman', '1500839/sophia-wilhelmina-van-der-nolden']]
     },
 
@@ -290,6 +312,10 @@ window.KWARTIERSTAAT = {
       voornamen: 'Geertruida', achternaam: 'Groenen',
       geb: ['1796-09-19', 'Elst'], ovl: ['1838-12-26', 'Driel'],
       beroep: 'arbeidster',
+      bijzonderheden: [
+        'Overleed 42 jaar oud, ruim acht maanden na de geboorte van haar jongste dochter Anna Maria.',
+        'Binnen een maand stierf ook haar zoontje Wilhelmus. Anna Maria overleed in juli 1839, een jaar oud.'
+      ],
       bronnen: ['h1832', 'o1838'],
       stambomen: [
         ['cauwenberghe', '1126695/geertruida-groenen'],
@@ -309,15 +335,17 @@ window.KWARTIERSTAAT = {
     },
     24: {
       voornamen: 'Willem', achternaam: 'Jubels',
-      geb: ['1823-10-06', 'Amsterdam'],
-      ovl: ['1897-07-15', 'Amsterdam', 'volgens MyHeritage, geen akte gevonden'],
-      beroep: 'wijnkopersknecht, later aanspreker', beroepElders: 'schoenmaker',
+      geb: ['1823-10-06', 'Amsterdam'], ged: ['1823-10-12', 'Westerkerk, Amsterdam'],
+      ovl: ['1897-07-15', 'Amsterdam'],
+      beroep: 'wijnkopersknecht, later aanspreker en koster', beroepElders: 'schoenmaker',
       woonde: ['Anjelierstraat 506, Amsterdam (tussen 1853 en 1863)', 'Bloemgracht 96, Amsterdam (tussen 1874 en 1893)', 'Anjelierstraat 289, Amsterdam'],
       bijzonderheden: [
-        'Kwam na het overlijden van zijn moeder op 22 augustus 1840 in het weeshuis in Amsterdam, zestien jaar oud. Zijn vader was al in 1829 overleden.'
+        'Kwam op 22 augustus 1840 in het Diaconieweeshuis in Amsterdam, zes dagen na de dood van zijn moeder. Hij was zestien en leerde voor schoenmaker. Zijn vader was al in 1829 overleden.',
+        'Werd op 28 april 1842 ingelijfd bij de infanterie. Het weeshuis was toen zijn voogd. Volgens het militieregister was hij 1,647 meter lang.',
+        'Kreeg met zijn gezin ’s winters armenzorg, van 1854 tot en met 1859 en van 1861 tot en met 1863.'
       ],
       documenten: ['huwelijk1847'],
-      bronnen: ['h1847', 'h1879', 'br24'],
+      bronnen: ['h1847', 'h1879', 'br24', 'boe49', 'mil24', 'arm24', 'od24'],
       stambomen: [
         ['leeuwerik', '1500013/willem-jubels'],
         ['hienen', '8502497/willem-jubels'],
@@ -328,9 +356,13 @@ window.KWARTIERSTAAT = {
       voornamen: 'Adriana Maria', achternaam: 'Kok',
       geb: ['1821-03-23', 'Amsterdam'],
       ovl: ['1877-12-09', 'Amsterdam', 'volgens MyHeritage, geen akte gevonden'],
-      bijzonderheden: ['Het bevolkingsregister van 1853-1863 noemt 28 maart 1822 als geboortedatum.'],
+      bijzonderheden: [
+        'Kreeg negen kinderen. Vier van hen overleden voor hun eerste verjaardag.',
+        'Kreeg met haar gezin tussen 1854 en 1863 bijna elke winter armenzorg.',
+        'Het bevolkingsregister van 1853-1863 noemt 28 maart 1822 als geboortedatum.'
+      ],
       documenten: ['huwelijk1847'],
-      bronnen: ['h1847', 'h1879', 'br24'],
+      bronnen: ['h1847', 'h1879', 'br24', 'arm24'],
       stambomen: [
         ['leeuwerik', '1500014/adriana-maria-jubels'],
         ['hienen', '8502498/adriana-maria-kok']
@@ -338,12 +370,18 @@ window.KWARTIERSTAAT = {
     },
     26: {
       voornamen: 'Dirk', achternaam: 'Beekman',
-      geb: ['1830-12-21', 'Amsterdam'],
+      geb: ['1830-12-21', 'Amsterdam'], ovl: ['na 6 december 1901'],
       beroep: 'koperslager, blikslager',
-      woonde: ['Anjelierstraat 508, Amsterdam (tussen 1853 en 1863)'],
-      bijzonderheden: ['In dezelfde registerperiode woonde het gezin van Willem Jubels en Adriana Maria Kok op Anjelierstraat 506. Hun zoon Johannes Jacobus trouwde in 1879 met zijn dochter Maria Susanna.'],
+      woonde: ['Anjelierstraat 508, Amsterdam (tussen 1853 en 1863)', 'Tuinstraat 169, Amsterdam (1889)', 'Bilderdijkkade 82 en 74, Amsterdam (1895-1900)'],
+      bijzonderheden: [
+        'Werd in november 1897 aangereden in de Utrechtsestraat, 66 jaar oud. Hij brak zijn scheenbeen en kuitbeen en lag van 20 november tot 21 januari in het Binnengasthuis.',
+        'Lag ook in het voorjaar van 1889 in het Binnengasthuis, 75 dagen, met longemfyseem.',
+        'Volgens het militieregister was hij 1,598 meter lang. Hij kreeg een jaar vrijstelling, omdat een broer al diende.',
+        'In dezelfde registerperiode woonde het gezin van Willem Jubels en Adriana Maria Kok op Anjelierstraat 506. Hun zoon Johannes Jacobus trouwde in 1879 met zijn dochter Maria Susanna.',
+        'Het bevolkingsregister noemt hem later ook bierbrouwer. Zijn tweede vrouw overleed in december 1900. Een jaar later, op 6 december 1901, ging hij naar het gezin van Dirk van Marle. Wanneer hij overleed, is nog niet gevonden.'
+      ],
       documenten: ['huwelijk1853'],
-      bronnen: ['h1853', 'h1879', 'br26', 'br24'],
+      bronnen: ['h1853', 'h1879', 'br26', 'br24', 'mil26', 'pat26a', 'pat26b', 'od26'],
       stambomen: [
         ['beekman', '1500637/dirk-beekman'],
         ['vanlaun', '1500047/dirk-beekman']
@@ -353,9 +391,14 @@ window.KWARTIERSTAAT = {
       voornamen: 'Suzanna Maria', achternaam: 'Visser',
       geb: ['1830-02-22', 'Amsterdam'],
       ovl: ['1866-06-28', 'Amsterdam', 'volgens MyHeritage, geen akte gevonden'],
-      woonde: ['Anjelierstraat 508, Amsterdam (tussen 1853 en 1863)'],
+      woonde: ['Anjelierstraat 508, Amsterdam (tussen 1853 en 1866)'],
+      bijzonderheden: [
+        'Lag van 16 januari tot 28 februari 1866 in het Binnengasthuis. Haar dochter Hillegonda Regina, één jaar oud, werd op dezelfde dag opgenomen en mocht op 9 februari naar huis. Vier maanden later overleed Suzanna Maria, 36 jaar oud.',
+        'Kreeg zes kinderen. Zeker drie van hen overleden als baby of peuter.',
+        'Tekende haar huwelijksakte zelf.'
+      ],
       documenten: ['huwelijk1853'],
-      bronnen: ['h1853', 'h1879', 'br26'],
+      bronnen: ['h1853', 'h1879', 'br26', 'pat27'],
       stambomen: [['beekman', '1500672/susanna-maria-visser']]
     },
     28: {
@@ -363,9 +406,12 @@ window.KWARTIERSTAAT = {
       geb: ['1803-11-26', 'Amsterdam'], ged: ['1803-12-04', 'Westerkerk, Amsterdam'],
       ovl: ['1896-06-27', 'Amsterdam', 'volgens MyHeritage, geen akte gevonden'],
       beroep: 'touwslager, later kruier',
-      bijzonderheden: ['Was in militaire dienst van 1 mei 1822 tot 10 maart 1827.'],
+      bijzonderheden: [
+        'Was in militaire dienst van 1 mei 1822 tot 10 maart 1827.',
+        'Kreeg met zijn gezin armenzorg van 1840 tot en met 1854. In 1855 nam de diaconie de zorg over.'
+      ],
       documenten: ['huwelijk1840'],
-      bronnen: ['h1840', 'h1873'],
+      bronnen: ['h1840', 'h1873', 'arm29'],
       stambomen: [
         ['wettenkaskens', '2511982/johannes-jurgens'],
         ['vankooten', '1510355/johannes-jurgens']
@@ -376,8 +422,13 @@ window.KWARTIERSTAAT = {
       geb: ['1806-04-24', 'Sloterdijk'],
       ovl: ['1860-05-18', 'Amsterdam', 'volgens MyHeritage, geen akte gevonden'],
       beroep: 'wasvrouw',
+      bijzonderheden: [
+        'Trouwde elf jaar na de geboorte van haar oudste zoon. Zij en Johannes hadden toen al vier kinderen.',
+        'Tekende haar huwelijksakte zelf.',
+        'Stond vanaf 1840 met haar man en kinderen in het register van de armenzorg. In 1843 werd zij lidmaat van de kerk, in 1850 ook haar man.'
+      ],
       documenten: ['huwelijk1840'],
-      bronnen: ['h1840', 'h1873'],
+      bronnen: ['h1840', 'h1873', 'arm29'],
       stambomen: [
         ['wettenkaskens', '2511983/anna-margaretha-dresselhuis-dresselhuys-jurgens'],
         ['vankooten', '1510356/anna-margaretha-dresselhuis']
@@ -390,21 +441,23 @@ window.KWARTIERSTAAT = {
       woonde: ['Lindenstraat 404, Amsterdam (1856-1862)', 'Tweede Boomdwarsstraat, Amsterdam (1862-1877)', 'Baarsjes, Sloten (vanaf 24 mei 1877)'],
       bijzonderheden: [
         'Erkende zijn dochter Sophia Wilhelmina, het kind van Sophia Wilhelmina Grotjohann. Een huwelijk met haar moeder is niet gevonden. In 1854 trouwde hij met Geertruij Kijser.',
-        'Een tapper had een tapperij: een kroeg.'
+        'Tekende op 28 augustus 1857 voor het erfdeel van zijn dochter, ƒ 12,09 uit de boedel van Hermann Henrich Grotjohann. Hij noemde hem ‘wijlen mijnen schoonvader’, hoewel hij niet met de moeder getrouwd was.',
+        'Een tapper had een tapperij: een kroeg.',
+        'Overleed in het Buitengasthuis, een week nadat hij daar was opgenomen.'
       ],
-      bronnen: ['h1873', 'o1934', 'h1854', 'br15a', 'br30a', 'br30b', 'br30c', 'br30d', 'br30e']
+      bronnen: ['h1873', 'o1934', 'h1854', 'br15a', 'br30a', 'br30b', 'br30c', 'br30d', 'br30e', 'boe62', 'pat30']
     },
     31: {
       voornamen: 'Sophia Wilhelmina', achternaam: 'Grotjohann', ook: 'Sophia Willemina Grotjohan, Grootjohan',
-      geb: ['1831-09-19', 'Amsterdam'],
+      geb: ['1831-09-19', 'Amsterdam'], ovl: ['vóór 28 augustus 1857'],
       beroep: 'dienstbode',
       woonde: ['Rozengracht, Amsterdam, bij haar ouders (tot 1853)', 'Herengracht 265 en Singel 51, Amsterdam, als dienstbode (tot 1855)'],
       bijzonderheden: [
         'Was 21 jaar en ongehuwd toen haar dochter werd geboren.',
         'Het bevolkingsregister van 1853-1863 noemt 19 december 1831 als geboortedatum.',
-        'Wat er na 1855 met haar gebeurde, is nog niet gevonden.'
+        'Werd niet ouder dan 25. Op 28 augustus 1857 kreeg haar dochter een deel van de erfenis van haar grootvader, ‘wegens het overlijden harer moeder’. Haar overlijdensakte is nog niet gevonden.'
       ],
-      bronnen: ['h1873', 'o1934', 'br15a', 'br62']
+      bronnen: ['h1873', 'o1934', 'br15a', 'br62', 'boe62']
     },
 
     /* Generatie VI: oudouders */
@@ -444,6 +497,7 @@ window.KWARTIERSTAAT = {
       geb: ['ca. 1761', 'Olst', 'afgeleid uit de overlijdensakte'],
       ovl: ['1837-02-07', 'Olst', '75 jaar'],
       beroep: 'bouwman (1823), later daghuurder',
+      bijzonderheden: ['Overleed 26 dagen voor zijn vrouw.'],
       bronnen: ['h1823', 'o1837a', 'mh2']
     },
     39: {
@@ -451,11 +505,16 @@ window.KWARTIERSTAAT = {
       geb: ['ca. 1758', 'Holten', 'afgeleid uit de overlijdensakte'],
       ovl: ['1837-03-05', 'Olst', '78 jaar'],
       beroep: 'daghuurdersche',
+      bijzonderheden: ['Overleed 26 dagen na haar man.'],
       bronnen: ['o1837b', 'mh2']
     },
     40: {
       voornamen: 'Bernardus', achternaam: 'Joosten',
       geb: ['1762', 'Driel'], ovl: ['1832-03-17', 'Driel'],
+      bijzonderheden: [
+        'Overleed drie maanden voor het huwelijk van zijn zoon Gerardus met Geertruida Groenen.',
+        'Zijn zoon Wilhelmus was flankeur, een soldaat bij de lichte infanterie. Hij overleed in 1827 in Doesburg, 23 jaar oud.'
+      ],
       bronnen: ['h1832', 'mh2'],
       stambomen: [['dehaan', '1500040/berent-joosten']]
     },
@@ -463,12 +522,14 @@ window.KWARTIERSTAAT = {
       voornamen: 'Wilhelmina', achternaam: 'Sennekes',
       geb: ['ca. 1775', 'Heteren'],
       beroep: 'arbeidster',
+      bijzonderheden: ['Was drie maanden weduwe toen haar zoon Gerardus in juni 1832 trouwde.'],
       bronnen: ['h1832', 'mh2'],
       stambomen: [['dehaan', '1500041/wilhelmina-joosten']]
     },
     42: {
       voornamen: 'Hermen', achternaam: 'Groenen',
       geb: ['1764'],
+      bijzonderheden: ['Kreeg met Antonia negen kinderen. Drie dochters heetten Maria. De eerste twee zijn waarschijnlijk jong overleden.'],
       bronnen: ['h1832', 'o1838', 'mh2'],
       stambomen: [['cauwenberghe', '1127596/hermanus-hermen-groenen']]
     },
@@ -476,6 +537,7 @@ window.KWARTIERSTAAT = {
       voornamen: 'Antonia', achternaam: 'Wilbers',
       geb: ['ca. november 1759'], ovl: ['1833-09-30', 'Driel'],
       beroep: 'arbeidster',
+      bijzonderheden: ['Was 43 jaar toen haar jongste zoon Petrus in 1803 werd geboren.'],
       bronnen: ['h1832', 'o1838', 'mh2'],
       stambomen: [['cauwenberghe', '1127597/antonia-wilbers']]
     },
@@ -502,22 +564,40 @@ window.KWARTIERSTAAT = {
     48: {
       voornamen: 'Willem', achternaam: 'Jubels',
       geb: ['1797-07-21', 'Amsterdam'],
-      ovl: ['1829-08-03', 'Amsterdam', 'volgens MyHeritage, geen akte gevonden'],
+      ovl: ['1829-08-03', 'Amsterdam'],
       beroep: 'schoenmaker, later schoenmakersknecht', beroepElders: 'schoenlapper',
-      woonde: ['Tuinstraat 146, Amsterdam (1816)'],
+      woonde: ['Tuinstraat 146, Amsterdam (1816)', 'Blindemanssteeg, Amsterdam (1819)'],
+      bijzonderheden: [
+        'Trouwde op zijn negentiende en tekende zijn huwelijksakte zelf.',
+        'Lag in 1819 twee keer in het Buitengasthuis: van 18 september tot later die maand, en van 9 oktober tot begin november.',
+        'Overleed 32 jaar oud, vier dagen voor de geboorte van zijn zoon Carel Hendrik.',
+        'Zijn oudste dochter Christina Catharina overleed in 1842 in Veenhuizen, 24 jaar oud.'
+      ],
       documenten: ['huwelijk1816'],
-      bronnen: ['h1816', 'h1847', 'mh2']
+      bronnen: ['h1816', 'h1847', 'boe49', 'pat48a', 'pat48b', 'mh2']
     },
     49: {
       voornamen: 'Pieternella Christina', achternaam: 'Hoogendorp', ook: 'Petronella Christina Hogendorp',
       vaktekst: ['Pieternella Chr.', 'Hoogendorp'],
-      geb: ['ca. 1793', 'Amsterdam'],
+      geb: ['1793-01-20', 'Amsterdam'], ged: ['1793-01-23', 'Noorderkerk, Amsterdam'],
+      ovl: ['1840-08-16', 'Binnengasthuis, Amsterdam'],
+      woonde: ['Bakkerssteeg bij de Pijpenmarkt, Amsterdam (1840)'],
       bijzonderheden: [
+        'Had een tweelingbroer, Isaak Sierag. Ze werden samen gedoopt.',
         'De huwelijksakte van 1816 schrijft Pieternella Christina Hoogendorp. Eerder stond zij op MyHeritage als Petronella Christina Hogendorp.',
         'Ze verklaarde bij haar huwelijk dat ze niet kon schrijven.'
       ],
+      verhaal: {
+        titel: 'Een boedel van veertien gulden',
+        alineas: [
+          'In augustus 1829 overleed haar man Willem. Vier dagen later kreeg Pieternella een zoon, Carel Hendrik. Hij werd vier maanden oud.',
+          'Ze stond er daarna alleen voor. Van de diaconie kreeg zij in totaal ƒ 112,55 steun. Op 16 augustus 1840 overleed ze in het Binnengasthuis, 47 jaar oud.',
+          'Een dag later schreef de diaconie op wat er in haar kamer stond: onder meer één bed, drie hoofdkussens, twee dekens, een laken, twee stoelen en een tafel. Alles samen was ƒ 14,30 waard. Er was nog een schuld van ƒ 2,40 aan huur en ƒ 6 aan de apotheker.',
+          'De boedelpapieren noemen twee kinderen: Petronella Wilhelmina van 19 en Willem van 16. Op 22 augustus 1840 ging Willem naar het Diaconieweeshuis.'
+        ]
+      },
       documenten: ['huwelijk1816'],
-      bronnen: ['h1816', 'h1847']
+      bronnen: ['d1793', 'h1816', 'h1847', 'boe49']
     },
     50: {
       voornamen: 'Anthonie', achternaam: 'Kok', ook: 'Antonius Kok',
@@ -531,6 +611,7 @@ window.KWARTIERSTAAT = {
       voornamen: 'Maria', achternaam: 'Pelgrim',
       ged: ['1791-09-07', 'Amsterdam'],
       ovl: ['1847-07-05', 'Amsterdam', 'volgens MyHeritage, geen akte gevonden'],
+      bijzonderheden: ['Overleed zeven weken voor het huwelijk van haar dochter Adriana Maria.'],
       bronnen: ['h1847', 'mh2'],
       stambomen: [['leeuwerik', '1500869/maria-pelgrim']]
     },
@@ -540,10 +621,11 @@ window.KWARTIERSTAAT = {
       beroep: 'zilversmidsknecht (1824); metselaar (1853); sigarenmaker', beroepElders: 'sjouwerman',
       bijzonderheden: [
         'Rooms-katholiek gedoopt. Getuigen waren Jan Hermanus Brans en Alida Munk.',
-        'Verklaarde in 1824, en opnieuw bij het huwelijk van zijn zoon Dirk in 1853, dat hij niet kon schrijven.'
+        'Verklaarde in 1824, en opnieuw bij het huwelijk van zijn zoon Dirk in 1853, dat hij niet kon schrijven.',
+        'Kreeg met zijn gezin armenzorg van 1827 tot 1853.'
       ],
       documenten: ['huwelijk1824'],
-      bronnen: ['h1824', 'h1853', 'mh2'],
+      bronnen: ['h1824', 'h1853', 'arm53', 'mh2'],
       stambomen: [
         ['beekman', '1500594/jan-theodorus-beekman'],
         ['vanlaun', '1500038/jan-theodorus-beekman']
@@ -554,24 +636,46 @@ window.KWARTIERSTAAT = {
       geb: ['1799-12-14', 'Amsterdam'], ged: ['1799-12-15', 'Noorderkerk, Amsterdam'],
       ovl: ['1853-10-21', 'Amsterdam'],
       beroep: 'werkster',
-      bijzonderheden: ['Verklaarde bij haar huwelijk dat ze niet kon schrijven.'],
+      bijzonderheden: [
+        'Verklaarde bij haar huwelijk dat ze niet kon schrijven.',
+        'Stond van 1827 tot 1853 met haar gezin in het register van de armenzorg. Daarin staat dat zij in 1817 lidmaat van de kerk was geworden en dat haar man rooms-katholiek was.',
+        'Overleed een maand voor het huwelijk van haar zoon Dirk.'
+      ],
       documenten: ['huwelijk1824'],
-      bronnen: ['h1824', 'h1853', 'mh2'],
+      bronnen: ['h1824', 'h1853', 'arm53', 'mh2'],
       stambomen: [
         ['beekman', '1500635/jannetje-swart'],
         ['vanlaun', '1500039/jannetje-beekman']
       ]
     },
-    54: { voornamen: 'Johannes', achternaam: 'Visser', beroep: 'timmerman', bronnen: ['h1853'] },
-    55: { voornamen: 'Maria', achternaam: 'van der Droog', bronnen: ['h1853'] },
-    56: { voornamen: 'Jan', achternaam: 'Jurgens', bronnen: ['h1840'] },
-    57: { voornamen: 'Cornelia', achternaam: 'Lena', bronnen: ['h1840'] },
-    58: { voornamen: 'Frans Willem', achternaam: 'Dresselhuis', bronnen: ['h1840'] },
-    59: { voornamen: 'Sara', achternaam: 'Faber', bronnen: ['h1840'] },
+    54: {
+      voornamen: 'Johannes', achternaam: 'Visser',
+      geb: ['ca. 1795', 'Amsterdam'], ovl: ['tussen november 1853 en januari 1866'],
+      beroep: 'timmerman',
+      bijzonderheden: [
+        'Kreeg met zijn gezin armenzorg vanaf 1834. Na de dood van zijn vrouw in 1847 stond hij nog kort in het register, met alleen zijn dochter Suzanna Maria.',
+        'Was in 1853 bij het huwelijk van Suzanna Maria en tekende zelf, met ‘J Visser’.'
+      ],
+      bronnen: ['h1853', 'arm55', 'arm54', 'pat27']
+    },
+    55: {
+      voornamen: 'Maria', achternaam: 'van der Droog', ook: 'Maria van den Droog',
+      geb: ['ca. 1795', 'Amsterdam'], ovl: ['1847-04-29', 'Amsterdam'],
+      bijzonderheden: [
+        'Kreeg met haar gezin armenzorg van 1834 tot haar dood. Vanwege haar gebreken kreeg zij extra brood. Daarvoor had ze een attest.',
+        'Was luthers. Haar man was gereformeerd.'
+      ],
+      bronnen: ['h1853', 'arm55']
+    },
+    56: { voornamen: 'Jan', achternaam: 'Jurgens', ovl: ['vóór 30 september 1840'], bijzonderheden: ['Was al overleden toen zijn zoon Johannes in 1840 trouwde.'], bronnen: ['h1840'] },
+    57: { voornamen: 'Cornelia', achternaam: 'Lena', ovl: ['vóór 30 september 1840'], bijzonderheden: ['Was al overleden toen haar zoon Johannes in 1840 trouwde.'], bronnen: ['h1840'] },
+    58: { voornamen: 'Frans Willem', achternaam: 'Dresselhuis', ovl: ['vóór 30 september 1840'], bijzonderheden: ['Was al overleden toen zijn dochter Anna Margaretha in 1840 trouwde.'], bronnen: ['h1840'] },
+    59: { voornamen: 'Sara', achternaam: 'Faber', ovl: ['vóór 30 september 1840'], bijzonderheden: ['Was al overleden toen haar dochter Anna Margaretha in 1840 trouwde.'], bronnen: ['h1840'] },
     60: {
       voornamen: 'Jakop Filiep', achternaam: 'van der Nolden', ook: 'Jakop Fieliep van der Nolden',
       geb: ['ca. 1795', 'Doesburg', 'afgeleid uit de huwelijksakte'], ovl: ['vóór 1854'],
       beroep: 'opperman',
+      bijzonderheden: ['Trouwde in Amsterdam. Zijn vader kwam daarvoor over uit Leiden. Hij tekende zelf, met ‘j f van der nolden’.'],
       documenten: ['huwelijk1826'],
       bronnen: ['h1826', 'h1854']
     },
@@ -579,29 +683,44 @@ window.KWARTIERSTAAT = {
       voornamen: 'Grietje', achternaam: 'Dekker',
       geb: ['1794-06-04', 'Amsterdam'], ged: ['1794-07-04', 'Westerkerk, Amsterdam', 'volgens de huwelijksakte'],
       beroep: 'werkster, later winkelierster',
+      bijzonderheden: ['Haar ouders en grootouders waren al overleden toen zij in 1826 trouwde. Ze tekende zelf, met ‘greetje dekker’.'],
       documenten: ['huwelijk1826'],
       bronnen: ['h1826', 'h1854', 'br15b']
     },
     62: {
       voornamen: 'Hermann Henrich', achternaam: 'Grotjohann', ook: 'Herman Hendrik Grootjohan',
       geb: ['1805-03-02', 'Erder (Varenholz, Lippe, Duitsland)'],
-      ovl: ['tussen februari 1857 en februari 1860', null, 'zijn dochter Matje had bij haar huwelijk in 1860 een voogd'],
+      ovl: ['1857-08-16', 'Amsterdam'],
       beroep: 'suikerbakkersknecht, later suikerbakker',
-      woonde: ['Rozengracht, Amsterdam'],
+      woonde: ['Rozengracht, Amsterdam', 'Lijnbaansgracht 333, Amsterdam (1855)', 'Bloemstraat 154, Amsterdam (1855-1857)', 'Tweede Rozendwarsstraat 174, Amsterdam (1857)'],
       bijzonderheden: [
         'Kwam uit een boerenfamilie in het vorstendom Lippe. Veel Duitsers werkten in de negentiende eeuw in de suikerraffinaderijen van Amsterdam.',
         'Trouwde drie keer. Na de dood van Geertruij Haselaar hertrouwde hij in 1854 en nog eens in 1857.'
       ],
+      verhaal: {
+        titel: 'Begraven op kosten van de fabriek',
+        alineas: [
+          'Hermann overleed een halfjaar na zijn derde huwelijk. De fabriek waar hij werkte, betaalde zijn begrafenis. Ook kreeg zijn weduwe Jantje Dibbink ƒ 50 uit een begrafenisfonds.',
+          'De diaconie schatte zijn boedel op ƒ 172. Er waren onder meer twee bedden, twaalf stoelen, een Friese klok, een chiffonnière, zes schilderijen en twee zijden hoeden. Daar stond ƒ 56,90 aan schulden tegenover, zoals 21 weken huur en twintig bezoeken van de dokter.',
+          'De erfenis werd op 28 augustus 1857 verdeeld. Jantje kreeg ƒ 84,64. Ze tekende met een kruisje, omdat ze niet kon schrijven. Kleindochter Sophia van der Nolden kreeg het deel van haar overleden moeder.',
+          'Zijn jongste zoon Willem was dertien en wees. Hij werd opgenomen in het Diaconieweeshuis. Op 15 juli 1858 kwam hij aan in Veenhuizen, de kolonie van de Maatschappij van Weldadigheid. Daar bleef hij tot 5 april 1861. Zijn zakboekje is bewaard gebleven.'
+        ]
+      },
       documenten: ['huwelijk1829'],
-      bronnen: ['h1829', 'br15a', 'br62', 'h1854t', 'h1857', 'h1860']
+      bronnen: ['h1829', 'br15a', 'br62', 'br62b', 'br62c', 'br62d', 'h1854t', 'h1857', 'h1860', 'boe62']
     },
     63: {
       voornamen: 'Geertruij', achternaam: 'Haselaar',
-      geb: ['1801-08-04', 'Oud-Loosdrecht'], ovl: ['1853-11', 'Amsterdam'],
+      geb: ['1801-08-04', 'Oud-Loosdrecht'],
+      ovl: ['1853-09-29', 'Amsterdam', 'volgens de boedelpapieren van haar man; het bevolkingsregister noemt november 1853'],
       beroep: 'dienstbode',
       woonde: ['Rozengracht, Amsterdam'],
+      bijzonderheden: [
+        'Haar ouders en grootouders waren al overleden toen zij in 1829 trouwde. Ze tekende zelf, met ‘gt haselaar’.',
+        'Haar jongste zoon Willem was negen toen zij stierf. Haar man hertrouwde binnen acht maanden.'
+      ],
       documenten: ['huwelijk1829'],
-      bronnen: ['h1829', 'br15a', 'br62']
+      bronnen: ['h1829', 'br15a', 'br62', 'boe62']
     },
 
     /* Generatie VII: oudgrootouders */
@@ -653,42 +772,111 @@ window.KWARTIERSTAAT = {
     96: {
       voornamen: 'Johannes', achternaam: 'Jubels',
       ovl: ['1800-12-05', 'Amsterdam'],
-      bijzonderheden: ['Overleden in het Spin- en Werkhuis, het Amsterdamse werkhuis voor armlastigen.'],
-      bronnen: ['o1800', 'h1816', 'mh2']
+      beroep: 'kleermaker',
+      woonde: ['Aldenhoven, Duitsland (herkomst)', 'Anjelierstraat, Amsterdam (1797)'],
+      bijzonderheden: [
+        'Kwam uit Aldenhoven in het hertogdom Gulik, nu in Duitsland bij Aken. Hij was rooms-katholiek.',
+        'Was weduwnaar van Jannetje Klaases toen hij op 14 april 1797 in ondertrouw ging met Stijntje. Hij tekende zelf.',
+        'Overleden in het Spin- en Werkhuis, het Amsterdamse werkhuis voor armlastigen. Zijn zoon Willem was toen drie.'
+      ],
+      bronnen: ['ot96', 'o1800', 'h1816', 'pat48a', 'mh2']
     },
     97: {
       voornamen: 'Stijntje', achternaam: 'Klijssen',
       geb: ['ca. 1753', 'Amsterdam'],
       ovl: ['1827-09-09', 'Amsterdam', 'volgens MyHeritage, geen akte gevonden'],
-      bronnen: ['h1816', 'mh2', 'fs97']
+      woonde: ['Anjelierstraat, Amsterdam (1797)'],
+      bijzonderheden: [
+        'Was ongeveer 45 jaar toen zij in april 1797 in ondertrouw ging. De leeftijd in de inschrijving is moeilijk te lezen. Drie maanden later werd haar zoon Willem geboren.',
+        'Was gereformeerd en tekende met een kruisje. Haar vader Willem was erbij.'
+      ],
+      bronnen: ['ot96', 'h1816', 'mh2', 'fs97']
     },
-    98: { voornamen: 'Jan', achternaam: 'Hoogendorp', bronnen: ['h1816'] },
-    99: { voornamen: 'Kristina', achternaam: 'Sierag', bronnen: ['h1816'] },
+    98: {
+      voornamen: 'Jan', achternaam: 'Hoogendorp',
+      ovl: ['vóór 11 december 1816'],
+      bijzonderheden: [
+        'Liet op 23 januari 1793 in de Noorderkerk in Amsterdam een tweeling dopen: Isaak Sierag en Pieternella Christina.',
+        'Was al overleden toen Pieternella Christina in 1816 trouwde.'
+      ],
+      bronnen: ['d1793', 'h1816']
+    },
+    99: {
+      voornamen: 'Kristina', achternaam: 'Sierag', ook: 'Christina Sierag',
+      bijzonderheden: [
+        'Kreeg op 20 januari 1793 een tweeling. De jongen kreeg haar achternaam als tweede voornaam: Isaak Sierag.',
+        'De huwelijksakte van haar dochter uit 1816 noemt haar overleden, maar ook aanwezig. Waarschijnlijk is een van de twee een vergissing.'
+      ],
+      bronnen: ['d1793', 'h1816']
+    },
     104: {
       voornamen: 'Dirck', achternaam: 'Beekman', ook: 'Dirk Beekman',
-      bijzonderheden: ['De huwelijksakte van 1824 schrijft Dirck. Eerder stond hij op MyHeritage als Dirk.'],
-      bronnen: ['h1824', 'mh2']
+      geb: ['ca. 1756', 'Rees, Duitsland'], ovl: ['vóór 10 november 1824'],
+      woonde: ['Prinsengracht, Amsterdam (1784)'],
+      bijzonderheden: [
+        'Kwam uit Rees, een stad aan de Rijn in Duitsland. Hij was rooms-katholiek.',
+        'Was 28 jaar toen hij op 19 november 1784 in Amsterdam in ondertrouw ging. Zijn ouders waren al overleden. Hij tekende met een kruisje.',
+        'De huwelijksakte van 1824 schrijft Dirck. Eerder stond hij op MyHeritage als Dirk.'
+      ],
+      bronnen: ['ot104', 'h1824', 'mh2']
     },
-    105: { voornamen: 'Anna Margaretha', achternaam: 'Brans', bronnen: ['h1824', 'mh2'] },
+    105: {
+      voornamen: 'Anna Margaretha', achternaam: 'Brans', ook: 'Anna Margareta Prans',
+      geb: ['ca. 1760', null, 'waarschijnlijk in Gescher, Duitsland'], ovl: ['na 10 november 1824'],
+      woonde: ['Rokin, Amsterdam (1784)'],
+      bijzonderheden: [
+        'Kwam volgens de ondertrouw uit ‘Gesker’. Dat is waarschijnlijk Gescher in Westfalen. Ze was rooms-katholiek.',
+        'Was 24 jaar toen zij in 1784 in ondertrouw ging. Haar ouders waren al overleden. Ze tekende met een kruisje.',
+        'Was weduwe toen haar zoon Jan Theodorus in 1824 trouwde.'
+      ],
+      bronnen: ['ot104', 'h1824', 'mh2']
+    },
     106: {
       voornamen: 'Casper', achternaam: 'Swart',
+      geb: ['ca. 1777', 'Amsterdam'],
       beroep: 'turfdrager',
-      bijzonderheden: ['Was getuige bij het huwelijk van zijn dochter Jannetje in 1824, 47 jaar oud, en bij dat van zijn kleinzoon Dirk Beekman in 1853, 75 jaar oud. Hij tekende beide keren zelf. Volgens deze leeftijden is hij rond 1777 geboren.'],
-      bronnen: ['h1824', 'h1853', 'mh2']
+      woonde: ['Goudsbloemgracht, Amsterdam (1797)'],
+      bijzonderheden: [
+        'Ging op 5 mei 1797 in ondertrouw, 21 jaar oud. Zijn vader Jeremias Swart was erbij. Casper tekende toen nog met een kruisje.',
+        'Kreeg met zijn gezin armenzorg van 1806 tot en met 1816.',
+        'Was getuige bij het huwelijk van zijn dochter Jannetje in 1824, 47 jaar oud, en bij dat van zijn kleinzoon Dirk Beekman in 1853, 75 jaar oud. Hij tekende beide keren zelf. Volgens deze leeftijden is hij rond 1777 geboren.'
+      ],
+      bronnen: ['ot106', 'arm107', 'h1824', 'h1853', 'mh2']
     },
     107: {
       voornamen: 'Jacoba', achternaam: 'Boekstue', ook: 'Jacoba Boekstal',
-      bijzonderheden: ['De huwelijksakte van 1824 schrijft Boekstue. Eerder stond zij op MyHeritage als Boekstal.'],
-      bronnen: ['h1824', 'mh2']
+      geb: ['ca. 1775'],
+      woonde: ['Goudsbloemgracht, Amsterdam (1797)'],
+      bijzonderheden: [
+        'Was 22 jaar toen zij in 1797 in ondertrouw ging. Haar vader Jacobus Boekstal was erbij. Ze tekende met een kruisje.',
+        'De huwelijksakte van 1824 schrijft Boekstue. Eerder stond zij op MyHeritage als Boekstal. Ook de ondertrouw en het register van de armenzorg schrijven Boekstal.',
+        'Het register van de armenzorg noemt haar dochter Jacoba overleden.'
+      ],
+      bronnen: ['ot106', 'arm107', 'h1824', 'mh2']
     },
-    120: { voornamen: 'Derk', achternaam: 'van der Nolden', bronnen: ['h1826'] },
-    121: { voornamen: 'Sophia Jacoba', achternaam: 'Ox', bronnen: ['h1826'] },
-    122: { voornamen: 'Nikolaas', achternaam: 'Dekker', bronnen: ['h1826'] },
-    123: { voornamen: 'Maria', achternaam: 'Heins', bronnen: ['h1826'] },
-    124: { voornamen: 'Johann Herman', achternaam: 'Grotjohann', beroep: 'landman', bronnen: ['h1829'] },
-    125: { voornamen: 'Marie Sophie', achternaam: 'Nolten', bronnen: ['h1829'] },
-    126: { voornamen: 'Aalbert', achternaam: 'Haselaar', bronnen: ['h1829'] },
-    127: { voornamen: 'Wijntje', achternaam: 'Pos', bronnen: ['h1829'] },
+    120: {
+      voornamen: 'Derk', achternaam: 'van der Nolden',
+      woonde: ['Leiden (1826)'],
+      bijzonderheden: ['Kwam in december 1826 uit Leiden naar het huwelijk van zijn zoon in Amsterdam. Hij tekende met ‘Dirk van der nolle’.'],
+      bronnen: ['h1826']
+    },
+    121: { voornamen: 'Sophia Jacoba', achternaam: 'Ox', ovl: ['vóór 27 december 1826'], bijzonderheden: ['Was al overleden toen haar zoon in 1826 trouwde.'], bronnen: ['h1826'] },
+    122: { voornamen: 'Nikolaas', achternaam: 'Dekker', ovl: ['vóór 27 december 1826'], bijzonderheden: ['Was al overleden toen zijn dochter Grietje in 1826 trouwde.'], bronnen: ['h1826'] },
+    123: { voornamen: 'Maria', achternaam: 'Heins', ovl: ['vóór 27 december 1826'], bijzonderheden: ['Was al overleden toen haar dochter Grietje in 1826 trouwde.'], bronnen: ['h1826'] },
+    124: {
+      voornamen: 'Johann Herman', achternaam: 'Grotjohann', beroep: 'landman',
+      woonde: ['Erder, Duitsland (1829)'],
+      bijzonderheden: ['Gaf in 1829 vanuit Erder schriftelijk toestemming voor het huwelijk van zijn zoon in Amsterdam.'],
+      bronnen: ['h1829']
+    },
+    125: {
+      voornamen: 'Marie Sophie', achternaam: 'Nolten',
+      woonde: ['Erder, Duitsland (1829)'],
+      bijzonderheden: ['Gaf in 1829 samen met haar man schriftelijk toestemming voor het huwelijk van haar zoon in Amsterdam.'],
+      bronnen: ['h1829']
+    },
+    126: { voornamen: 'Aalbert', achternaam: 'Haselaar', ovl: ['vóór 25 maart 1829'], bijzonderheden: ['Was al overleden toen zijn dochter Geertruij in 1829 trouwde.'], bronnen: ['h1829'] },
+    127: { voornamen: 'Wijntje', achternaam: 'Pos', ovl: ['vóór 25 maart 1829'], bijzonderheden: ['Was al overleden toen haar dochter Geertruij in 1829 trouwde.'], bronnen: ['h1829'] },
 
     /* Generatie VIII: oudovergrootouders */
     186: {
@@ -728,8 +916,9 @@ window.KWARTIERSTAAT = {
       stambomen: [['vandoesburg', '9011666/hermanes-van-der-heide']]
     },
     194: {
-      voornamen: 'Willem', achternaam: 'Klijssen', woonde: ['Amsterdam'], onbevestigd: true,
-      bronnen: ['mh2', 'fs194']
+      voornamen: 'Willem', achternaam: 'Klijssen', ook: 'Willem Kleijsen', woonde: ['Anjelierstraat, Amsterdam (1797)'],
+      bijzonderheden: ['Was op 14 april 1797 bij de ondertrouw van zijn dochter Stijntje. Hij woonde in dezelfde straat als zij.'],
+      bronnen: ['ot96', 'mh2', 'fs194']
     },
     195: {
       voornamen: 'Hester', achternaam: 'van Riensdijk', woonde: ['Amsterdam'], onbevestigd: true,
@@ -940,18 +1129,23 @@ window.KWARTIERSTAAT = {
       { naam: 'Adriana Maria (Jansje) Jubels', geb: ['1862-01-05', 'Amsterdam'], ovl: ['1936-10-01', 'Amsterdam'], beroep: 'dienstbode',
         tr: [['Hermanus Hendricus van der Lichte', '1883-11-01']] }
     ] },
-    { man: 24, vrouw: { naam: 'Alida Steijling', geb: ['1831-06-15', 'Amsterdam'], ovl: ['ca. 1898'],
-      toelichting: 'Over haar verscheen in 1982 ‘De levensroman van Alida Steijling’ van Ina de Vries-van der Lichte.' },
+    { man: 24, vrouw: { naam: 'Alida Steijling', geb: ['1831-06-15', 'Amsterdam', '1833 volgens het bevolkingsregister'], ovl: ['ca. 1898'],
+      toelichting: 'Ging na de dood van Willem, op 28 september 1897, naar het gezin van zijn dochter Adriana Maria en Hermanus Hendricus van der Lichte. Over haar verscheen in 1982 ‘De levensroman van Alida Steijling’ van Ina de Vries-van der Lichte.' },
       tr: ['1878-06-26', 'Amsterdam'], kinderen: [] },
     { man: 26, vrouw: 27, tr: ['1853-11-23', 'Amsterdam'], kinderen: [
       { nr: 13 },
       { naam: 'Jacoba Margaretha Beekman', geb: ['1857-03-15', 'Amsterdam'], ovl: ['1858-11-27', 'Amsterdam'] },
       { naam: 'Jannetje Jacoba Beekman', geb: ['1860-01-17', 'Amsterdam'], ovl: ['1860-05', 'Amsterdam'] },
       { naam: 'Anna Susanna Beekman', geb: ['1861-10-23', 'Amsterdam'], ovl: ['1947-06-06', 'Amsterdam'], tr: [['Jan Harmen van der Pol']] },
-      { naam: 'Dirk Beekman', geb: ['1863-03-13', 'Amsterdam'], ovl: ['1863-05-08', 'Amsterdam'] }
+      { naam: 'Dirk Beekman', geb: ['1863-03-13', 'Amsterdam'], ovl: ['1863-05-08', 'Amsterdam'] },
+      { naam: 'Hillegonda Regina Beekman', geb: ['1864-08-31', 'Amsterdam'] }
     ] },
-    { man: 26, vrouw: { naam: 'Johanna Cornelia Sanou', geb: ['1837', 'Amsterdam'], beroep: 'dienstbaar' },
-      tr: ['1867-11-13', 'Amsterdam'], kinderen: [] },
+    { man: 26, vrouw: { naam: 'Johanna Cornelia Sanou', geb: ['1837-07-19', 'Amsterdam'], ovl: ['1900-12-03', 'Amsterdam'], beroep: 'dienstbaar' },
+      tr: ['1867-11-13', 'Amsterdam'], kinderen: [
+      { naam: 'Jacoba Beekman', geb: ['1871-03'] },
+      { naam: 'Dirk Beekman', geb: ['1873-02-10'] },
+      { naam: 'Casparus Dirk Beekman', geb: ['1875-11-18'] }
+    ] },
     { man: 28, vrouw: 29, tr: ['1840-09-30', 'Amsterdam'], kinderen: [
       { naam: 'Johannes Jurgens', geb: ['1829-05-16', 'Amsterdam'], ovl: ['tussen 1899 en 1904'], beroep: 'lantaarnontsteker',
         tr: [['Cornelia Hendrika Offerman', '1854-07-19', 'Amsterdam']] },
@@ -1029,6 +1223,8 @@ window.KWARTIERSTAAT = {
     ] },
     { man: 48, vrouw: 49, tr: ['1816-12-11', 'Amsterdam'], kinderen: [
       { naam: 'Christina Catharina Jubels', geb: ['1818-02-18', 'Amsterdam'], ovl: ['1842-12-18', 'Veenhuizen'] },
+      { naam: 'Petronella Wilhelmina Jubels', geb: ['1821-01-15', 'Amsterdam'],
+        toelichting: 'Woonde in 1890 in het diaconiehuis voor oude mannen en vrouwen aan de Amstel.' },
       { nr: 24 },
       { naam: 'Carel Hendrik Jubels', geb: ['1829-08-07', 'Amsterdam'], ovl: ['1829-12-20', 'Amsterdam'] }
     ] },
@@ -1067,7 +1263,8 @@ window.KWARTIERSTAAT = {
         toelichting: 'De bevolkingsregisters verwisselen soms de geboortedatums van Herman en Albert. Deze datums passen bij de leeftijden in hun huwelijksakten.' },
       { naam: 'Matje Grotjohann', geb: ['1840-01-05', 'Amsterdam'],
         tr: [['Jan Hendrik Schainck', '1860-02-01', 'Amsterdam'], ['Wilhelmus Joannes van der Laan', '1869-08-11', 'Amsterdam']] },
-      { naam: 'Willem Grotjohann', geb: ['1843-12-25', 'Amsterdam'] }
+      { naam: 'Willem Grotjohann', geb: ['1843-12-25', 'Amsterdam'], ged: ['1844-01-14', 'Westerkerk, Amsterdam'],
+        toelichting: 'Kwam als wees in Veenhuizen, van 15 juli 1858 tot 5 april 1861.' }
     ] },
     { man: 62, vrouw: { naam: 'Margaretha Torley', ovl: ['1855-01-17', 'Amsterdam'] }, tr: ['1854-05-17', 'Amsterdam'], kinderen: [] },
     { man: 62, vrouw: { naam: 'Jantje Dibbink', geb: ['ca. 1821', 'Ede'] }, tr: ['1857-02-04', 'Amsterdam'], kinderen: [] },
@@ -1114,16 +1311,20 @@ window.KWARTIERSTAAT = {
       { naam: 'Hermanus van der Heijden', ged: ['1780-06-04', 'Appeltern'] },
       { naam: 'Hermanus van der Heijden', ged: ['1782-09-29', 'Appeltern'] }
     ] },
-    { man: 96, vrouw: 97, tr: ['1797-04-14', 'Amsterdam'], kinderen: [{ nr: 48 }] },
-    { man: 98, vrouw: 99, kinderen: [{ nr: 49 }] },
-    { man: 104, vrouw: 105, kinderen: [
+    { man: 96, vrouw: 97, tr: ['1797-04-14', 'Amsterdam', 'datum van de ondertrouw'], kinderen: [{ nr: 48 }] },
+    { man: 98, vrouw: 99, kinderen: [
+      { nr: 49 },
+      { naam: 'Isaak Sierag Hoogendorp', geb: ['1793-01-20', 'Amsterdam'], ged: ['1793-01-23', 'Noorderkerk, Amsterdam'],
+        toelichting: 'Tweelingbroer van Pieternella Christina.' }
+    ] },
+    { man: 104, vrouw: 105, tr: ['1784-11-19', 'Amsterdam', 'datum van de ondertrouw'], kinderen: [
       { naam: 'Kaatje Beekman', geb: ['ca. juni 1787', 'Amsterdam'] },
       { naam: 'Jan Beekman', geb: ['ca. mei 1789', 'Amsterdam'] },
       { naam: 'Alida Beekman', geb: ['ca. juli 1793', 'Amsterdam'] },
       { nr: 52 },
       { naam: 'Joseph Beekman', geb: ['ca. juli 1799', 'Amsterdam'] }
     ] },
-    { man: 106, vrouw: 107, kinderen: [
+    { man: 106, vrouw: 107, tr: ['1797-05-05', 'Amsterdam', 'datum van de ondertrouw'], kinderen: [
       { naam: 'Jeremias Swart', geb: ['1798-03-09', 'Amsterdam'] },
       { nr: 53 },
       { naam: 'Jakoba Swart', geb: ['1804-03-31', 'Amsterdam'] },
@@ -1368,6 +1569,35 @@ window.KWARTIERSTAAT = {
     br30d: ['Bevolkingsregister Sloten, Baarsjes D 44 (archief 5008, inventaris 3)', 'https://archief.amsterdam/indexen/deeds/98533467-6103-56a3-e053-b784100ade19'],
     br30e: ['Bevolkingsregister Sloten, met het overlijden van Nicolaas van der Nolden (archief 5008, inventaris 11)', 'https://archief.amsterdam/indexen/deeds/9853346e-3df7-56a3-e053-b784100ade19'],
     br62: ['Bevolkingsregister 1853-1863, Rozengracht 210 (archief 5000, inventaris 703)', 'https://archief.amsterdam/indexen/deeds/a1c76148-df62-45d8-9053-b13a53106e3b'],
+    br62b: ['Bevolkingsregister 1853-1863, Lijnbaansgracht 333 (archief 5000, inventaris 696)', 'https://archief.amsterdam/indexen/deeds/2a18da72-cea0-434b-bca7-553d2c8a68cd'],
+    br62c: ['Bevolkingsregister 1853-1863, Bloemstraat 154 (archief 5000, inventaris 690)', 'https://archief.amsterdam/indexen/deeds/2a63e9b2-dff7-4313-b3b7-bd9c125d08e0'],
+    br62d: ['Bevolkingsregister 1853-1863, Tweede Rozendwarsstraat 174 (archief 5000, inventaris 703)', 'https://archief.amsterdam/indexen/deeds/5c2ad655-f234-450b-bf21-a962699ff7ba'],
+    od24: ['Bevolkingsregister, overgenomen delen, Willem Jubels (archief 5416, inventaris 34)', 'https://archief.amsterdam/indexen/deeds/651a8ab6-f744-451a-add7-9895f1412b56'],
+    od26: ['Bevolkingsregister, overgenomen delen, Dirk Beekman (archief 5416, inventaris 62)', 'https://archief.amsterdam/indexen/deeds/077a65f2-04ab-4940-ae5f-10c4a9c09475'],
+    mil6: ['Militieregister Johannes Jacobus Jubels, geboren in 1882 (archief 5182, inventaris 4365)', 'https://archief.amsterdam/indexen/deeds/98533454-288e-56a3-e053-b784100ade19'],
+    mil12: ['Militieregister Johannes Jacobus Jubels, geboren in 1854 (archief 5182, inventaris 4309)', 'https://archief.amsterdam/indexen/deeds/9853345a-c09c-56a3-e053-b784100ade19'],
+    mil14: ['Militieregister Leendert Jurgens (archief 5182, inventaris 4296)', 'https://archief.amsterdam/indexen/deeds/9853345a-b53e-56a3-e053-b784100ade19'],
+    mil24: ['Militieregister Willem Jubels (archief 5182, inventaris 4081)', 'https://archief.amsterdam/indexen/deeds/98533459-2c78-56a3-e053-b784100ade19'],
+    mil26: ['Militieregister Dirk Beekman (archief 5182, inventaris 4111)', 'https://archief.amsterdam/indexen/deeds/98533456-780a-56a3-e053-b784100ade19'],
+    pat12: ['Patiëntenregister Binnengasthuis, Johannes Jacobus Jubels, juli 1878 (archief 5268, inventaris 2567)', 'https://archief.amsterdam/indexen/deeds/6af55769-e1c8-4ba1-ad34-77b37c4e5024'],
+    pat26a: ['Patiëntenregister Binnengasthuis, Dirk Beekman, maart-mei 1889 (archief 5268, inventaris 2589)', 'https://archief.amsterdam/indexen/deeds/cc30731c-4081-4ad1-8349-c452983621be'],
+    pat26b: ['Patiëntenregister Binnengasthuis, Dirk Beekman, november 1897-januari 1898 (archief 5268, inventaris 2607)', 'https://archief.amsterdam/indexen/deeds/63cb5f44-66e1-4140-a70c-6cdc9e94a2a7'],
+    pat27: ['Patiëntenregister Binnengasthuis, Susanna Maria Visser, januari-februari 1866 (archief 5268, inventaris 2544)', 'https://archief.amsterdam/indexen/deeds/2a066a64-a649-4990-9043-17d7a474442d'],
+    pat30: ['Patiëntenregister Buitengasthuis, Nicolaas van der Nolden, oktober 1885 (archief 5268, inventaris 2491)', 'https://archief.amsterdam/indexen/deeds/f3cd1c8c-5475-4e37-91ae-5c9f1ece71b2'],
+    pat48a: ['Patiëntenregister Buitengasthuis, Willem Jubels, september 1819 (archief 5268, inventaris 2425)', 'https://archief.amsterdam/indexen/deeds/a7792d5d-426f-47b5-9e6d-7c2fc12b9b3e'],
+    pat48b: ['Patiëntenregister Buitengasthuis, Willem Jubels, oktober-november 1819 (archief 5268, inventaris 2425)', 'https://archief.amsterdam/indexen/deeds/fa509f90-f5e6-42a6-9f54-294693f229ea'],
+    arm24: ['Armenzorg Huiszittenhuizen, gezin Jubels-Kok, 1854-1863 (archief 349, inventaris 869)', 'https://archief.amsterdam/indexen/deeds/8ab95b1b-0dca-481d-a74f-47f7cdcf2400'],
+    arm29: ['Armenzorg Huiszittenhuizen, gezin Jurgens-Dresselhuis, 1840-1855 (archief 349, inventaris 867)', 'https://archief.amsterdam/indexen/deeds/f24d2c69-30d7-4339-8351-05af462f22d9'],
+    arm53: ['Armenzorg Huiszittenhuizen, gezin Beekman-Swart, 1827-1853 (archief 349, inventaris 868)', 'https://archief.amsterdam/indexen/deeds/b9873913-f0cf-4007-8571-41fb66fdce6a'],
+    arm54: ['Armenzorg Huiszittenhuizen, Johannes Visser, 1847-1848 (archief 349, inventaris 868)', 'https://archief.amsterdam/indexen/deeds/800b2c09-0634-423a-86e2-4bb88b35c362'],
+    arm55: ['Armenzorg Huiszittenhuizen, gezin Visser-van der Droog, 1834-1847 (archief 349, inventaris 867)', 'https://archief.amsterdam/indexen/deeds/aa73b571-5fa2-4081-a6d4-70def9ad533c'],
+    arm107: ['Armenzorg Huiszittenhuizen, gezin Swart-Boekstal, 1806-1817 (archief 349, inventaris 865)', 'https://archief.amsterdam/indexen/deeds/308f8e84-4aa8-4115-a6e2-3bb5e94c83be'],
+    boe49: ['Boedelpapieren Pieternella Christina Hoogendorp, Diaconieweeshuis, 1840 (archief 446, inventaris 594)', 'https://archief.amsterdam/indexen/deeds/99e580fa-0844-6cd7-e053-b784100a0240'],
+    boe62: ['Boedelpapieren Hermann Henrich Grotjohann, Diaconieweeshuis, 1857 (archief 446, inventaris 616)', 'https://archief.amsterdam/indexen/deeds/99e87e10-ed11-2bb2-e053-b784100a6a2e'],
+    ot96: ['Ondertrouw Jubels × Kleijsen, Amsterdam 14-4-1797 (archief 5001, inventaris 642)', 'https://archief.amsterdam/indexen/deeds/0b98a2d4-4b53-4db6-9820-114d4ff33947'],
+    ot104: ['Ondertrouw Beekman × Prans, Amsterdam 19-11-1784 (archief 5001, inventaris 754)', 'https://archief.amsterdam/indexen/deeds/9e564a8a-862a-483a-883e-0ce4eba3b943'],
+    ot106: ['Ondertrouw Swart × Boekstal, Amsterdam 5-5-1797 (archief 5001, inventaris 642)', 'https://archief.amsterdam/indexen/deeds/34e150b1-2782-4f0b-a817-3e9cd7bd69e8'],
+    d1793: ['Doop Isaak Sierag en Pieternella Christina Hoogendorp, Noorderkerk, Amsterdam 23-1-1793 (archief 5001, inventaris 85)', 'https://archief.amsterdam/indexen/deeds/88660b1a-955b-4a95-b14f-0eb7298d0c44'],
     kr: ['Huwelijksaankondiging in De Telegraaf van 10-5-1934 en Het Volk van 11-5-1934', null, 'gevonden via MyHeritage'],
     pk: ['Persoonskaart Bertha Cornelia Jubels (archief 30408, inventaris 243)', 'https://archief.amsterdam/indexen/deeds/9cde6c96-fce3-42ce-ab1a-b25bdef49f7c'],
     andb1: ['Ledenkaart 1 van de ANDB, lid vanaf 5-12-1898', 'https://diamantbewerkers.nl/nl/card?id=https%3A%2F%2Fiisg.amsterdam%2Fid%2Fandb%2F26236'],

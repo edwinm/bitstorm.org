@@ -50,10 +50,10 @@
     return [dag && Number(dag), MAANDEN[maand - 1], jaar].filter(Boolean).join(' ');
   }
 
-  /** Kort jaartal voor het diagram en de lijst; niet bij 'vóór ...' of 'tussen ...', want dat is geen vast jaar. */
+  /** Kort jaartal voor het diagram en de lijst; niet bij 'vóór ...', 'na ...' of 'tussen ...', want dat is geen vast jaar. */
   function jaartal(gebeurtenis) {
     const tekst = gebeurtenis?.[0];
-    if (/^(vóór|tussen) /.test(tekst)) return undefined;
+    if (/^(vóór|na|tussen) /.test(tekst)) return undefined;
     const jaar = tekst?.match(/\d{4}/)?.[0];
     return jaar && (tekst.startsWith('ca.') ? `ca. ${jaar}` : jaar);
   }

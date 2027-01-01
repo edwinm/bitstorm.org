@@ -14,6 +14,7 @@
 1 FILE Exported by MyHeritage.com from Kwartierstaat Nijland in Martin Web Site on Wed, 30 Dec 2026
 1 NOTE Export van MyHeritage van 30 december 2026. Op 1 januari 2027 bijgewerkt met gegevens uit het Stadsarchief Amsterdam en met de wijzigingen in de stamboom op MyHeritage.
 2 CONT De familie van den Boogaard uit Appeltern en haar voorouders uit Haren en Berghem (I500345 tot en met I500410) zijn op 1 januari 2027 toegevoegd, ook in de stamboom op MyHeritage.
+2 CONT Daarna zijn bijzonderheden uit registers en boedelpapieren van het Stadsarchief Amsterdam toegevoegd, met zes kinderen (I500411 tot en met I500416) en de bronnen S104 tot en met S132. Die staan nog niet in de stamboom op MyHeritage.
 1 _PROJECT_GUID 6B33723DD6898401402FFE3172891A00
 1 _EXPORTED_FROM_SITE_ID 1722562062
 0 @I2@ INDI
@@ -234,7 +235,10 @@
 2 QUAY 0
 1 SOUR @S35@
 2 QUAY 0
+1 SOUR @S109@
+2 QUAY 3
 1 NOTE Het gezin woonde in Amsterdam en van december 1909 tot januari 1910 in Hilversum.
+2 CONT In 1901 vrijgesteld van militaire dienst, omdat een broer al diende. Militieregister: 1,735 m, ovaal gezicht, bruine ogen, blond haar.
 1 RIN MH:I6
 1 _UID 6B33723DD48B93FA702FFE3172891A00
 0 @I7@ INDI
@@ -460,7 +464,13 @@
 2 QUAY 0
 1 SOUR @S40@
 2 QUAY 0
-1 NOTE De dag van overlijden op de gezinskaart is onduidelijk: 23, 25 of 27 mei 1931. De gezinskaart noemt net als het bevolkingsregister 20 jan 1854 als geboortedatum.
+1 SOUR @S110@
+2 QUAY 3
+1 SOUR @S114@
+2 QUAY 3
+1 NOTE De dag van overlijden op de gezinskaart is onduidelijk: 23, 25 of 27 mei 1931. De gezinskaart noemt net als het bevolkingsregister en het militieregister 20 jan 1854 als geboortedatum.
+2 CONT Kwam in juli 1878 in zijn werkplaats bij de Lijnbaansgracht met zijn linkerhand in de zaagmachine; de hand werd gedeeltelijk verbrijzeld. Lag van 15 tot 29 jul 1878 in het Binnengasthuis.
+2 CONT In 1874 vrijgesteld van militaire dienst, omdat een broer al diende. Militieregister: 1,62 m, ovaal gezicht, bruine ogen, bruin haar.
 1 RIN MH:I12
 1 _UID 6B33723DD4AC83FAF02FFE3172891A00
 0 @I13@ INDI
@@ -505,6 +515,12 @@
 2 DATE 3 DEC 1931
 2 PLAC Amsterdam
 1 OCCU kruier, later werkman; nachtwaker (1905-1921)
+1 EVEN Grenadiers en Jagers
+2 TYPE Military Enlistment
+2 DATE 4 MAY 1867
+1 EVEN
+2 TYPE Military Discharge
+2 DATE 3 MAY 1872
 1 FAMS @F7@
 1 FAMC @F14@
 1 SOUR @S15@
@@ -520,7 +536,10 @@
 3 ROLE 1500838
 1 SOUR @S34@
 2 QUAY 0
+1 SOUR @S111@
+2 QUAY 3
 1 NOTE De bevolkingsregisters en de gezinskaart noemen 12 of 13 sep 1847 als geboortedatum. Begraven op 8 dec 1931 in Amsterdam.
+2 CONT Militieregister: ca. 1,61 m (moeilijk leesbaar), rond gezicht, blauwe ogen, kleine neus, blond haar.
 1 RIN MH:I14
 1 _UID 6B33723DD4B313FB102FFE3172891A00
 0 @I15@ INDI
@@ -575,7 +594,10 @@
 2 QUAY 0
 1 SOUR @S50@
 2 QUAY 0
+1 SOUR @S128@
+2 QUAY 3
 1 NOTE Kind van de ongehuwde dienstbode Sophia Wilhelmina Grotjohann, erkend door haar vader Nicolaas van der Nolden. Groeide vanaf juni 1854 op bij haar vader en Geertruij Kijser. Begraven op 27 dec 1934 in Amsterdam.
+2 CONT Erfde als kind van vier ƒ 12,09 van haar grootvader Grotjohann, omdat haar moeder al was overleden. Haar vader tekende op 28 aug 1857 voor het geld.
 1 RIN MH:I15
 1 _UID 6B33723DD4B813FB202FFE3172891A00
 0 @I16@ INDI
@@ -898,7 +920,10 @@
 1 BIRT
 2 DATE 6 OCT 1823
 2 PLAC Amsterdam, Noord-Holland, Netherlands
-1 OCCU wijnkopersknecht, later aanspreker
+1 CHR
+2 DATE 12 OCT 1823
+2 PLAC Westerkerk, Amsterdam
+1 OCCU wijnkopersknecht, later aanspreker en koster
 1 DEAT Y
 2 DATE 15 JUL 1897
 2 PLAC Amsterdam, Noord-Holland, Nederland
@@ -930,6 +955,9 @@
 2 TYPE Weeshuis
 2 DATE 22 AUG 1840
 2 PLAC Amsterdam, Noord-Holland, Nederland
+1 EVEN Infanterie, 6e (mogelijk 8e) regiment
+2 TYPE Military Enlistment
+2 DATE 28 APR 1842
 1 FAMS @F12@
 1 FAMS @F500004@
 1 FAMC @F20@
@@ -968,6 +996,17 @@
 3 ROLE 1001047
 1 SOUR @S43@
 2 QUAY 0
+1 SOUR @S107@
+2 QUAY 3
+1 SOUR @S112@
+2 QUAY 3
+1 SOUR @S121@
+2 QUAY 3
+1 SOUR @S127@
+2 QUAY 3
+1 NOTE Kwam op 22 aug 1840 in het Diaconieweeshuis in Amsterdam, zes dagen na de dood van zijn moeder, en leerde voor schoenmaker. Volgens het militieregister was hij 1,647 m lang.
+2 CONT Kreeg met zijn gezin armenzorg in de winters van 1854 tot en met 1859 en van 1861 tot en met 1863.
+2 CONT De overlijdensdatum staat in het bevolkingsregister.
 1 RIN MH:I23
 1 _UID 6B33723DD4D393FBC02FFE3172891A00
 0 @I24@ INDI
@@ -1015,7 +1054,10 @@
 3 ROLE 8502498
 1 SOUR @S43@
 2 QUAY 0
+1 SOUR @S121@
+2 QUAY 3
 1 NOTE Het bevolkingsregister van 1853-1863 noemt 28 mrt 1822 als geboortedatum.
+2 CONT Kreeg met haar gezin tussen 1854 en 1863 bijna elke winter armenzorg.
 1 RIN MH:I24
 1 _UID 6B33723DD4D693FBD02FFE3172891A00
 0 @I25@ INDI
@@ -1029,6 +1071,17 @@
 2 PLAC Amsterdam
 1 OCCU koperslager, blikslager
 1 DEAT Y
+2 DATE AFT 6 DEC 1901
+1 RESI
+2 DATE 1889
+2 ADDR
+3 ADR1 Tuinstraat 169
+3 CITY Amsterdam
+1 RESI
+2 DATE BET 1895 AND 1900
+2 ADDR
+3 ADR1 Bilderdijkkade 82 en 74
+3 CITY Amsterdam
 1 FAMS @F13@
 1 FAMS @F500007@
 1 FAMC @F22@
@@ -1052,6 +1105,17 @@
 3 ROLE 1500047
 1 SOUR @S44@
 2 QUAY 0
+1 SOUR @S108@
+2 QUAY 3
+1 SOUR @S113@
+2 QUAY 3
+1 SOUR @S115@
+2 QUAY 3
+1 SOUR @S116@
+2 QUAY 3
+1 NOTE Lag van 13 mrt tot 27 mei 1889 in het Binnengasthuis met longemfyseem. Werd in november 1897 aangereden in de Utrechtsestraat, brak zijn scheenbeen en kuitbeen en lag van 20 nov 1897 tot 21 jan 1898 in het Binnengasthuis.
+2 CONT Militieregister: 1,598 m; een jaar vrijstelling, omdat een broer al diende.
+2 CONT Het bevolkingsregister noemt hem later ook bierbrouwer. Op 6 dec 1901 ging hij naar het gezin van Dirk van Marle. Zijn overlijden is nog niet gevonden.
 1 RIN MH:I25
 1 _UID 6B33723DD4D9C3FBE02FFE3172891A00
 0 @I26@ INDI
@@ -1081,6 +1145,9 @@
 3 ROLE 1500672
 1 SOUR @S44@
 2 QUAY 0
+1 SOUR @S117@
+2 QUAY 3
+1 NOTE Lag van 16 jan tot 28 feb 1866 in het Binnengasthuis. Haar dochter Hillegonda Regina werd op dezelfde dag opgenomen en bleef tot 9 feb.
 1 RIN MH:I26
 1 _UID 6B33723DD4DCB3FBF02FFE3172891A00
 0 @I27@ INDI
@@ -1139,6 +1206,9 @@
 3 TEXT Toegevoegd door een Smart Match te bevestigen
 2 EVEN Smart Matching
 3 ROLE 1510355
+1 SOUR @S122@
+2 QUAY 3
+1 NOTE Kreeg met zijn gezin armenzorg van 1840 tot en met 1854. In 1855 nam de diaconie de zorg over. Werd in 1850 lidmaat van de kerk.
 1 RIN MH:I27
 1 _UID 6B33723DD4E023FC002FFE3172891A00
 0 @I28@ INDI
@@ -1174,6 +1244,9 @@
 3 TEXT Toegevoegd door een Smart Match te bevestigen
 2 EVEN Smart Matching
 3 ROLE 1510356
+1 SOUR @S122@
+2 QUAY 3
+1 NOTE Kreeg met haar gezin armenzorg van 1840 tot en met 1854. Werd in 1843 lidmaat van de kerk.
 1 RIN MH:I28
 1 _UID 6B33723DD4E373FC102FFE3172891A00
 0 @I29@ INDI
@@ -1210,6 +1283,12 @@
 1 SOUR @S49@
 2 QUAY 0
 1 NOTE Erkende zijn dochter Sophia Wilhelmina, het kind van Sophia Wilhelmina Grotjohann. Een huwelijk met haar moeder is niet gevonden. Verhuisde op 24 mei 1877 naar de Baarsjes (Sloten).
+2 CONT Tekende op 28 aug 1857 voor het erfdeel van zijn dochter, ƒ 12,09 uit de boedel van Hermann Henrich Grotjohann. Hij noemde hem ‘wijlen mijnen schoonvader’.
+2 CONT Werd op 6 okt 1885 opgenomen in het Buitengasthuis en overleed daar een week later.
+1 SOUR @S118@
+2 QUAY 3
+1 SOUR @S128@
+2 QUAY 3
 1 RIN MH:I29
 1 _UID 6B33723DD4E4A3FC202FFE3172891A00
 0 @I30@ INDI
@@ -1220,6 +1299,8 @@
 1 BIRT
 2 DATE 19 SEP 1831
 2 PLAC Amsterdam
+1 DEAT Y
+2 DATE BEF 28 AUG 1857
 1 OCCU dienstbode
 1 FAMS @F15@
 1 FAMC @F500066@
@@ -1231,7 +1312,10 @@
 2 QUAY 0
 1 SOUR @S50@
 2 QUAY 0
-1 NOTE Ook gespeld als Sophia Willemina Grotjohan en Grootjohan. Het bevolkingsregister van 1853-1863 noemt 19 dec 1831 als geboortedatum. Was ongehuwd toen haar dochter werd geboren. Wat er na 1855 met haar gebeurde, is nog niet gevonden.
+1 SOUR @S128@
+2 QUAY 3
+1 NOTE Ook gespeld als Sophia Willemina Grotjohan en Grootjohan. Het bevolkingsregister van 1853-1863 noemt 19 dec 1831 als geboortedatum. Was ongehuwd toen haar dochter werd geboren.
+2 CONT Op 28 aug 1857 kreeg haar dochter een deel van de erfenis van haar grootvader, ‘wegens het overlijden harer moeder’. Haar overlijdensakte is nog niet gevonden.
 1 RIN MH:I30
 1 _UID 6B33723DD4E703FC402FFE3172891A00
 0 @I31@ INDI
@@ -1433,6 +1517,11 @@
 2 DATE 1816
 2 ADDR
 3 ADR1 Tuinstraat 146
+1 RESI
+2 DATE 1819
+2 ADDR
+3 ADR1 Blindemanssteeg
+3 CITY Amsterdam
 1 FAMS @F20@
 1 FAMC @F500001@
 1 SOUR @S11@
@@ -1445,6 +1534,14 @@
 3 TEXT Toegevoegd door een Smart Match te bevestigen
 2 EVEN Smart Matching
 3 ROLE 1500873
+1 SOUR @S119@
+2 QUAY 3
+1 SOUR @S120@
+2 QUAY 3
+1 SOUR @S127@
+2 QUAY 3
+1 NOTE Lag in 1819 twee keer in het Buitengasthuis: van 18 sep tot later die maand (ontslag lijkt 27 sep) en van 9 okt tot begin november (3 of 9 nov).
+2 CONT De overlijdensdatum staat in de boedelpapieren van zijn vrouw uit 1840.
 1 RIN MH:I39
 1 _UID 6B33723DD4F2F3FCD02FFE3172891A00
 0 @I40@ INDI
@@ -1453,14 +1550,30 @@
 2 SURN Hoogendorp
 1 SEX F
 1 BIRT
-2 DATE ABT 1793
+2 DATE 20 JAN 1793
 2 PLAC Amsterdam
+1 CHR
+2 DATE 23 JAN 1793
+2 PLAC Noorderkerk, Amsterdam
+1 DEAT Y
+2 DATE 16 AUG 1840
+2 PLAC Binnengasthuis, Amsterdam
+1 RESI
+2 DATE 1840
+2 ADDR
+3 ADR1 Bakkerssteeg bij de Pijpenmarkt
+3 CITY Amsterdam
 1 FAMS @F20@
 1 FAMC @F500049@
 1 SOUR @S11@
 2 QUAY 0
 1 SOUR @S59@
 2 QUAY 0
+1 SOUR @S127@
+2 QUAY 3
+1 SOUR @S132@
+2 QUAY 3
+1 NOTE Had een tweelingbroer, Isaak Sierag. Kreeg als weduwe in totaal ƒ 112,55 steun van de diaconie. Haar inboedel was op 17 aug 1840 ƒ 14,30 waard; er was ƒ 8,40 schuld. Liet twee kinderen na: Petronella Wilhelmina en Willem.
 1 RIN MH:I40
 1 _UID 6B33723DD4F403FCE02FFE3172891A00
 0 @I41@ INDI
@@ -1550,6 +1663,9 @@
 3 TEXT Toegevoegd door een Smart Match te bevestigen
 2 EVEN Smart Matching
 3 ROLE 1500038
+1 SOUR @S123@
+2 QUAY 3
+1 NOTE Was rooms-katholiek. Kreeg met zijn gezin armenzorg van 1827 tot 1853.
 1 RIN MH:I43
 1 _UID 6B33723DD4F8B3FD102FFE3172891A00
 0 @I44@ INDI
@@ -1587,6 +1703,9 @@
 3 TEXT Toegevoegd door een Smart Match te bevestigen
 2 EVEN Smart Matching
 3 ROLE 1500039
+1 SOUR @S123@
+2 QUAY 3
+1 NOTE Kreeg met haar gezin armenzorg van 1827 tot 1853. Werd in 1817 lidmaat van de kerk.
 1 RIN MH:I44
 1 _UID 6B33723DD4F9D3FD202FFE3172891A00
 0 @I45@ INDI
@@ -1594,10 +1713,23 @@
 2 GIVN Johannes
 2 SURN Visser
 1 SEX M
+1 BIRT
+2 DATE ABT 1795
+2 PLAC Amsterdam
+1 DEAT Y
+2 DATE BET NOV 1853 AND JAN 1866
 1 OCCU timmerman
 1 FAMS @F23@
 1 SOUR @S12@
 2 QUAY 0
+1 SOUR @S125@
+2 QUAY 3
+1 SOUR @S124@
+2 QUAY 3
+1 SOUR @S117@
+2 QUAY 3
+1 NOTE Was gereformeerd. Kreeg met zijn gezin armenzorg vanaf 1834, en na de dood van zijn vrouw nog tot 1848. Was in november 1853 bij het huwelijk van zijn dochter Suzanna Maria. Bij haar ziekenhuisopname in januari 1866 was hij overleden.
+2 CONT Het register van de armenzorg noemt zes kinderen: Anna Maria (ca. 1822), Johannes (ca. 1825), Maria Susanna (ca. 1828), Susanna Maria (1830), Jansje (ca. 1836) en Fredrik (ca. 1838). De laatste twee overleden jong.
 1 RIN MH:I45
 1 _UID 6B33723DD4FB33FD302FFE3172891A00
 0 @I46@ INDI
@@ -1605,9 +1737,18 @@
 2 GIVN Maria
 2 SURN van der Droog
 1 SEX F
+1 BIRT
+2 DATE ABT 1795
+2 PLAC Amsterdam
+1 DEAT Y
+2 DATE 29 APR 1847
+2 PLAC Amsterdam
 1 FAMS @F23@
 1 SOUR @S12@
 2 QUAY 0
+1 SOUR @S125@
+2 QUAY 3
+1 NOTE Was luthers. Kreeg met haar gezin armenzorg van 1834 tot haar dood, met extra brood vanwege haar gebreken. Daarvoor had zij een attest.
 1 RIN MH:I46
 1 _UID 6B33723DD4FC53FD402FFE3172891A00
 0 @I47@ INDI
@@ -1615,6 +1756,8 @@
 2 GIVN Jan
 2 SURN Jurgens
 1 SEX M
+1 DEAT Y
+2 DATE BEF 30 SEP 1840
 1 FAMS @F24@
 1 SOUR @S10@
 2 QUAY 0
@@ -1625,6 +1768,8 @@
 2 GIVN Cornelia
 2 SURN Lena
 1 SEX F
+1 DEAT Y
+2 DATE BEF 30 SEP 1840
 1 FAMS @F24@
 1 SOUR @S10@
 2 QUAY 0
@@ -1635,6 +1780,8 @@
 2 GIVN Frans Willem
 2 SURN Dresselhuis
 1 SEX M
+1 DEAT Y
+2 DATE BEF 30 SEP 1840
 1 FAMS @F25@
 1 SOUR @S10@
 2 QUAY 0
@@ -1645,6 +1792,8 @@
 2 GIVN Sara
 2 SURN Faber
 1 SEX F
+1 DEAT Y
+2 DATE BEF 30 SEP 1840
 1 FAMS @F25@
 1 SOUR @S10@
 2 QUAY 0
@@ -1713,6 +1862,12 @@
 1 DEAT Y
 2 DATE 5 DEC 1800
 2 PLAC Amsterdam, North Holland, Netherlands
+1 OCCU kleermaker
+1 RESI
+2 DATE 1797
+2 ADDR
+3 ADR1 Anjelierstraat
+3 CITY Amsterdam
 1 FAMS @F500001@
 1 SOUR @S500002@
 2 PAGE johannes Jubels
@@ -1721,6 +1876,11 @@
 3 DATE 29 DEC 2026
 3 TEXT Toegevoegd via een Smart Match
 2 EVEN Discovery
+1 SOUR @S129@
+2 QUAY 3
+1 SOUR @S119@
+2 QUAY 3
+1 NOTE Kwam uit Aldenhoven in het hertogdom Gulik, nu in Duitsland. Was rooms-katholiek en weduwnaar van Jannetje Klaases. Overleden in het Spin- en Werkhuis in Amsterdam.
 1 RIN MH:I500003
 1 _UID 6B3375C5F2049BB3AD52EF367D4C6B0C
 0 @I500004@ INDI
@@ -1760,6 +1920,14 @@
 4 CONC Zoon: Willem Jubels
 2 EVEN Record
 3 ROLE 40001:13650503:
+1 RESI
+2 DATE 1797
+2 ADDR
+3 ADR1 Anjelierstraat
+3 CITY Amsterdam
+1 SOUR @S129@
+2 QUAY 3
+1 NOTE Was gereformeerd. Ging op 14 apr 1797 in ondertrouw, met haar vader Willem erbij; zij tekende met een kruisje. De inschrijving lijkt 45 jaar als leeftijd te noemen.
 1 RIN MH:I500004
 1 _UID 6B3375C626918BB8AD52EF367D4C6B0C
 0 @I500005@ INDI
@@ -2594,6 +2762,7 @@
 1 BIRT
 2 DATE 15 JUN 1831
 2 PLAC Amsterdam, North Holland, Netherlands
+2 NOTE bevolkingsregister: 15 jun 1833
 1 DEAT Y
 2 DATE ABT 1898
 2 AGE 66-67
@@ -2625,6 +2794,9 @@
 3 TEXT Toegevoegd door een Smart Match te bevestigen
 2 EVEN Smart Matching
 3 ROLE 1001044
+1 SOUR @S107@
+2 QUAY 3
+1 NOTE Ging op 28 sep 1897, na de dood van haar man Willem Jubels, naar het gezin van Hermanus Hendricus van der Lichte.
 1 RIN MH:I500027
 1 _UID 6B3376B73BCBDDA213290E8B23B119FD
 1 OBJE
@@ -3090,6 +3262,14 @@
 3 TEXT Toegevoegd via een Record Match
 2 EVEN Discovery
 3 ROLE 40001:1924285437:
+1 RESI
+2 DATE 1797
+2 ADDR
+3 ADR1 Anjelierstraat
+3 CITY Amsterdam
+1 SOUR @S129@
+2 QUAY 3
+1 NOTE Heet in 1797 Willem Kleijsen. Was op 14 apr 1797 bij de ondertrouw van zijn dochter Stijntje.
 1 RIN MH:I500039
 1 _UID 6B3376F9216F72B1839DE87F07C69FAF
 0 @I500040@ INDI
@@ -4230,11 +4410,15 @@
 2 _MARNM Beekman
 1 SEX F
 1 BIRT
-2 DATE 1837
+2 DATE 19 JUL 1837
 2 PLAC Amsterdam, Nederland
 1 OCCU dienstbaar
 1 DEAT Y
+2 DATE 3 DEC 1900
+2 PLAC Amsterdam
 1 FAMS @F500007@
+1 SOUR @S108@
+2 QUAY 3
 1 SOUR @S500010@
 2 PAGE https://www.myheritage.nl/profile-OYYV6SCO24PLS5WDJDMFM2EMVM7BBHQ-1500674/johanna-cornelia-sanou
 2 QUAY 3
@@ -8081,8 +8265,20 @@ Aangiftedatum: 25-01-1862
 2 GIVN Dirck
 2 SURN Beekman
 1 SEX M
+1 BIRT
+2 DATE ABT 1756
+2 PLAC Rees, Duitsland
 1 DEAT Y
+2 DATE BEF 10 NOV 1824
+1 RESI
+2 DATE 1784
+2 ADDR
+3 ADR1 Prinsengracht
+3 CITY Amsterdam
 1 FAMS @F500043@
+1 SOUR @S130@
+2 QUAY 3
+1 NOTE Was rooms-katholiek en 28 jaar bij de ondertrouw in 1784. Zijn ouders waren toen overleden. Hij tekende met een kruisje.
 1 RIN MH:I500246
 1 _UID 6B34C45061B431DFB1665B0389D6D4CF
 0 @I500247@ INDI
@@ -8091,8 +8287,20 @@ Aangiftedatum: 25-01-1862
 2 GIVN Anna Margaretha
 2 SURN Brans
 1 SEX F
+1 BIRT
+2 DATE ABT 1760
+2 NOTE waarschijnlijk in Gescher, Duitsland
 1 DEAT Y
+2 DATE AFT 10 NOV 1824
+1 RESI
+2 DATE 1784
+2 ADDR
+3 ADR1 Rokin
+3 CITY Amsterdam
 1 FAMS @F500043@
+1 SOUR @S130@
+2 QUAY 3
+1 NOTE Heet in de ondertrouw van 1784 Anna Margareta Prans, van ‘Gesker’, 24 jaar en rooms-katholiek. Haar ouders waren toen overleden. Zij tekende met een kruisje. Was weduwe toen haar zoon Jan Theodorus in 1824 trouwde.
 1 RIN MH:I500247
 1 _UID 6B34C464817CD8634D11783E3126867C
 0 @I500248@ INDI
@@ -8171,8 +8379,22 @@ Aangiftedatum: 25-01-1862
 2 DATE FROM 1824
 2 PLAC Amsterdam
 2 NOTE Vermeld in de huwelijksakte van zijn dochter Jannetje Swart, Amsterdam 10-11-1824
+1 BIRT
+2 DATE ABT 1777
+2 PLAC Amsterdam
 1 DEAT Y
+1 RESI
+2 DATE 1797
+2 ADDR
+3 ADR1 Goudsbloemgracht
+3 CITY Amsterdam
 1 FAMS @F500045@
+1 SOUR @S131@
+2 QUAY 3
+1 SOUR @S126@
+2 QUAY 3
+1 NOTE Was 21 jaar bij de ondertrouw op 5 mei 1797, met zijn vader Jeremias Swart erbij. Was 47 jaar in 1824 en 75 jaar in 1853.
+2 CONT Kreeg met zijn gezin armenzorg van 1806 tot en met 1816.
 1 RIN MH:I500253
 1 _UID 6B34C4CE794E3D1564E7E36186E35628
 0 @I500254@ INDI
@@ -8181,8 +8403,21 @@ Aangiftedatum: 25-01-1862
 2 GIVN Jacoba
 2 SURN Boekstue
 1 SEX F
+1 BIRT
+2 DATE ABT 1775
 1 DEAT Y
+1 RESI
+2 DATE 1797
+2 ADDR
+3 ADR1 Goudsbloemgracht
+3 CITY Amsterdam
 1 FAMS @F500045@
+1 SOUR @S131@
+2 QUAY 3
+1 SOUR @S126@
+2 QUAY 3
+1 NOTE Was 22 jaar bij de ondertrouw in 1797, met haar vader Jacobus Boekstal erbij. Zij tekende met een kruisje. De ondertrouw en het register van de armenzorg schrijven Boekstal.
+2 CONT Het register van de armenzorg (1806-1817) noemt haar dochter Jacoba overleden.
 1 RIN MH:I500254
 1 _UID 6B34C4DD8E18A3D8DFE3C97EACA280EB
 0 @I500255@ INDI
@@ -8527,9 +8762,12 @@ Aangiftedatum: 25-01-1862
 2 SURN Hoogendorp
 1 SEX M
 1 DEAT Y
+2 DATE BEF 11 DEC 1816
 1 FAMS @F500049@
 1 SOUR @S59@
 2 QUAY 0
+1 SOUR @S132@
+2 QUAY 3
 1 RIN MH:I500280
 0 @I500281@ INDI
 1 NAME Kristina /Sierag/
@@ -8540,6 +8778,9 @@ Aangiftedatum: 25-01-1862
 1 FAMS @F500049@
 1 SOUR @S59@
 2 QUAY 0
+1 SOUR @S132@
+2 QUAY 3
+1 NOTE De huwelijksakte van haar dochter uit 1816 noemt haar overleden, maar ook aanwezig. Waarschijnlijk is een van de twee een vergissing.
 1 RIN MH:I500281
 0 @I500282@ INDI
 1 NAME Willem /Jubels/
@@ -9086,6 +9327,11 @@ Aangiftedatum: 25-01-1862
 1 FAMS @F500064@
 1 SOUR @S51@
 2 QUAY 0
+1 RESI
+2 DATE 1826
+2 ADDR
+3 CITY Leiden
+1 NOTE Kwam in december 1826 uit Leiden naar het huwelijk van zijn zoon in Amsterdam. Tekende met ‘Dirk van der nolle’.
 1 RIN MH:I500325
 0 @I500326@ INDI
 1 NAME Sophia Jacoba /Ox/
@@ -9093,6 +9339,7 @@ Aangiftedatum: 25-01-1862
 2 SURN Ox
 1 SEX F
 1 DEAT Y
+2 DATE BEF 27 DEC 1826
 1 FAMS @F500064@
 1 SOUR @S51@
 2 QUAY 0
@@ -9103,6 +9350,7 @@ Aangiftedatum: 25-01-1862
 2 SURN Dekker
 1 SEX M
 1 DEAT Y
+2 DATE BEF 27 DEC 1826
 1 FAMS @F500065@
 1 SOUR @S51@
 2 QUAY 0
@@ -9113,6 +9361,7 @@ Aangiftedatum: 25-01-1862
 2 SURN Heins
 1 SEX F
 1 DEAT Y
+2 DATE BEF 27 DEC 1826
 1 FAMS @F500065@
 1 SOUR @S51@
 2 QUAY 0
@@ -9126,8 +9375,24 @@ Aangiftedatum: 25-01-1862
 2 DATE 2 MAR 1805
 2 PLAC Erder, Varenholz, Lippe, Duitsland
 1 DEAT Y
-2 DATE BET FEB 1857 AND FEB 1860
+2 DATE 16 AUG 1857
+2 PLAC Amsterdam
 1 OCCU suikerbakkersknecht, later suikerbakker
+1 RESI
+2 DATE 1855
+2 ADDR
+3 ADR1 Lijnbaansgracht 333
+3 CITY Amsterdam
+1 RESI
+2 DATE BET 1855 AND 1857
+2 ADDR
+3 ADR1 Bloemstraat 154
+3 CITY Amsterdam
+1 RESI
+2 DATE 1857
+2 ADDR
+3 ADR1 Tweede Rozendwarsstraat 174
+3 CITY Amsterdam
 1 FAMS @F500066@
 1 FAMS @F500071@
 1 FAMS @F500072@
@@ -9144,7 +9409,16 @@ Aangiftedatum: 25-01-1862
 2 QUAY 0
 1 SOUR @S56@
 2 QUAY 0
-1 NOTE Ook geschreven als Herman Hendrik Grootjohan. Overleden tussen zijn huwelijk in februari 1857 en dat van zijn dochter Matje in februari 1860: zij had toen een voogd.
+1 SOUR @S104@
+2 QUAY 3
+1 SOUR @S105@
+2 QUAY 3
+1 SOUR @S106@
+2 QUAY 3
+1 SOUR @S128@
+2 QUAY 3
+1 NOTE Ook geschreven als Herman Hendrik Grootjohan.
+2 CONT De fabriek waar hij werkte, betaalde zijn begrafenis. De inboedel was ƒ 172 waard en de schulden waren ƒ 56,90. Zijn weduwe Jantje Dibbink kreeg ƒ 84,64 en elk kind ƒ 12,09.
 1 RIN MH:I500329
 0 @I500330@ INDI
 1 NAME Geertruij /Haselaar/
@@ -9155,8 +9429,9 @@ Aangiftedatum: 25-01-1862
 2 DATE 4 AUG 1801
 2 PLAC Oud-Loosdrecht
 1 DEAT Y
-2 DATE NOV 1853
+2 DATE 29 SEP 1853
 2 PLAC Amsterdam
+2 NOTE volgens de boedelpapieren van haar man; het bevolkingsregister noemt november 1853
 1 OCCU dienstbode
 1 FAMS @F500066@
 1 FAMC @F500074@
@@ -9166,6 +9441,8 @@ Aangiftedatum: 25-01-1862
 2 QUAY 0
 1 SOUR @S50@
 2 QUAY 0
+1 SOUR @S128@
+2 QUAY 3
 1 RIN MH:I500330
 0 @I500331@ INDI
 1 NAME Willem /Grotjohann/
@@ -9175,8 +9452,14 @@ Aangiftedatum: 25-01-1862
 1 BIRT
 2 DATE 25 DEC 1843
 2 PLAC Amsterdam
+1 CHR
+2 DATE 14 JAN 1844
+2 PLAC Westerkerk, Amsterdam
 1 DEAT Y
 1 FAMC @F500066@
+1 SOUR @S128@
+2 QUAY 3
+1 NOTE Kwam na de dood van zijn vader in het Diaconieweeshuis in Amsterdam. Was van 15 jul 1858 tot 5 apr 1861 in Veenhuizen, in de kolonie van de Maatschappij van Weldadigheid.
 1 RIN MH:I500331
 0 @I500332@ INDI
 1 NAME Matje /Grotjohann/
@@ -9289,6 +9572,12 @@ Aangiftedatum: 25-01-1862
 1 FAMS @F500073@
 1 SOUR @S52@
 2 QUAY 0
+1 RESI
+2 DATE 1829
+2 ADDR
+3 CITY Erder
+3 CTRY Duitsland
+1 NOTE Gaf in 1829 vanuit Erder schriftelijk toestemming voor het huwelijk van zijn zoon in Amsterdam.
 1 RIN MH:I500341
 0 @I500342@ INDI
 1 NAME Marie Sophie /Nolten/
@@ -9299,6 +9588,12 @@ Aangiftedatum: 25-01-1862
 1 FAMS @F500073@
 1 SOUR @S52@
 2 QUAY 0
+1 RESI
+2 DATE 1829
+2 ADDR
+3 CITY Erder
+3 CTRY Duitsland
+1 NOTE Gaf in 1829 samen met haar man schriftelijk toestemming voor het huwelijk van haar zoon in Amsterdam.
 1 RIN MH:I500342
 0 @I500343@ INDI
 1 NAME Aalbert /Haselaar/
@@ -9306,6 +9601,7 @@ Aangiftedatum: 25-01-1862
 2 SURN Haselaar
 1 SEX M
 1 DEAT Y
+2 DATE BEF 25 MAR 1829
 1 FAMS @F500074@
 1 SOUR @S52@
 2 QUAY 0
@@ -9316,6 +9612,7 @@ Aangiftedatum: 25-01-1862
 2 SURN Pos
 1 SEX F
 1 DEAT Y
+2 DATE BEF 25 MAR 1829
 1 FAMS @F500074@
 1 SOUR @S52@
 2 QUAY 0
@@ -10542,6 +10839,87 @@ Aangiftedatum: 25-01-1862
 2 QUAY 1
 1 NOTE Heet in het doopboek Geerarts en later meestal Marcellinus Willems van Oss. Zijn eerste vrouw Maria Bans werd op 16 december 1736 begraven. Op 25 januari 1737 ging hij in Haren in ondertrouw met Nicolaa van Beugen.
 1 RIN MH:I500410
+0 @I500411@ INDI
+1 NAME Petronella Wilhelmina /Jubels/
+2 GIVN Petronella Wilhelmina
+2 SURN Jubels
+1 SEX F
+1 BIRT
+2 DATE 15 JAN 1821
+2 PLAC Amsterdam
+1 DEAT Y
+1 FAMC @F20@
+1 SOUR @S127@
+2 QUAY 3
+1 NOTE Woonde in 1890 in het diaconiehuis voor oude mannen en vrouwen aan de Amstel in Amsterdam.
+1 RIN MH:I500411
+0 @I500412@ INDI
+1 NAME Hillegonda Regina /Beekman/
+2 GIVN Hillegonda Regina
+2 SURN Beekman
+1 SEX F
+1 BIRT
+2 DATE 31 AUG 1864
+2 PLAC Amsterdam
+1 DEAT Y
+1 FAMC @F13@
+1 SOUR @S117@
+2 QUAY 3
+1 NOTE Lag van 16 jan tot 9 feb 1866 in de kinderkamer van het Binnengasthuis, terwijl haar moeder daar ook was opgenomen.
+1 RIN MH:I500412
+0 @I500413@ INDI
+1 NAME Jacoba /Beekman/
+2 GIVN Jacoba
+2 SURN Beekman
+1 SEX F
+1 BIRT
+2 DATE MAR 1871
+1 DEAT Y
+1 FAMC @F500007@
+1 SOUR @S108@
+2 QUAY 3
+1 RIN MH:I500413
+0 @I500414@ INDI
+1 NAME Dirk /Beekman/
+2 GIVN Dirk
+2 SURN Beekman
+1 SEX M
+1 BIRT
+2 DATE 10 FEB 1873
+1 DEAT Y
+1 FAMC @F500007@
+1 SOUR @S108@
+2 QUAY 3
+1 RIN MH:I500414
+0 @I500415@ INDI
+1 NAME Casparus Dirk /Beekman/
+2 GIVN Casparus Dirk
+2 SURN Beekman
+1 SEX M
+1 BIRT
+2 DATE 18 NOV 1875
+1 DEAT Y
+1 FAMC @F500007@
+1 SOUR @S108@
+2 QUAY 3
+1 RIN MH:I500415
+0 @I500416@ INDI
+1 NAME Isaak Sierag /Hoogendorp/
+2 GIVN Isaak Sierag
+2 SURN Hoogendorp
+1 SEX M
+1 BIRT
+2 DATE 20 JAN 1793
+2 PLAC Amsterdam
+1 CHR
+2 DATE 23 JAN 1793
+2 PLAC Noorderkerk, Amsterdam
+1 DEAT Y
+1 FAMC @F500049@
+1 SOUR @S132@
+2 QUAY 3
+1 NOTE Tweelingbroer van Pieternella Christina.
+1 RIN MH:I500416
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -10737,6 +11115,7 @@ Aangiftedatum: 25-01-1862
 1 CHIL @I500308@
 1 CHIL @I500084@
 1 CHIL @I500309@
+1 CHIL @I500412@
 1 SOUR @S44@
 2 QUAY 0
 1 RIN MH:F13
@@ -10819,6 +11198,7 @@ Aangiftedatum: 25-01-1862
 1 HUSB @I39@
 1 WIFE @I40@
 1 CHIL @I500005@
+1 CHIL @I500411@
 1 CHIL @I23@
 1 CHIL @I500006@
 1 RIN MH:F20
@@ -10875,9 +11255,12 @@ Aangiftedatum: 25-01-1862
 1 CHIL @I39@
 1 RIN MH:F500001
 1 _UID 6B3375C5F3A58BB4AD52EF367D4C6B0C
+1 SOUR @S129@
+2 QUAY 3
 1 MARR
 2 DATE 14 APR 1797
 2 PLAC Amsterdam
+2 NOTE Datum van de ondertrouw
 0 @F500002@ FAM
 1 _UPD 29 DEC 2026 02:57:15 GMT -0600
 1 HUSB @I20@
@@ -10944,6 +11327,11 @@ Aangiftedatum: 25-01-1862
 1 _UPD 29 DEC 2026 03:22:11 GMT -0600
 1 HUSB @I25@
 1 WIFE @I500085@
+1 CHIL @I500413@
+1 CHIL @I500414@
+1 CHIL @I500415@
+1 SOUR @S108@
+2 QUAY 3
 1 RIN MH:F500007
 1 _UID 6B337BC33EC74F91C9F269135E0EC358
 1 MARR
@@ -11370,8 +11758,14 @@ Aangiftedatum: 25-01-1862
 1 CHIL @I500251@
 1 CHIL @I43@
 1 CHIL @I500252@
+1 SOUR @S130@
+2 QUAY 3
 1 RIN MH:F500043
 1 _UID 6B34C45074B8D1E0B1665B0389D6D4CF
+1 MARR
+2 DATE 19 NOV 1784
+2 PLAC Amsterdam
+2 NOTE Datum van de ondertrouw
 0 @F500044@ FAM
 1 _UPD 30 DEC 2026 02:44:48 GMT -0600
 1 HUSB @I43@
@@ -11392,8 +11786,14 @@ Aangiftedatum: 25-01-1862
 1 CHIL @I500256@
 1 CHIL @I500257@
 1 CHIL @I500258@
+1 SOUR @S131@
+2 QUAY 3
 1 RIN MH:F500045
 1 _UID 6B34C4CE84975D1664E7E36186E35628
+1 MARR
+2 DATE 5 MAY 1797
+2 PLAC Amsterdam
+2 NOTE Datum van de ondertrouw
 0 @F500046@ FAM
 1 _UPD 30 DEC 2026 02:47:33 GMT -0600
 1 HUSB @I500259@
@@ -11432,8 +11832,11 @@ Aangiftedatum: 25-01-1862
 1 HUSB @I500280@
 1 WIFE @I500281@
 1 CHIL @I40@
+1 CHIL @I500416@
 1 SOUR @S59@
 2 QUAY 0
+1 SOUR @S132@
+2 QUAY 3
 1 RIN MH:F500049
 0 @F500050@ FAM
 1 HUSB @I500282@
@@ -12160,6 +12563,93 @@ Aangiftedatum: 25-01-1862
 0 @S103@ SOUR
 1 TITL Overlijden Wilhelmus van Doornick, Megen 19-2-1785
 1 PUBL https://www.openarchieven.nl/bhi:7e70a1e9-965b-818a-c817-151826450e9d
+0 @S104@ SOUR
+1 TITL Bevolkingsregister Amsterdam 1853-1863, Lijnbaansgracht 333 (archief 5000, inventaris 696)
+1 PUBL https://archief.amsterdam/indexen/deeds/2a18da72-cea0-434b-bca7-553d2c8a68cd
+0 @S105@ SOUR
+1 TITL Bevolkingsregister Amsterdam 1853-1863, Bloemstraat 154 (archief 5000, inventaris 690)
+1 PUBL https://archief.amsterdam/indexen/deeds/2a63e9b2-dff7-4313-b3b7-bd9c125d08e0
+0 @S106@ SOUR
+1 TITL Bevolkingsregister Amsterdam 1853-1863, Tweede Rozendwarsstraat 174 (archief 5000, inventaris 703)
+1 PUBL https://archief.amsterdam/indexen/deeds/5c2ad655-f234-450b-bf21-a962699ff7ba
+0 @S107@ SOUR
+1 TITL Bevolkingsregister Amsterdam, overgenomen delen, Willem Jubels (archief 5416, inventaris 34)
+1 PUBL https://archief.amsterdam/indexen/deeds/651a8ab6-f744-451a-add7-9895f1412b56
+0 @S108@ SOUR
+1 TITL Bevolkingsregister Amsterdam, overgenomen delen, Dirk Beekman (archief 5416, inventaris 62)
+1 PUBL https://archief.amsterdam/indexen/deeds/077a65f2-04ab-4940-ae5f-10c4a9c09475
+0 @S109@ SOUR
+1 TITL Militieregister Amsterdam, Johannes Jacobus Jubels, geboren in 1882 (archief 5182, inventaris 4365)
+1 PUBL https://archief.amsterdam/indexen/deeds/98533454-288e-56a3-e053-b784100ade19
+0 @S110@ SOUR
+1 TITL Militieregister Amsterdam, Johannes Jacobus Jubels, geboren in 1854 (archief 5182, inventaris 4309)
+1 PUBL https://archief.amsterdam/indexen/deeds/9853345a-c09c-56a3-e053-b784100ade19
+0 @S111@ SOUR
+1 TITL Militieregister Amsterdam, Leendert Jurgens (archief 5182, inventaris 4296)
+1 PUBL https://archief.amsterdam/indexen/deeds/9853345a-b53e-56a3-e053-b784100ade19
+0 @S112@ SOUR
+1 TITL Militieregister Amsterdam, Willem Jubels (archief 5182, inventaris 4081)
+1 PUBL https://archief.amsterdam/indexen/deeds/98533459-2c78-56a3-e053-b784100ade19
+0 @S113@ SOUR
+1 TITL Militieregister Amsterdam, Dirk Beekman (archief 5182, inventaris 4111)
+1 PUBL https://archief.amsterdam/indexen/deeds/98533456-780a-56a3-e053-b784100ade19
+0 @S114@ SOUR
+1 TITL Patiëntenregister Binnengasthuis Amsterdam, Johannes Jacobus Jubels, juli 1878 (archief 5268, inventaris 2567)
+1 PUBL https://archief.amsterdam/indexen/deeds/6af55769-e1c8-4ba1-ad34-77b37c4e5024
+0 @S115@ SOUR
+1 TITL Patiëntenregister Binnengasthuis Amsterdam, Dirk Beekman, maart-mei 1889 (archief 5268, inventaris 2589)
+1 PUBL https://archief.amsterdam/indexen/deeds/cc30731c-4081-4ad1-8349-c452983621be
+0 @S116@ SOUR
+1 TITL Patiëntenregister Binnengasthuis Amsterdam, Dirk Beekman, november 1897-januari 1898 (archief 5268, inventaris 2607)
+1 PUBL https://archief.amsterdam/indexen/deeds/63cb5f44-66e1-4140-a70c-6cdc9e94a2a7
+0 @S117@ SOUR
+1 TITL Patiëntenregister Binnengasthuis Amsterdam, Susanna Maria Visser, januari-februari 1866 (archief 5268, inventaris 2544)
+1 PUBL https://archief.amsterdam/indexen/deeds/2a066a64-a649-4990-9043-17d7a474442d
+0 @S118@ SOUR
+1 TITL Patiëntenregister Buitengasthuis Amsterdam, Nicolaas van der Nolden, oktober 1885 (archief 5268, inventaris 2491)
+1 PUBL https://archief.amsterdam/indexen/deeds/f3cd1c8c-5475-4e37-91ae-5c9f1ece71b2
+0 @S119@ SOUR
+1 TITL Patiëntenregister Buitengasthuis Amsterdam, Willem Jubels, september 1819 (archief 5268, inventaris 2425)
+1 PUBL https://archief.amsterdam/indexen/deeds/a7792d5d-426f-47b5-9e6d-7c2fc12b9b3e
+0 @S120@ SOUR
+1 TITL Patiëntenregister Buitengasthuis Amsterdam, Willem Jubels, oktober-november 1819 (archief 5268, inventaris 2425)
+1 PUBL https://archief.amsterdam/indexen/deeds/fa509f90-f5e6-42a6-9f54-294693f229ea
+0 @S121@ SOUR
+1 TITL Armenzorg Huiszittenhuizen Amsterdam, gezin Jubels-Kok, 1854-1863 (archief 349, inventaris 869)
+1 PUBL https://archief.amsterdam/indexen/deeds/8ab95b1b-0dca-481d-a74f-47f7cdcf2400
+0 @S122@ SOUR
+1 TITL Armenzorg Huiszittenhuizen Amsterdam, gezin Jurgens-Dresselhuis, 1840-1855 (archief 349, inventaris 867)
+1 PUBL https://archief.amsterdam/indexen/deeds/f24d2c69-30d7-4339-8351-05af462f22d9
+0 @S123@ SOUR
+1 TITL Armenzorg Huiszittenhuizen Amsterdam, gezin Beekman-Swart, 1827-1853 (archief 349, inventaris 868)
+1 PUBL https://archief.amsterdam/indexen/deeds/b9873913-f0cf-4007-8571-41fb66fdce6a
+0 @S124@ SOUR
+1 TITL Armenzorg Huiszittenhuizen Amsterdam, Johannes Visser, 1847-1848 (archief 349, inventaris 868)
+1 PUBL https://archief.amsterdam/indexen/deeds/800b2c09-0634-423a-86e2-4bb88b35c362
+0 @S125@ SOUR
+1 TITL Armenzorg Huiszittenhuizen Amsterdam, gezin Visser-van der Droog, 1834-1847 (archief 349, inventaris 867)
+1 PUBL https://archief.amsterdam/indexen/deeds/aa73b571-5fa2-4081-a6d4-70def9ad533c
+0 @S126@ SOUR
+1 TITL Armenzorg Huiszittenhuizen Amsterdam, gezin Swart-Boekstal, 1806-1817 (archief 349, inventaris 865)
+1 PUBL https://archief.amsterdam/indexen/deeds/308f8e84-4aa8-4115-a6e2-3bb5e94c83be
+0 @S127@ SOUR
+1 TITL Boedelpapieren Pieternella Christina Hoogendorp, Diaconieweeshuis Amsterdam, 1840 (archief 446, inventaris 594)
+1 PUBL https://archief.amsterdam/indexen/deeds/99e580fa-0844-6cd7-e053-b784100a0240
+0 @S128@ SOUR
+1 TITL Boedelpapieren Hermann Henrich Grotjohann, Diaconieweeshuis Amsterdam, 1857 (archief 446, inventaris 616)
+1 PUBL https://archief.amsterdam/indexen/deeds/99e87e10-ed11-2bb2-e053-b784100a6a2e
+0 @S129@ SOUR
+1 TITL Ondertrouw Jubels × Kleijsen, Amsterdam 14-4-1797 (archief 5001, inventaris 642)
+1 PUBL https://archief.amsterdam/indexen/deeds/0b98a2d4-4b53-4db6-9820-114d4ff33947
+0 @S130@ SOUR
+1 TITL Ondertrouw Beekman × Prans, Amsterdam 19-11-1784 (archief 5001, inventaris 754)
+1 PUBL https://archief.amsterdam/indexen/deeds/9e564a8a-862a-483a-883e-0ce4eba3b943
+0 @S131@ SOUR
+1 TITL Ondertrouw Swart × Boekstal, Amsterdam 5-5-1797 (archief 5001, inventaris 642)
+1 PUBL https://archief.amsterdam/indexen/deeds/34e150b1-2782-4f0b-a817-3e9cd7bd69e8
+0 @S132@ SOUR
+1 TITL Doop Isaak Sierag en Pieternella Christina Hoogendorp, Noorderkerk, Amsterdam 23-1-1793 (archief 5001, inventaris 85)
+1 PUBL https://archief.amsterdam/indexen/deeds/88660b1a-955b-4a95-b14f-0eb7298d0c44
 0 @S500001@ SOUR
 1 _UPD 29 DEC 2026 02:55:38 GMT -0600 
 1 AUTH aukje de vries
