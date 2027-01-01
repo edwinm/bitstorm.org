@@ -90,7 +90,7 @@ window.KWARTIERSTAAT = {
       foto: { src: 'afbeeldingen/portret-johannes-jacobus-jubels.jpg', breedte: 211, hoogte: 270,
         alt: 'Foto van Johannes Jacobus Jubels in donker pak met stropdas en bolhoed',
         bijschrift: 'Uitsnede van een foto van een huwelijk in Amsterdam, tussen 1938 en 1942. Via MyHeritage' },
-      woonde: ['Hilversum, tot december 1909', 'Amsterdam'],
+      woonde: ['Amsterdam', 'Hilversum (december 1909 tot januari 1910)'],
       verhaal: {
         titel: 'Lid van de diamantbewerkersbond',
         alineas: [

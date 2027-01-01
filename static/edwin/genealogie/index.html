@@ -1,79 +1,358 @@
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
-<html>
+<!DOCTYPE html>
+<html lang="nl">
 <head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Genealogie familie Nijland</title>
-<style type="text/css">
+<meta name="description" content="De stamboom van Herman Nijland, Bertha Jubels en hun ouders, met drie gezinskaarten uit het Stadsarchief Amsterdam.">
+<style>
+*, ::before, ::after {
+	box-sizing: border-box;
+}
 body {
+	max-width: 64rem;
+	margin: 0 auto;
+	padding: 1rem 1rem 3rem;
 	background-color: white;
-	font-family: "Times New Roman";
+	color: #222;
+	font: 1.0625rem/1.5 Georgia, "Times New Roman", serif;
 }
-table {
-	background-color: brown;
+h1, h2 {
+	font-style: italic;
+	line-height: 1.2;
+	text-wrap: balance;
 }
-td {
-	background-color: #ECDEC1;
-	vertical-align: top;
-	padding: 0.2em;
+h1 {
+	margin: 1rem 0;
+	font-size: 2rem;
 }
 h2 {
-	font-family: "Times New Roman";
+	margin: 2.5rem 0 .75rem;
+	font-size: 1.5rem;
+}
+p {
+	max-width: 42rem;
+	margin: 0 0 .75rem;
+	text-wrap: pretty;
+}
+a {
+	color: #7a1f12;
+}
+a:hover {
+	color: #b3420b;
+}
+a:focus-visible {
+	outline: 3px solid #7a1f12;
+	outline-offset: 2px;
+}
+figure {
+	margin: 0;
+}
+figcaption {
+	margin-top: .5rem;
+	font-size: 1rem;
+}
+
+.uitgebreid {
+	max-width: none;
+	margin: 1.5rem 0;
+	padding: 1rem 1.25rem;
+	border: 1px solid brown;
+	background-color: #ecdec1;
+}
+.uitgebreid a {
+	display: block;
+	width: fit-content;
+	font-size: 1.25rem;
+	font-weight: bold;
+}
+
+/* Stamboom. Op een smal scherm staan Herman en Bertha in het midden, met zijn ouders erboven
+   en haar ouders eronder. Op een breed scherm staan alle ouders bovenaan. */
+.stamboom {
+	--lijn: 2px solid brown;
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 3.75rem minmax(0, 1fr);
+	grid-template-rows: auto 2.75rem auto 1.5rem auto 2.75rem auto 1.5rem auto;
+	grid-template-areas:
+		"vader-h  tr1903   moeder-h"
+		".        lijn-h   tr1928"
+		".        lijn-h   stiefvader"
+		".        lijn-h   ."
+		"herman   herman   herman"
+		"tr1934   tr1934   tr1934"
+		"bertha   bertha   bertha"
+		".        lijn-b   ."
+		"vader-b  tr1904   moeder-b";
+}
+.persoon {
+	z-index: 1;
+	padding: .625rem .5rem;
+	border: 1px solid brown;
+	background-color: #ecdec1;
+	font-size: .9375rem;
+	line-height: 1.35;
+	text-align: center;
+}
+.persoon p {
+	margin: .25rem 0 0;
+	text-wrap: balance;
+}
+.persoon p:first-child {
+	margin-top: 0;
+}
+.persoon .naam {
+	margin-bottom: .375rem;
+	font-size: 1.0625rem;
+	font-weight: bold;
+	line-height: 1.2;
+}
+.rol {
 	font-style: italic;
 }
-a img {
-	border: 1px solid brown;
-	margin: 0.3em 0;
+.herman, .bertha {
+	justify-self: center;
+	width: min(100%, 15rem);
 }
-a img:hover {
-	border: 1px solid orange;
+
+.vader-h { grid-area: vader-h; }
+.moeder-h { grid-area: moeder-h; }
+.stiefvader { grid-area: stiefvader; }
+.herman { grid-area: herman; }
+.bertha { grid-area: bertha; }
+.vader-b { grid-area: vader-b; }
+.moeder-b { grid-area: moeder-b; }
+.tr1903 { grid-area: tr1903; }
+.tr1928 { grid-area: tr1928; }
+.tr1934 { grid-area: tr1934; }
+.tr1904 { grid-area: tr1904; }
+.lijn-h { grid-area: lijn-h; }
+.lijn-b { grid-area: lijn-b; }
+
+/* Huwelijken: een streep met het jaar. De lijn naar het kind begint in het midden van de streep. */
+.huwelijk {
+	position: relative;
+	max-width: none;
+	margin: 0;
+	font-size: .9375rem;
+	line-height: 1;
+	white-space: nowrap;
+}
+.huwelijk::before, .huwelijk::after {
+	position: absolute;
+}
+.huwelijk::before {
+	content: "";
+	top: calc(50% - 1px);
+	right: 0;
+	left: 0;
+	border-top: var(--lijn);
+}
+.huwelijk span {
+	position: absolute;
+	bottom: calc(50% + .375rem);
+	left: 50%;
+	translate: -50%;
+}
+.tr1903::after, .tr1904::after {
+	content: "";
+	top: 50%;
+	bottom: 0;
+	left: calc(50% - 1px);
+	border-left: var(--lijn);
+}
+.tr1904::after {
+	top: 0;
+	bottom: 50%;
+}
+.lijn-h, .lijn-b {
+	justify-self: center;
+	border-left: var(--lijn);
+}
+
+@media (max-width: 55.99rem) {
+	.tr1928::before, .tr1934::before {
+		top: 0;
+		right: auto;
+		bottom: 0;
+		left: calc(50% - 1px);
+		border-top: 0;
+		border-left: var(--lijn);
+	}
+	.tr1928 span, .tr1934 span {
+		bottom: 50%;
+		left: calc(50% + .5rem);
+		translate: 0 50%;
+	}
+	/* Hier gaat de lijn naar het kind omhoog, dus staat het jaar onder de streep. */
+	.tr1904 span {
+		top: calc(50% + .375rem);
+		bottom: auto;
+	}
+}
+
+@media (min-width: 56rem) {
+	.stamboom {
+		grid-template-columns:
+			minmax(0, 1fr) 3.75rem minmax(0, 1fr) 3.75rem minmax(0, 1fr) 2rem
+			minmax(0, 1fr) 3.75rem minmax(0, 1fr);
+		grid-template-rows: auto 2.5rem auto;
+		grid-template-areas:
+			"vader-h tr1903 moeder-h tr1928 stiefvader .      vader-b tr1904 moeder-b"
+			".       lijn-h .        .      .          .      .       lijn-b ."
+			"herman  herman herman   tr1934 tr1934     tr1934 bertha  bertha bertha";
+	}
+	.tr1904::after {
+		top: 50%;
+		bottom: 0;
+	}
+	/* Loopt door tot achter de vakken van Herman en Bertha. */
+	.tr1934::before {
+		right: -6rem;
+		left: -6rem;
+	}
+}
+
+/* Per gezin: de tekst met de gezinskaart ernaast. */
+.kaart {
+	max-width: 25rem;
+}
+.kaart img {
+	display: block;
+	width: 100%;
+	height: auto;
+	border: 1px solid brown;
+}
+.kaart a:hover img {
+	border-color: orange;
+}
+@media (min-width: 48rem) {
+	.gezin {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) 22rem;
+		column-gap: 2.5rem;
+		align-items: start;
+	}
 }
 </style>
-    <script defer data-domain="bitstorm.org" src="https://data.bitstorm.org/js/script.js"></script>
+<script defer data-domain="bitstorm.org" src="https://data.bitstorm.org/js/script.js"></script>
 </head>
 
 <body>
+<main>
 
+<h1>Genealogie familie Nijland</h1>
 
-<h2>Genealogie familie Nijland</h2>
+<p>Deze pagina gaat over Herman Nijland, Bertha Jubels en hun ouders. De gegevens komen van drie gezinskaarten uit het <a href="https://archief.amsterdam/">Stadsarchief Amsterdam</a>. Ze zijn gecontroleerd en aangevuld met akten en andere bronnen.</p>
 
-<p>Gegevens, opgemaakt uit <a href="http://gemeentearchief.amsterdam.nl/archieven/genealogie/gezinskaarten/">gezinskaarten</a> uit het <a href="http://gemeentearchief.amsterdam.nl/">Gemeentearchief Amsterdam</a>.</p>
+<p class="uitgebreid"><a href="/edwin/kwartierstaat-nijland/">Kwartierstaat van de familie Nijland</a> Hier vindt u veel uitgebreidere informatie: 65 voorouders in acht generaties, met foto’s, beroepen, documenten en links naar de akten.</p>
 
-<table>
-<tr><td rowspan="2">
-30-7-1874 Martinus Plijter geboren in Purmerend.
-</td><td>
-8-10-1882 Geertruida Joosten<sup>*</sup> geboren in Deventer.
-</td><td>
-17-6-1882 Johannes Jacobus Jubels geboren in Amsterdam.
-</td><td>
-14-12-1880 Maria Sophia Jurgens geboren in Amsterdam.
-</td></tr>
+<h2 id="stamboom">Stamboom</h2>
 
-<tr><td>
-Geertruida Joosten krijgt in een eerder huwelijk drie dochters, geboren in Deventer en een zoon,  Hermanus Johannes Nijland, geboren op 8-8-1908 in Styrum, Duitsland. Zijn nationaliteit is wel Nederlands.
-</td><td colspan="2" rowspan="2">
-28-12-1904 Johannes Jacobus Jubels (diamant toestel versteller<sup>*</sup>) huwt Maria Sophia Jurgens en zijn vertrekken op 22-12-1909 van Hilversum naar Amsterdam.<br>
-12-8-1910 Bertha Cornelia Jubels geboren in Amsterdam.<br>
-<a href="JJ_Jubels.jpg"><img src="JJ_Jubels-klein.jpg" title="Gezinskaart J.J. Jubels"></a><br
-</td></tr>
+<figure aria-labelledby="stamboom">
+<div class="stamboom">
+	<div class="persoon vader-h">
+		<p class="rol">vader van Herman</p>
+		<p class="naam"><a href="/edwin/kwartierstaat-nijland/#nr-4">Hermanus Hendrikus Nijland</a></p>
+		<p>geb. 15 aug. 1879<br>Deventer</p>
+		<p>ovl. 29 nov. 1915<br>Deventer</p>
+	</div>
+	<p class="huwelijk tr1903"><span>tr. 1903</span></p>
+	<div class="persoon moeder-h">
+		<p class="rol">moeder van Herman</p>
+		<p class="naam"><a href="/edwin/kwartierstaat-nijland/#nr-5">Geertruida Joosten</a></p>
+		<p>geb. 8 okt. 1882<br>Deventer</p>
+		<p>ovl. 8 feb. 1949<br>Apeldoorn</p>
+	</div>
+	<p class="huwelijk tr1928"><span>tr. 1928</span></p>
+	<div class="persoon stiefvader">
+		<p class="rol">stiefvader van Herman</p>
+		<p class="naam">Martinus Plijter</p>
+		<p>geb. 30 juli 1874<br>Purmerend</p>
+		<p>ovl. 5 jan. 1930</p>
+	</div>
 
-<tr><td colspan="2">
-19-4-1928 Martinus Plijter (los werkman) huwt Geertruida Joosten en zij vertrekken op 25-10-1928 van Deventer naar Amsterdam.<br>
-5-1-1930 Martinus Plijter overlijdt.<br>
-<a href="M_Plijter.jpg"><img src="M_Plijter-klein.jpg" title="Gezinskaart M. Plijter"></a><br
-</td></tr>
+	<div class="lijn-h"></div>
+	<div class="persoon herman">
+		<p class="naam"><a href="/edwin/kwartierstaat-nijland/#nr-2">Hermanus Johannes (Herman) Nijland</a></p>
+		<p>geb. 8 aug. 1908<br>Styrum (Duitsland)</p>
+		<p>ovl. 25 sep. 1984<br>Amstelveen</p>
+	</div>
+	<p class="huwelijk tr1934"><span>tr. 1934</span></p>
+	<div class="persoon bertha">
+		<p class="naam"><a href="/edwin/kwartierstaat-nijland/#nr-3">Bertha Cornelia Jubels</a></p>
+		<p>geb. 12 aug. 1910<br>Amsterdam</p>
+		<p>ovl. 12 mrt. 2012<br>Amsterdam</p>
+	</div>
+	<div class="lijn-b"></div>
 
-<tr><td colspan="4">
-11-4-1935<sup>*</sup> Hermanus Johannes Nijland (kabelmaker<sup>*</sup>) huwt Bertha Cornelia Jubels.<br>
-<a href="HJ_Nijland.jpg"><img src="HJ_Nijland-klein.jpg" title="Gezinskaart H.J. Nijland"></a><br
-</td></tr>
+	<div class="persoon vader-b">
+		<p class="rol">vader van Bertha</p>
+		<p class="naam"><a href="/edwin/kwartierstaat-nijland/#nr-6">Johannes Jacobus Jubels</a></p>
+		<p>geb. 17 juni 1882<br>Amsterdam</p>
+		<p>ovl. rond nov. 1955</p>
+	</div>
+	<p class="huwelijk tr1904"><span>tr. 1904</span></p>
+	<div class="persoon moeder-b">
+		<p class="rol">moeder van Bertha</p>
+		<p class="naam"><a href="/edwin/kwartierstaat-nijland/#nr-7">Maria Sophia Jurgens</a></p>
+		<p>geb. 14 dec. 1880<br>Amsterdam</p>
+		<p>sterfdatum onbekend</p>
+	</div>
+</div>
+<figcaption>Kies een naam om alle gegevens in de kwartierstaat te zien. Afkortingen: geb. = geboren, tr. = getrouwd, ovl. = overleden.</figcaption>
+</figure>
 
-</table>
+<h2>Nijland, Joosten en Plijter</h2>
 
-<p>De met een <sup>*</sup> aangemerkte gegevens konden niet met zekerheid uit de gezinskaarten worden opgemaakt.</p>
+<div class="gezin">
+	<div>
+		<p>Hermanus Hendrikus Nijland en Geertruida Joosten trouwden op 3 september 1903 in Deventer. Van hen zijn zes kinderen bekend. Herman was het derde kind. Hij werd geboren in Styrum, een deel van Mülheim an der Ruhr, omdat zijn vader in Duitsland werkte. Herman had wel de Nederlandse nationaliteit. Zijn vader overleed in 1915, toen Herman zeven was.</p>
+		<p>Geertruida hertrouwde op 19 april 1928 in Deventer met Martinus Plijter, een los werkman. Op 25 oktober 1928 verhuisden zij naar Amsterdam, samen met Herman en zijn jongere broer Bernardus. Zijn zussen Johanna Maria en Geertruida volgden in 1929.</p>
+		<p>Martinus overleed op 5 januari 1930. Geertruida vertrok in januari 1933 naar Apeldoorn.</p>
+	</div>
+	<figure class="kaart">
+		<a href="M_Plijter.jpg"><img src="M_Plijter.jpg" width="800" height="502" loading="lazy" alt="Scan van de handgeschreven gezinskaart van Martinus Plijter"></a>
+		<figcaption>Gezinskaart van Martinus Plijter. <a href="https://archief.amsterdam/indexen/deeds/9853343e-1c36-56a3-e053-b784100ade19">Bekijk de kaart van Plijter bij het Stadsarchief</a></figcaption>
+	</figure>
+</div>
 
-<p>Gezinskaarten bleven tot 1939 in gebruik. Zie ook de <a href="http://gemeentearchief.amsterdam.nl/archieven/genealogie/gezinskaarten/handleiding/">handleiding gezinskaarten</a>.</p>
+<h2>Jubels en Jurgens</h2>
 
-<p>Stuur opmerkingen, verbeteringen en uitbreidingen naar Edwin Martin &lt;<a href="mailto:edwin@bitstorm.org">edwin@bitstorm.org</a>&gt;.
+<div class="gezin">
+	<div>
+		<p>Johannes Jacobus Jubels, diamantversteller, en Maria Sophia Jurgens trouwden op 28 december 1904 in Amsterdam. In december 1909 vertrok het gezin naar Hilversum. Een maand later, op 26 januari 1910, stonden zij alweer in Amsterdam ingeschreven. Daar werd in augustus hun dochter Bertha geboren.</p>
+	</div>
+	<figure class="kaart">
+		<a href="JJ_Jubels.jpg"><img src="JJ_Jubels.jpg" width="800" height="504" loading="lazy" alt="Scan van de handgeschreven gezinskaart van Johannes Jacobus Jubels"></a>
+		<figcaption>Gezinskaart van Johannes Jacobus Jubels. <a href="https://archief.amsterdam/indexen/deeds/98533441-5c62-56a3-e053-b784100ade19">Bekijk de kaart van Jubels bij het Stadsarchief</a></figcaption>
+	</figure>
+</div>
+
+<h2>Nijland en Jubels</h2>
+
+<div class="gezin">
+	<div>
+		<p>Herman Nijland, kabelmaker, en Bertha Jubels trouwden op 9 mei 1934 in Amsterdam. Herman overleed in 1984, 76 jaar oud. Bertha werd 101 jaar.</p>
+	</div>
+	<figure class="kaart">
+		<a href="HJ_Nijland.jpg"><img src="HJ_Nijland.jpg" width="800" height="509" loading="lazy" alt="Scan van de handgeschreven gezinskaart van Hermanus Johannes Nijland"></a>
+		<figcaption>Gezinskaart van Hermanus Johannes Nijland. <a href="https://archief.amsterdam/indexen/deeds/98533445-78b6-56a3-e053-b784100ade19">Bekijk de kaart van Nijland bij het Stadsarchief</a></figcaption>
+	</figure>
+</div>
+
+<h2>Over de gezinskaarten</h2>
+
+<p>Van 1893 tot 1939 hield Amsterdam de bevolking bij op gezinskaarten, met één kaart per gezin. Wie uit het gezin vertrok of overleed, werd doorgestreept. De kaarten zelf gingen in 1943 verloren bij de aanslag op het bevolkingsregister. Er waren toen al filmopnamen van gemaakt, en daar komen deze scans vandaan. Daarom zijn ze soms slecht te lezen.</p>
+
+<p>Het Stadsarchief legt uit <a href="https://archief.amsterdam/uitleg/indexen/56-gezinskaarten-1893-1939">wat er op een gezinskaart staat</a>. In de kwartierstaat kunt u de drie kaarten ook als gewone tekst lezen.</p>
+
+</main>
+
+<footer>
+<h2>Contact</h2>
+<p>Hebt u een opmerking, verbetering of aanvulling? Mail Edwin Martin: <a href="mailto:edwin@bitstorm.org">edwin@bitstorm.org</a>.</p>
+</footer>
 
 </body>
 </html>
