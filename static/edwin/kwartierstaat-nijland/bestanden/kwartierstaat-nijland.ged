@@ -10,11 +10,12 @@
 2 _RTLSAVE RTL
 2 CORP MyHeritage.com
 1 DEST MYHERITAGE
-1 DATE 1 JAN 2027
+1 DATE 2 JAN 2027
 1 FILE Exported by MyHeritage.com from Kwartierstaat Nijland in Martin Web Site on Wed, 30 Dec 2026
 1 NOTE Export van MyHeritage van 30 december 2026. Op 1 januari 2027 bijgewerkt met gegevens uit het Stadsarchief Amsterdam en met de wijzigingen in de stamboom op MyHeritage.
 2 CONT De familie van den Boogaard uit Appeltern en haar voorouders uit Haren en Berghem (I500345 tot en met I500410) zijn op 1 januari 2027 toegevoegd, ook in de stamboom op MyHeritage.
 2 CONT Daarna zijn bijzonderheden uit registers en boedelpapieren van het Stadsarchief Amsterdam toegevoegd, met zes kinderen (I500411 tot en met I500416) en de bronnen S104 tot en met S132. Die staan nog niet in de stamboom op MyHeritage.
+2 CONT Op 2 januari 2027 zijn 23 voorouders uit Leiden en Loosdrecht toegevoegd (I500417 tot en met I500439), met de bronnen S133 tot en met S174. Ook die staan nog niet in de stamboom op MyHeritage. Bij onzekere stappen staat een aantekening die met Waarschijnlijk begint.
 1 _PROJECT_GUID 6B33723DD6898401402FFE3172891A00
 1 _EXPORTED_FROM_SITE_ID 1722562062
 0 @I2@ INDI
@@ -8768,19 +8769,33 @@ Aangiftedatum: 25-01-1862
 2 QUAY 0
 1 SOUR @S132@
 2 QUAY 3
+1 SOUR @S133@
+2 QUAY 3
+1 SOUR @S134@
+2 QUAY 2
+1 NOTE Heet in 1779 Jan Hogendorp. Een ander kind: Nanning, gedoopt op 7 november 1779 in de Westerkerk. Getuigen waren Nanning Hogendorp en Lijsebet van Slingerland; misschien waren dat Jans ouders.
 1 RIN MH:I500280
 0 @I500281@ INDI
 1 NAME Kristina /Sierag/
 2 GIVN Kristina
 2 SURN Sierag
 1 SEX F
+1 CHR
+2 DATE 20 JUL 1758
+2 PLAC Hooglandse Kerk, Leiden
 1 DEAT Y
 1 FAMS @F500049@
+1 FAMC @F500089@
 1 SOUR @S59@
 2 QUAY 0
 1 SOUR @S132@
 2 QUAY 3
+1 SOUR @S133@
+2 QUAY 3
+1 SOUR @S135@
+2 QUAY 2
 1 NOTE De huwelijksakte van haar dochter uit 1816 noemt haar overleden, maar ook aanwezig. Waarschijnlijk is een van de twee een vergissing.
+1 NOTE Heet in Leiden Christina Sirag. De ondertrouw van 1779 noemt haar herkomst Leiden en haar moeder Catrina Witmans.
 1 RIN MH:I500281
 0 @I500282@ INDI
 1 NAME Willem /Jubels/
@@ -9428,6 +9443,9 @@ Aangiftedatum: 25-01-1862
 1 BIRT
 2 DATE 4 AUG 1801
 2 PLAC Oud-Loosdrecht
+1 CHR
+2 DATE 9 AUG 1801
+2 PLAC Oud-Loosdrecht
 1 DEAT Y
 2 DATE 29 SEP 1853
 2 PLAC Amsterdam
@@ -9443,6 +9461,8 @@ Aangiftedatum: 25-01-1862
 2 QUAY 0
 1 SOUR @S128@
 2 QUAY 3
+1 SOUR @S164@
+2 QUAY 2
 1 RIN MH:I500330
 0 @I500331@ INDI
 1 NAME Willem /Grotjohann/
@@ -9605,17 +9625,32 @@ Aangiftedatum: 25-01-1862
 1 FAMS @F500074@
 1 SOUR @S52@
 2 QUAY 0
+1 SOUR @S170@
+2 QUAY 2
+1 SOUR @S165@
+2 QUAY 2
+1 NOTE Was weduwnaar van Hendrikje Man. Met haar kreeg hij Vrouwtje (gedoopt op 16 maart 1788). De index van het trouwboek schrijft ‘gt Blaricum’: waarschijnlijk kwam hij uit Blaricum.
+1 NOTE Andere kinderen met Wijntje Pos, gedoopt in Oud-Loosdrecht: Lambertje (19 juli 1792), Annetje (14 september 1794) en Annetje (15 april 1798).
 1 RIN MH:I500343
 0 @I500344@ INDI
 1 NAME Wijntje /Pos/
 2 GIVN Wijntje
 2 SURN Pos
 1 SEX F
+1 CHR
+2 DATE JUL 1760
+2 PLAC Oud-Loosdrecht
 1 DEAT Y
-2 DATE BEF 25 MAR 1829
+2 DATE BET 17 JUL 1808 AND 25 MAR 1829
 1 FAMS @F500074@
+1 FAMC @F500096@
 1 SOUR @S52@
 2 QUAY 0
+1 SOUR @S167@
+2 QUAY 2
+1 SOUR @S164@
+2 QUAY 2
+1 NOTE Was op 17 juli 1808 in Oud-Loosdrecht getuige bij een doop.
 1 RIN MH:I500344
 0 @I500345@ INDI
 1 NAME Josephus /van den Boogaard/
@@ -10920,6 +10955,451 @@ Aangiftedatum: 25-01-1862
 2 QUAY 3
 1 NOTE Tweelingbroer van Pieternella Christina.
 1 RIN MH:I500416
+0 @I500417@ INDI
+1 NAME Isaak /Sirag/
+2 GIVN Isaak
+2 SURN Sirag
+1 SEX M
+1 CHR
+2 DATE 27 JAN 1726
+2 PLAC Hooglandse Kerk, Leiden
+1 DEAT Y
+1 OCCU wolwasser
+1 FAMS @F500089@
+1 FAMC @F500090@
+1 SOUR @S139@
+2 QUAY 2
+1 SOUR @S136@
+2 QUAY 2
+1 SOUR @S135@
+2 QUAY 2
+1 SOUR @S163@
+2 QUAY 1
+1 NOTE Het doopboek schrijft Isaack Zievraij. Getuigen waren Isaack de Jongh en Geertruijdt Lamars, zijn grootvader en diens vrouw. Woonde in 1748 op de Langegracht.
+1 NOTE Andere kinderen volgens de stamboom Sierag, gedoopt in Leiden: Pieter (8 februari 1750), Stijntje (20 oktober 1751), Geertruij (20 september 1753), Catharina (21 maart 1756), Isaak (22 oktober 1760), Johannes (21 april 1763), Abraham (8 juli 1764), Eva Agatha (2 september 1767) en Jannetje (3 december 1769).
+1 RIN MH:I500417
+0 @I500418@ INDI
+1 NAME Catharina /Witmans/
+2 GIVN Catharina
+2 SURN Witmans
+1 SEX F
+1 BIRT
+2 PLAC Leiden
+1 DEAT Y
+1 FAMS @F500089@
+1 SOUR @S136@
+2 QUAY 2
+1 SOUR @S135@
+2 QUAY 2
+1 SOUR @S133@
+2 QUAY 3
+1 NOTE Haar moeder Stijntie Kleijnenbergh was in 1748 getuige bij de ondertrouw. Woonde toen in de Koppenhinksteeg. Volgens de stamboom Sierag is zij op 22 juli 1727 in Leiden gedoopt; die doop is niet nagekeken.
+1 RIN MH:I500418
+0 @I500419@ INDI
+1 NAME Pieter /Sirag/
+2 GIVN Pieter
+2 SURN Sirag
+1 SEX M
+1 CHR
+2 DATE 30 AUG 1702
+2 PLAC Pieterskerk, Leiden
+1 DEAT Y
+2 DATE AFT 9 NOV 1748
+1 OCCU lakenwerker
+1 FAMS @F500090@
+1 SOUR @S145@
+2 QUAY 2
+1 SOUR @S140@
+2 QUAY 2
+1 SOUR @S138@
+2 QUAY 2
+1 SOUR @S136@
+2 QUAY 2
+1 NOTE Zijn ouders waren volgens het doopboek Gabriel Andriesz (Sirag) en Anna Tregele. Ging op 13 oktober 1731 als weduwnaar in ondertrouw met Catharina van Meppen.
+1 NOTE Andere kinderen met Eva de Jong volgens de stamboom Sierag, gedoopt in Leiden: Anna (19 maart 1727), Geertruij (3 augustus 1729) en Maria (5 juni 1731).
+1 RIN MH:I500419
+0 @I500420@ INDI
+1 NAME Eva /de Jong/
+2 GIVN Eva
+2 SURN de Jong
+1 SEX F
+1 CHR
+2 DATE 14 JUL 1705
+2 PLAC Hooglandse Kerk, Leiden
+1 DEAT Y
+2 DATE BEF 13 OCT 1731
+1 FAMS @F500090@
+1 FAMC @F500091@
+1 SOUR @S144@
+2 QUAY 2
+1 SOUR @S140@
+2 QUAY 2
+1 SOUR @S139@
+2 QUAY 2
+1 SOUR @S138@
+2 QUAY 2
+1 NOTE Geertruit Lamars, getuige bij haar ondertrouw in 1725, was haar stiefmoeder.
+1 RIN MH:I500420
+0 @I500421@ INDI
+1 NAME Isack /de Jongh/
+2 GIVN Isack
+2 SURN de Jongh
+1 SEX M
+1 BIRT
+2 PLAC Leiden
+1 DEAT Y
+2 DATE BET 27 JAN 1726 AND 11 JAN 1738
+1 OCCU lakenwerker
+1 FAMS @F500091@
+1 SOUR @S147@
+2 QUAY 2
+1 SOUR @S144@
+2 QUAY 2
+1 SOUR @S141@
+2 QUAY 2
+1 SOUR @S139@
+2 QUAY 2
+1 SOUR @S137@
+2 QUAY 2
+1 NOTE Zijn vader Abraham de Jongh was getuige in 1701. Ging op 13 november 1716 opnieuw in ondertrouw, met Geertruijt la Mars. De akte noemt hem dan weduwnaar van Geertruijt Lammens; dat huwelijk is niet gevonden.
+1 NOTE Andere kinderen met Maria Besijn: Samuel (gedoopt op 2 juni 1702, Pieterskerk), Abraham (24 juli 1708) en Lijsbet (8 november 1711, beiden Hooglandse Kerk).
+1 RIN MH:I500421
+0 @I500422@ INDI
+1 NAME Maria /Besijn/
+2 GIVN Maria
+2 SURN Besijn
+1 SEX F
+1 CHR
+2 DATE 15 JAN 1673
+2 PLAC Hooglandse Kerk, Leiden
+1 DEAT Y
+2 DATE BET 8 NOV 1711 AND 13 NOV 1716
+1 FAMS @F500091@
+1 FAMC @F500092@
+1 SOUR @S153@
+2 QUAY 2
+1 SOUR @S147@
+2 QUAY 2
+1 SOUR @S146@
+2 QUAY 2
+1 SOUR @S143@
+2 QUAY 2
+1 SOUR @S142@
+2 QUAY 2
+1 NOTE Getuigen bij haar doop: Cornelia Besijn, Jan Besijn en haar grootmoeder Katalijntje Goodschalk.
+1 RIN MH:I500422
+0 @I500423@ INDI
+1 NAME Samuel /Besijn/
+2 GIVN Samuel
+2 SURN Besijn
+1 SEX M
+1 CHR
+2 DATE 27 MAR 1646
+2 PLAC Hooglandse Kerk, Leiden
+2 NOTE Waarschijnlijk. Het doopboek schrijft Samuel Vosijn.
+1 DEAT Y
+2 DATE BET 10 NOV 1682 AND 25 MAY 1686
+1 FAMS @F500092@
+1 FAMC @F500093@
+1 SOUR @S156@
+2 QUAY 2
+1 SOUR @S149@
+2 QUAY 3
+1 SOUR @S148@
+2 QUAY 2
+1 SOUR @S153@
+2 QUAY 2
+1 NOTE Zijn ouders staan in de notariële akte van 10 november 1682. De ondertrouw van zijn weduwe in 1686 bevestigt dat het om dezelfde Samuel gaat: zijn zus Catharina was daar getuige als haar schoonzuster.
+1 NOTE Andere kinderen, gedoopt in Leiden: Jacobus (28 juni 1671), Joannes (19 februari 1676), Jacobus (30 november 1678) en Katrina (25 december 1680).
+1 RIN MH:I500423
+0 @I500424@ INDI
+1 NAME Eva Jacobs /Terie/
+2 GIVN Eva Jacobs
+2 SURN Terie
+1 SEX F
+1 DEAT Y
+2 DATE AFT 2 JUN 1702
+1 FAMS @F500092@
+1 SOUR @S153@
+2 QUAY 2
+1 SOUR @S154@
+2 QUAY 2
+1 SOUR @S152@
+2 QUAY 2
+1 SOUR @S151@
+2 QUAY 2
+1 SOUR @S150@
+2 QUAY 2
+1 SOUR @S148@
+2 QUAY 2
+1 SOUR @S147@
+2 QUAY 2
+1 SOUR @S146@
+2 QUAY 2
+1 NOTE De doopboeken schrijven Terie, Terio of Ferje; de trouwboeken Eva Jacobs. Ging op 25 mei 1686 in ondertrouw met Lucas Schoute, weduwnaar van Samuels zus Cornelia.
+1 RIN MH:I500424
+0 @I500425@ INDI
+1 NAME Jan /Vosijn/
+2 GIVN Jan
+2 SURN Vosijn
+1 SEX M
+1 DEAT Y
+2 DATE BEF 10 NOV 1682
+1 OCCU saaiwerker
+1 FAMS @F500093@
+1 FAMC @F500094@
+1 SOUR @S158@
+2 QUAY 3
+1 SOUR @S156@
+2 QUAY 3
+1 SOUR @S155@
+2 QUAY 3
+1 SOUR @S149@
+2 QUAY 3
+1 SOUR @S162@
+2 QUAY 1
+1 NOTE Heet ook Besijn. Dat Vosijn en Besijn dezelfde naam zijn, blijkt uit de ondertrouw van zijn zoon Adriaen Besijn in 1656: daar is ‘Jan Vosijn sijn Vader’ getuige. Woonde in de Kijfhoekstraat, later op de St. Jacobsgracht.
+1 NOTE Andere kinderen: Adriaen (gedoopt op 1 januari 1633), Neeltjen (23 november 1636), Pieter (2 januari 1641), een kind (14 december 1642), Janneken (11 september 1644), Catharina (25 mei 1650), Johannes, Cornelia en Jacob.
+1 RIN MH:I500425
+0 @I500426@ INDI
+1 NAME Cathalijna /Gootschalk/
+2 GIVN Cathalijna
+2 SURN Gootschalk
+1 SEX F
+1 DEAT Y
+2 DATE BET 15 JAN 1673 AND 10 NOV 1682
+1 FAMS @F500093@
+1 FAMC @F500095@
+1 SOUR @S158@
+2 QUAY 3
+1 SOUR @S153@
+2 QUAY 2
+1 SOUR @S149@
+2 QUAY 3
+1 NOTE Haar zus Barbara Gootschalk liet haar erfenis na aan de kinderen van Jan en Cathalijna.
+1 RIN MH:I500426
+0 @I500427@ INDI
+1 NAME Adriaen /Vosijn/
+2 GIVN Adriaen
+2 SURN Vosijn
+1 SEX M
+1 BIRT
+2 DATE ABT 1579
+2 PLAC Hondschoote
+1 DEAT Y
+2 DATE AFT 14 SEP 1639
+1 OCCU saaiwerker, later saaidrapier
+1 FAMS @F500094@
+1 SOUR @S161@
+2 QUAY 3
+1 SOUR @S160@
+2 QUAY 3
+1 SOUR @S159@
+2 QUAY 2
+1 SOUR @S158@
+2 QUAY 3
+1 SOUR @S157@
+2 QUAY 3
+1 NOTE Hondschoote ligt nu in Frankrijk, maar hoorde toen bij Vlaanderen. Ging op 17 oktober 1603 in Leiden in ondertrouw met Tannetgen Blommaerts uit Nieuwpoort; zij overleed vóór 1 juni 1605. Werd op 10 oktober 1622 poorter van Leiden. Was in 1639 ongeveer zestig jaar.
+1 NOTE De ondertrouw van 1630 noemt hem als vader van Jan. Waarschijnlijk is hij de Adriaen Vosijn uit Hondschoote; het bewijs daarvoor is indirect.
+1 RIN MH:I500427
+0 @I500428@ INDI
+1 NAME Neeltgen /Victoors/
+2 GIVN Neeltgen
+2 SURN Victoors
+1 SEX F
+1 BIRT
+2 PLAC Beveren, Vlaanderen
+1 DEAT Y
+1 FAMS @F500094@
+1 SOUR @S160@
+2 QUAY 3
+1 NOTE Waarschijnlijk de moeder van Jan. Dat is niet bewezen: Jan kan ook uit het eerste huwelijk van Adriaen zijn. Haar moeder heette Janneken Victoors.
+1 RIN MH:I500428
+0 @I500429@ INDI
+1 NAME Janneken /Godtschalck/
+2 GIVN Janneken
+2 SURN Godtschalck
+1 SEX F
+1 DEAT Y
+2 DATE AFT 26 APR 1630
+1 FAMS @F500095@
+1 SOUR @S158@
+2 QUAY 3
+1 NOTE Was in 1630 getuige bij de ondertrouw van haar dochter Cathalijna. Het is niet bekend of Godtschalck haar eigen naam was of die van haar man.
+1 RIN MH:I500429
+0 @I500430@ INDI
+1 NAME Markus Jacobsz /Pos/
+2 GIVN Markus Jacobsz
+2 SURN Pos
+1 SEX M
+1 DEAT Y
+2 DATE AFT 13 NOV 1774
+1 FAMS @F500096@
+1 SOUR @S171@
+2 QUAY 2
+1 SOUR @S167@
+2 QUAY 2
+1 SOUR @S166@
+2 QUAY 2
+1 NOTE Andere kinderen, gedoopt in Oud-Loosdrecht: Aaltje (11 november 1764), Jantje (20 januari 1769) en Jacob (13 november 1774).
+1 RIN MH:I500430
+0 @I500431@ INDI
+1 NAME Annetje Jans /Dorland/
+2 GIVN Annetje Jans
+2 SURN Dorland
+1 SEX F
+1 DEAT Y
+2 DATE AFT 13 NOV 1774
+1 FAMS @F500096@
+1 FAMC @F500097@
+1 SOUR @S171@
+2 QUAY 2
+1 SOUR @S167@
+2 QUAY 2
+1 SOUR @S166@
+2 QUAY 2
+1 NOTE Kwam uit Oud-Loosdrecht. Haar doop is niet gevonden. Haar ouders zijn waarschijnlijk Jan Dirksz Dorland en Aaltje Adriaans Meijers; het bewijs is indirect.
+1 RIN MH:I500431
+0 @I500432@ INDI
+1 NAME Jan Dirksz /Dorland/
+2 GIVN Jan Dirksz
+2 SURN Dorland
+1 SEX M
+1 CHR
+2 DATE 11 DEC 1712
+2 PLAC Oud-Loosdrecht
+1 DEAT Y
+2 DATE AFT 11 MAR 1764
+1 FAMS @F500097@
+1 FAMC @F500098@
+1 SOUR @S169@
+2 QUAY 3
+1 SOUR @S171@
+2 QUAY 2
+1 SOUR @S167@
+2 QUAY 2
+1 NOTE Waarschijnlijk de vader van Annetje. Het bewijs is indirect: haar vadersnaam, de namen van haar kinderen en de doopgetuigen.
+1 NOTE Hertrouwde op 5 februari 1758 met Crijntje Fransse Groen, weduwe van Jasper van der Helm. Kinderen met haar: Jannigje (gedoopt op 1 juni 1760) en Dirkje (11 maart 1764).
+1 RIN MH:I500432
+0 @I500433@ INDI
+1 NAME Aaltje Adriaans /Meijers/
+2 GIVN Aaltje Adriaans
+2 SURN Meijers
+1 SEX F
+1 CHR
+2 DATE 7 JUL 1715
+2 PLAC Oud-Loosdrecht
+1 DEAT Y
+2 DATE BET 2 DEC 1753 AND 5 FEB 1758
+1 FAMS @F500097@
+1 FAMC @F500099@
+1 SOUR @S168@
+2 QUAY 3
+1 SOUR @S171@
+2 QUAY 2
+1 SOUR @S167@
+2 QUAY 2
+1 NOTE Waarschijnlijk de moeder van Annetje. Het bewijs is indirect. Heet ook Aaltje Aris Meijers.
+1 RIN MH:I500433
+0 @I500434@ INDI
+1 NAME Dirk Vreke /Dorland/
+2 GIVN Dirk Vreke
+2 SURN Dorland
+1 SEX M
+1 DEAT Y
+2 DATE AFT JAN 1714
+1 FAMS @F500098@
+1 SOUR @S171@
+2 QUAY 2
+1 SOUR @S169@
+2 QUAY 3
+1 NOTE Waarschijnlijk een voorouder: dat hangt af van de afstamming van Annetje Jans Dorland. Hertrouwde in januari 1714 met een vrouw uit Nieuw-Loosdrecht; haar naam is slecht te lezen.
+1 RIN MH:I500434
+0 @I500435@ INDI
+1 NAME Annetje Jans /Hage/
+2 GIVN Annetje Jans
+2 SURN Hage
+1 SEX F
+1 DEAT Y
+2 DATE BET 11 DEC 1712 AND JAN 1714
+1 FAMS @F500098@
+1 SOUR @S171@
+2 QUAY 2
+1 SOUR @S169@
+2 QUAY 3
+1 NOTE Waarschijnlijk een voorouder: dat hangt af van de afstamming van Annetje Jans Dorland.
+1 RIN MH:I500435
+0 @I500436@ INDI
+1 NAME Arie Meijertsz /Meijers/
+2 GIVN Arie Meijertsz
+2 SURN Meijers
+1 SEX M
+1 DEAT Y
+2 DATE AFT 3 FEB 1737
+1 FAMS @F500099@
+1 SOUR @S172@
+2 QUAY 3
+1 SOUR @S168@
+2 QUAY 3
+1 SOUR @S171@
+2 QUAY 2
+1 NOTE Waarschijnlijk een voorouder: dat hangt af van de afstamming van Annetje Jans Dorland. Heet ook Adriaan. Ging op 3 februari 1737 in ondertrouw met Johanna de Brae. Dochter Geertje is gedoopt op 23 oktober 1712.
+1 RIN MH:I500436
+0 @I500437@ INDI
+1 NAME Rijkje Pieters /de Noij/
+2 GIVN Rijkje Pieters
+2 SURN de Noij
+1 SEX F
+1 CHR
+2 DATE 11 FEB 1682
+2 PLAC Nieuw-Loosdrecht
+2 NOTE Waarschijnlijk. Het doopboek schrijft Rijck.
+1 DEAT Y
+2 DATE BEF 3 FEB 1737
+1 FAMS @F500099@
+1 FAMC @F500100@
+1 SOUR @S172@
+2 QUAY 3
+1 SOUR @S168@
+2 QUAY 3
+1 SOUR @S174@
+2 QUAY 1
+1 NOTE Waarschijnlijk een voorouder: dat hangt af van de afstamming van Annetje Jans Dorland. Kwam uit Nieuw-Loosdrecht.
+1 RIN MH:I500437
+0 @I500438@ INDI
+1 NAME Pieter Dircksz /de Nooij/
+2 GIVN Pieter Dircksz
+2 SURN de Nooij
+1 SEX M
+1 DEAT Y
+1 RESI
+2 DATE FROM 1677 TO 1686
+2 PLAC Nieuw-Loosdrecht
+1 FAMS @F500100@
+1 SOUR @S174@
+2 QUAY 1
+1 SOUR @S173@
+2 QUAY 1
+1 NOTE Waarschijnlijk de vader van Rijkje. Het bewijs is indirect: haar vadersnaam, haar herkomst en de doop van Rijck in 1682.
+1 NOTE Andere kinderen, gedoopt in Nieuw-Loosdrecht: Dirck (7 juni 1677), Neeltie (zomer 1684) en Adriaen (10 november 1686).
+1 RIN MH:I500438
+0 @I500439@ INDI
+1 NAME Aeltie /Adriaens/
+2 GIVN Aeltie
+2 SURN Adriaens
+1 SEX F
+1 DEAT Y
+1 RESI
+2 DATE FROM 1677 TO 1686
+2 PLAC Nieuw-Loosdrecht
+1 FAMS @F500100@
+1 SOUR @S174@
+2 QUAY 1
+1 SOUR @S173@
+2 QUAY 1
+1 NOTE Waarschijnlijk de moeder van Rijkje. Het bewijs is indirect.
+1 RIN MH:I500439
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -11837,7 +12317,13 @@ Aangiftedatum: 25-01-1862
 2 QUAY 0
 1 SOUR @S132@
 2 QUAY 3
+1 SOUR @S133@
+2 QUAY 3
 1 RIN MH:F500049
+1 MARR
+2 DATE 15 JAN 1779
+2 PLAC Amsterdam
+2 NOTE Datum van de ondertrouw
 0 @F500050@ FAM
 1 HUSB @I500282@
 1 WIFE @I500283@
@@ -12040,7 +12526,12 @@ Aangiftedatum: 25-01-1862
 1 CHIL @I500330@
 1 SOUR @S52@
 2 QUAY 0
+1 SOUR @S170@
+2 QUAY 2
 1 RIN MH:F500074
+1 MARR
+2 DATE 2 AUG 1789
+2 PLAC Oud-Loosdrecht
 0 @F500075@ FAM
 1 HUSB @I500345@
 1 WIFE @I500346@
@@ -12228,6 +12719,144 @@ Aangiftedatum: 25-01-1862
 2 DATE 29 MAY 1701
 2 PLAC Haren
 2 NOTE Ondertrouw op 21 mei 1701
+0 @F500089@ FAM
+1 HUSB @I500417@
+1 WIFE @I500418@
+1 CHIL @I500281@
+1 SOUR @S136@
+2 QUAY 2
+1 SOUR @S135@
+2 QUAY 2
+1 RIN MH:F500089
+1 MARR
+2 DATE 9 NOV 1748
+2 PLAC Leiden
+2 NOTE Datum van de ondertrouw
+0 @F500090@ FAM
+1 HUSB @I500419@
+1 WIFE @I500420@
+1 CHIL @I500417@
+1 SOUR @S140@
+2 QUAY 2
+1 SOUR @S139@
+2 QUAY 2
+1 RIN MH:F500090
+1 MARR
+2 DATE 19 MAY 1725
+2 PLAC Leiden
+2 NOTE Datum van de ondertrouw
+0 @F500091@ FAM
+1 HUSB @I500421@
+1 WIFE @I500422@
+1 CHIL @I500420@
+1 SOUR @S147@
+2 QUAY 2
+1 SOUR @S144@
+2 QUAY 2
+1 RIN MH:F500091
+1 MARR
+2 DATE 23 JUL 1701
+2 PLAC Leiden
+2 NOTE Datum van de ondertrouw
+0 @F500092@ FAM
+1 HUSB @I500423@
+1 WIFE @I500424@
+1 CHIL @I500422@
+1 SOUR @S153@
+2 QUAY 2
+1 SOUR @S148@
+2 QUAY 2
+1 RIN MH:F500092
+1 MARR
+2 DATE BEF 28 JUN 1671
+2 NOTE Het huwelijk is niet gevonden
+0 @F500093@ FAM
+1 HUSB @I500425@
+1 WIFE @I500426@
+1 CHIL @I500423@
+1 SOUR @S158@
+2 QUAY 3
+1 SOUR @S149@
+2 QUAY 3
+1 RIN MH:F500093
+1 MARR
+2 DATE 26 APR 1630
+2 PLAC Leiden
+2 NOTE Datum van de ondertrouw
+0 @F500094@ FAM
+1 HUSB @I500427@
+1 WIFE @I500428@
+1 CHIL @I500425@
+1 SOUR @S160@
+2 QUAY 3
+1 NOTE Waarschijnlijk de moeder van Jan, niet bewezen.
+1 RIN MH:F500094
+1 MARR
+2 DATE 1 JUN 1605
+2 PLAC Leiden
+2 NOTE Datum van de ondertrouw
+0 @F500095@ FAM
+1 WIFE @I500429@
+1 CHIL @I500426@
+1 SOUR @S158@
+2 QUAY 3
+1 RIN MH:F500095
+0 @F500096@ FAM
+1 HUSB @I500430@
+1 WIFE @I500431@
+1 CHIL @I500344@
+1 SOUR @S171@
+2 QUAY 2
+1 SOUR @S167@
+2 QUAY 2
+1 RIN MH:F500096
+1 MARR
+2 DATE 22 APR 1759
+2 PLAC Oud-Loosdrecht
+0 @F500097@ FAM
+1 HUSB @I500432@
+1 WIFE @I500433@
+1 CHIL @I500431@
+1 SOUR @S171@
+2 QUAY 2
+1 NOTE Waarschijnlijk de ouders van Annetje, niet bewezen.
+1 RIN MH:F500097
+1 MARR
+2 DATE 14 APR 1737
+2 PLAC Oud-Loosdrecht
+0 @F500098@ FAM
+1 HUSB @I500434@
+1 WIFE @I500435@
+1 CHIL @I500432@
+1 SOUR @S171@
+2 QUAY 2
+1 SOUR @S169@
+2 QUAY 3
+1 RIN MH:F500098
+1 MARR
+2 DATE 13 MAR 1712
+2 PLAC Oud-Loosdrecht
+0 @F500099@ FAM
+1 HUSB @I500436@
+1 WIFE @I500437@
+1 CHIL @I500433@
+1 SOUR @S172@
+2 QUAY 3
+1 SOUR @S168@
+2 QUAY 3
+1 RIN MH:F500099
+1 MARR
+2 DATE 11 MAR 1703
+2 PLAC Oud-Loosdrecht
+2 NOTE Datum van de ondertrouw
+0 @F500100@ FAM
+1 HUSB @I500438@
+1 WIFE @I500439@
+1 CHIL @I500437@
+1 SOUR @S174@
+2 QUAY 1
+1 NOTE Waarschijnlijk de ouders van Rijkje, niet bewezen.
+1 RIN MH:F500100
 0 @S1@ SOUR
 1 TITL Geboorte Jan Nijland, Deventer 17-6-1828
 1 PUBL https://www.openarchieven.nl/hco:EFE0366D-189E-4E39-9B9B-C50155C3B199
@@ -12650,6 +13279,131 @@ Aangiftedatum: 25-01-1862
 0 @S132@ SOUR
 1 TITL Doop Isaak Sierag en Pieternella Christina Hoogendorp, Noorderkerk, Amsterdam 23-1-1793 (archief 5001, inventaris 85)
 1 PUBL https://archief.amsterdam/indexen/deeds/88660b1a-955b-4a95-b14f-0eb7298d0c44
+0 @S133@ SOUR
+1 TITL Ondertrouw Hogendorp × Sirag, Amsterdam 15-1-1779 (archief 5001, inventaris 623)
+1 PUBL https://archief.amsterdam/indexen/deeds/54c52b37-b110-45ec-9886-c2bab3a05a77
+0 @S134@ SOUR
+1 TITL Doop Nanning Hogendorp, Westerkerk, Amsterdam 7-11-1779 (archief 5001, inventaris 112)
+1 PUBL https://archief.amsterdam/indexen/deeds/ae11b6a7-4b1c-472e-ae0a-97c6b79f5fa2
+0 @S135@ SOUR
+1 TITL Doop Christina Sirag, Hooglandse Kerk, Leiden 20-7-1758 (Erfgoed Leiden, archief 1004, inventaris 252)
+1 PUBL https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/499a955b-bec6-cf9a-4a27-302cb373d9d4
+0 @S136@ SOUR
+1 TITL Ondertrouw Sirag × Witmans, Leiden 9-11-1748 (Erfgoed Leiden, archief 1004, inventaris 39)
+1 PUBL https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/b023afbd-0f06-6c58-ed74-719c444a0a38
+0 @S137@ SOUR
+1 TITL Ondertrouw Boomhouwer × Lamars, Leiden 11-1-1738 (Erfgoed Leiden, archief 1004, inventaris 37)
+1 PUBL https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/dad382ff-daf3-84c3-1d7c-9fc5a8ffcc30
+0 @S138@ SOUR
+1 TITL Ondertrouw Sirach × van Meppen, Leiden 13-10-1731 (Erfgoed Leiden, archief 1004, inventaris 35)
+1 PUBL https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/e60aa30b-3b01-d805-6beb-c50825d3c640
+0 @S139@ SOUR
+1 TITL Doop Isaack Zievraij (Sirag), Hooglandse Kerk, Leiden 27-1-1726 (Erfgoed Leiden, archief 1004, inventaris 248)
+1 PUBL https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/ecd6ff2a-d0a0-5627-898e-530153f3690b
+0 @S140@ SOUR
+1 TITL Ondertrouw Sirach × de Jongh, Leiden 19-5-1725 (Erfgoed Leiden, archief 1004, inventaris 34)
+1 PUBL https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/9758ad32-b599-8176-c249-d47ec1bf077b
+0 @S141@ SOUR
+1 TITL Ondertrouw de Jongh × la Mars, Leiden 13-11-1716 (Erfgoed Leiden, archief 1004, inventaris 31)
+1 PUBL https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/97002742-0a42-2a8c-1b56-3830eb134ad5
+0 @S142@ SOUR
+1 TITL Doop Lijsbet de Jong, Hooglandse Kerk, Leiden 8-11-1711 (Erfgoed Leiden, archief 1004, inventaris 247)
+1 PUBL https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/18cd0df7-c024-7dfb-b757-bc230385e51b
+0 @S143@ SOUR
+1 TITL Doop Abraham de Jongh, Hooglandse Kerk, Leiden 24-7-1708 (Erfgoed Leiden, archief 1004, inventaris 246)
+1 PUBL https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/a51733aa-e67a-1306-1917-8382994f19e3
+0 @S144@ SOUR
+1 TITL Doop Eva de Jong, Hooglandse Kerk, Leiden 14-7-1705 (Erfgoed Leiden, archief 1004, inventaris 245)
+1 PUBL https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/0093f4cd-f3e6-50d8-6e29-cee42631b037
+0 @S145@ SOUR
+1 TITL Doop Pieter, zoon van Gabriel Andriesz, Pieterskerk, Leiden 30-8-1702 (Erfgoed Leiden, archief 1004, inventaris 226)
+1 PUBL https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/9e1d3960-a9bf-32ad-2b5d-b8e3f873cb98
+0 @S146@ SOUR
+1 TITL Doop Samuel de Jong, Pieterskerk, Leiden 2-6-1702 (Erfgoed Leiden, archief 1004, inventaris 226)
+1 PUBL https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/fbb4c624-2f46-058b-e51e-fc06c097390a
+0 @S147@ SOUR
+1 TITL Ondertrouw de Jongh × Besijn, Leiden 23-7-1701 (Erfgoed Leiden, archief 1004, inventaris 27)
+1 PUBL https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/5b9e6407-4a64-cf22-fa43-4bcf1ffe5eb3
+0 @S148@ SOUR
+1 TITL Ondertrouw Schoute × Jacobs, Leiden 25-5-1686 (Erfgoed Leiden, archief 1004, inventaris 24)
+1 PUBL https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/8c89ad6f-38d8-60a9-148e-6b585e55103a
+0 @S149@ SOUR
+1 TITL Notariële akte erfgenamen Barbara Gootschalk, Leiden 10-11-1682 (Erfgoed Leiden, archief 0506, inventaris 1244, akte 95)
+1 PUBL https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/eaf482e3-e309-710a-1060-b4eb07818072
+0 @S150@ SOUR
+1 TITL Doop Katrina Besijn, Hooglandse Kerk, Leiden 25-12-1680 (Erfgoed Leiden, archief 1004, inventaris 240)
+1 PUBL https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/7ae83d89-0255-3df8-f876-d13f15a094be
+0 @S151@ SOUR
+1 TITL Doop Jacobus Besijn, Pieterskerk, Leiden 30-11-1678 (Erfgoed Leiden, archief 1004, inventaris 223)
+1 PUBL https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/ca0c7310-1dcd-f2d1-2f8b-b519a4f5f364
+0 @S152@ SOUR
+1 TITL Doop Joannes Besijn, Pieterskerk, Leiden 19-2-1676 (Erfgoed Leiden, archief 1004, inventaris 223)
+1 PUBL https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/20543ea2-3fa2-bb0b-3d7d-099b40cf7f51
+0 @S153@ SOUR
+1 TITL Doop Maria Besijn, Hooglandse Kerk, Leiden 15-1-1673 (Erfgoed Leiden, archief 1004, inventaris 238)
+1 PUBL https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/c765a830-c3ba-2f50-0a74-b187da491c36
+0 @S154@ SOUR
+1 TITL Doop Jacobus Besijn, Hooglandse Kerk, Leiden 28-6-1671 (Erfgoed Leiden, archief 1004, inventaris 238)
+1 PUBL https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/0e4e34ef-6245-ff45-82a3-b26894ddb434
+0 @S155@ SOUR
+1 TITL Ondertrouw Besijn × de Roseau, Leiden 31-3-1656 (Erfgoed Leiden, archief 1004, inventaris 15)
+1 PUBL https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/798fb724-3032-2f45-eb8f-29f390682edc
+0 @S156@ SOUR
+1 TITL Doop Samuel Vosijn, Hooglandse Kerk, Leiden 27-3-1646 (Erfgoed Leiden, archief 1004, inventaris 235)
+1 PUBL https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/c7037cf7-a06d-b6c8-510e-c556ff3ed76c
+0 @S157@ SOUR
+1 TITL Notariële akten Adriaen Vosijn, Leiden 14-9-1639 (Erfgoed Leiden, archief 0506, inventaris 271, akten 57 en 58)
+1 PUBL https://collecties.erfgoedleiden.nl/collecties/archieven/archievenoverzicht/01585301-49de-36c0-87b2-c7fdbe5bd4dc
+0 @S158@ SOUR
+1 TITL Ondertrouw Vosijn × Gootschalk, Leiden 26-4-1630 (Erfgoed Leiden, archief 1004, inventaris 10)
+1 PUBL https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/0303d201-712c-ddc9-7292-9c9e9b4d5c83
+0 @S159@ SOUR
+1 TITL Inschrijving van Adriaen Vosijn als poorter, Leiden 10-10-1622 (Erfgoed Leiden, archief 0501A, inventaris 1267, blad 148v)
+0 @S160@ SOUR
+1 TITL Ondertrouw Vosijn × Victoors, Leiden 1-6-1605 (Erfgoed Leiden, archief 1004, inventaris 6)
+1 PUBL https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/8a0eb81c-6661-82e6-8e20-136206c3ee21
+0 @S161@ SOUR
+1 TITL Ondertrouw Vosijn × Blommaerts, Leiden 17-10-1603 (Erfgoed Leiden, archief 1004, inventaris 5)
+1 PUBL https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/74b403e6-a93a-8d9f-9f6d-0baaac385792
+0 @S162@ SOUR
+1 TITL Leidse doop- en trouwboeken, index op Vosijn (Erfgoed Leiden)
+1 PUBL https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/persons?rows=100&ss=%7B%22q%22:%22Vosijn%22%7D
+0 @S163@ SOUR
+1 TITL Stamboom van de familie Sierag op Mijn Stambomen
+1 PUBL https://www.mijnstambomen.nl/leiden/sirag.htm
+0 @S164@ SOUR
+1 TITL Doopboek Oud-Loosdrecht 1797-1808, index van Frans Teutscher
+1 PUBL https://vpnd.nl/bronnen/nh/oudloosdrecht/oud-loosdrecht_index_ref-dopen-1797-1808.pdf
+0 @S165@ SOUR
+1 TITL Doopboek Oud-Loosdrecht 1785-1797, index van Frans Teutscher
+1 PUBL https://vpnd.nl/bronnen/nh/oudloosdrecht/oud-loosdrecht_index_ref-dopen-1785-1797.pdf
+0 @S166@ SOUR
+1 TITL Doopboek Oud-Loosdrecht 1764-1775, index van Frans Teutscher
+1 PUBL https://vpnd.nl/bronnen/nh/oudloosdrecht/oud-loosdrecht_index_ref-dopen-1764-1775.pdf
+0 @S167@ SOUR
+1 TITL Doopboek Oud-Loosdrecht 1750-1764, index van Frans Teutscher
+1 PUBL https://vpnd.nl/bronnen/nh/oudloosdrecht/oud-loosdrecht_index_ref-dopen-1750-1764.pdf
+0 @S168@ SOUR
+1 TITL Doopboek Oud-Loosdrecht 1713-1716
+1 PUBL https://vpnd.nl/bronnen/nh/oudloosdrecht/oudloosdrecht_doop_17131716.pdf
+0 @S169@ SOUR
+1 TITL Doopboek Oud-Loosdrecht 1709-1713
+1 PUBL https://vpnd.nl/bronnen/nh/oudloosdrecht/oudloosdrecht_doop_17091713.pdf
+0 @S170@ SOUR
+1 TITL Trouwboek Oud-Loosdrecht 1776-1814, index van Frans Teutscher
+1 PUBL https://vpnd.nl/bronnen/nh/oudloosdrecht/oud-loosdrecht_index_ref-trouwen-1776-1814.pdf
+0 @S171@ SOUR
+1 TITL Trouwboek Oud-Loosdrecht 1710-1776, index van Frans Teutscher
+1 PUBL https://vpnd.nl/bronnen/nh/oudloosdrecht/oud-loosdrecht_index_ref-trouwen-1710-1776.pdf
+0 @S172@ SOUR
+1 TITL Trouwboek Oud-Loosdrecht 1692-1710
+1 PUBL https://vpnd.nl/bronnen/nh/oudloosdrecht/oudloosdrecht_tr_1692-1710.pdf
+0 @S173@ SOUR
+1 TITL Doopboek Nieuw-Loosdrecht 1682-1688
+1 PUBL https://vpnd.nl/bronnen/nh/nw_loosdrecht/nw_loosdrecht_doop_16821688.pdf
+0 @S174@ SOUR
+1 TITL Doopboek Nieuw-Loosdrecht 1676-1682
+1 PUBL https://vpnd.nl/bronnen/nh/nw_loosdrecht/nw_loosdrecht_doop_16761682.pdf
 0 @S500001@ SOUR
 1 _UPD 29 DEC 2026 02:55:38 GMT -0600 
 1 AUTH aukje de vries

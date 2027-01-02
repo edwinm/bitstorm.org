@@ -19,7 +19,11 @@
     { cijfer: 'VI', titel: 'Oudouders', man: 'Oudvader', vrouw: 'Oudmoeder' },
     { cijfer: 'VII', titel: 'Oudgrootouders', man: 'Oudgrootvader', vrouw: 'Oudgrootmoeder' },
     { cijfer: 'VIII', titel: 'Oudovergrootouders', man: 'Oudovergrootvader', vrouw: 'Oudovergrootmoeder' },
-    { cijfer: 'IX', titel: 'Oudbetovergrootouders', man: 'Oudbetovergrootvader', vrouw: 'Oudbetovergrootmoeder' }
+    { cijfer: 'IX', titel: 'Oudbetovergrootouders', man: 'Oudbetovergrootvader', vrouw: 'Oudbetovergrootmoeder' },
+    { cijfer: 'X', titel: 'Stamouders', man: 'Stamvader', vrouw: 'Stammoeder' },
+    { cijfer: 'XI', titel: 'Stamgrootouders', man: 'Stamgrootvader', vrouw: 'Stamgrootmoeder' },
+    { cijfer: 'XII', titel: 'Stamovergrootouders', man: 'Stamovergrootvader', vrouw: 'Stamovergrootmoeder' },
+    { cijfer: 'XIII', titel: 'Stambetovergrootouders', man: 'Stambetovergrootvader', vrouw: 'Stambetovergrootmoeder' }
   ];
 
   const TAKKEN = { 4: 'nijland', 5: 'joosten', 6: 'jubels', 7: 'jurgens' };
@@ -98,7 +102,9 @@
   // Straal per generatie: binnenrand en buitenrand, met lettergrootte.
   const RINGEN = [null, [0, 74, 15], [74, 134, 15.5], [134, 204, 15], [204, 294, 14.5], [294, 396, 14],
     [396, 516, 14], [516, 632, 13.5], [632, 790, 14], [790, 960, 14]];
-  const KADER = { x: -600, y: -640, breedte: 1200, hoogte: 1586 };
+  const KADER = { x: -600, y: -970, breedte: 1200, hoogte: 1916 };
+  // Oudere voorouders hebben geen ring, want hun vak zou te smal zijn. Zij staan alleen in de lijst.
+  const inDiagram = nummers.filter(nr => generatie(nr) < RINGEN.length);
 
   const svgEl = (naam, eigenschappen = {}, ...inhoud) => {
     const element = document.createElementNS(SVG, naam);
@@ -240,8 +246,8 @@
         svgEl('path', { d: vakPad(nr) }), vakTekst(nr, [{ tekst: 'onbekend', klasse: 'jaren' }])));
     }
 
-    for (const nr of nummers) {
-      const inRing = nummers.filter(n => generatie(n) === generatie(nr));
+    for (const nr of inDiagram) {
+      const inRing = inDiagram.filter(n => generatie(n) === generatie(nr));
       // Het label begint met precies de zichtbare tekst, zodat spraakbediening het vak herkent (WCAG 2.5.3).
       const regels = regelsVoor(nr);
       const zichtbaar = regels.map(regel => regel.tekst).join(' ');
@@ -293,17 +299,23 @@
     vak.setAttribute('tabindex', '0');
   }
 
+  /** Het vak van deze persoon. Staat die niet in het diagram, dan het vak van de oudste nazaat die er wel in staat. */
+  function vakVoor(nr) {
+    while (!vakken.has(nr)) nr >>= 1;
+    return vakken.get(nr);
+  }
+
   function buurvak(nr, toets) {
-    const ring = nummers.filter(n => generatie(n) === generatie(nr));
+    const ring = inDiagram.filter(n => generatie(n) === generatie(nr));
     const plek = ring.indexOf(nr);
     switch (toets) {
-      case 'ArrowUp': return [2 * nr, 2 * nr + 1].find(n => personen[n]);
+      case 'ArrowUp': return [2 * nr, 2 * nr + 1].find(n => vakken.has(n));
       case 'ArrowDown': return nr > 1 ? nr >> 1 : undefined;
       // Rechts is met de klok mee; de nummers lopen tegen de klok in.
       case 'ArrowRight': return ring.length > 1 ? ring.at(plek - 1) : undefined;
       case 'ArrowLeft': return ring.length > 1 ? ring[(plek + 1) % ring.length] : undefined;
       case 'Home': return 1;
-      case 'End': return nummers.at(-1);
+      case 'End': return inDiagram.at(-1);
     }
   }
 
@@ -326,10 +338,13 @@
   /** Markeer de gekozen persoon en de lijn terug naar het midden. */
   function markeer(nr) {
     for (const [n, vak] of vakken) vak.setAttribute('aria-selected', String(n === nr));
-    maakTabstop(vakken.get(nr));
+    maakTabstop(vakVoor(nr));
     const lijn = [];
-    for (let n = nr >> 1; n >= 1; n >>= 1) lijn.push(svgEl('path', { d: vakPad(n), class: 'accent-lijn' }));
-    accenten.replaceChildren(...lijn, svgEl('path', { d: vakPad(nr), class: 'accent-keuze' }));
+    for (let n = nr >> 1; n >= 1; n >>= 1) {
+      if (vakken.has(n)) lijn.push(svgEl('path', { d: vakPad(n), class: 'accent-lijn' }));
+    }
+    accenten.replaceChildren(...lijn);
+    if (vakken.has(nr)) accenten.append(svgEl('path', { d: vakPad(nr), class: 'accent-keuze' }));
     for (const rij of document.querySelectorAll('.rij')) {
       rij.classList.toggle('rij--gekozen', Number(rij.dataset.nr) === nr);
     }
@@ -433,8 +448,10 @@
   const partnernaam = partner => typeof partner === 'number' ? persoonslink(partner) : partner?.naam;
 
   function gezinnenVan(nr) {
+    // Sorteer vanaf het eerste jaartal, zodat ook 'vóór 28 juni 1671' op de goede plek komt.
+    const sleutel = ({ tr }) => tr?.[0].match(/\d{4}.*/)?.[0] ?? '';
     return gezinnen.filter(g => g.man === nr || g.vrouw === nr)
-      .sort((a, b) => (a.tr?.[0] ?? '').localeCompare(b.tr?.[0] ?? ''));
+      .sort((a, b) => sleutel(a).localeCompare(sleutel(b)));
   }
 
   const fotobeeld = ({ src, alt, breedte, hoogte, bijschrift }) => el('span', { class: 'portret' },
@@ -769,7 +786,7 @@
   }
 
   function naarVorigePlek() {
-    const doel = teruggang?.isConnected && teruggang !== document.body ? teruggang : vakken.get(huidig ?? 1);
+    const doel = teruggang?.isConnected && teruggang !== document.body ? teruggang : vakVoor(huidig ?? 1);
     doel.focus({ preventScroll: true });
     doel.scrollIntoView({ block: 'nearest', inline: 'nearest' });
   }
@@ -817,7 +834,10 @@
         el('li', { class: `tak-${tak(nr)}` }, persoonslink(nr),
           el('span', { class: 'detail' }, soort === 'naam' ? `${nr}. ${verwantschap(nr)}` : `${soort}: ${tekst}`))));
       const aantal = resultaten.length;
-      const meer = aantal > TOON ? ` De eerste ${TOON} staan hier; alle zijn geel in het diagram.` : '';
+      const geel = resultaten.every(({ nr }) => vakken.has(nr))
+        ? 'alle zijn geel in het diagram'
+        : 'in het diagram zijn de treffers geel, maar generatie X en ouder staat alleen in de lijst';
+      const meer = aantal > TOON ? ` De eerste ${TOON} staan hier; ${geel}.` : '';
       const melding = `${aantal === 1 ? '1 persoon' : `${aantal || 'Geen'} personen`} gevonden.${meer}`;
       if (vraag.length >= 2 && (!aantal || meer)) lijst.append(el('li', { class: 'zoeken__meer' }, melding));
       status.textContent = vraag.length < 2 ? '' : melding;

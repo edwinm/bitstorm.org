@@ -712,6 +712,7 @@ window.KWARTIERSTAAT = {
     63: {
       voornamen: 'Geertruij', achternaam: 'Haselaar',
       geb: ['1801-08-04', 'Oud-Loosdrecht'],
+      ged: ['1801-08-09', 'Oud-Loosdrecht'],
       ovl: ['1853-09-29', 'Amsterdam', 'volgens de boedelpapieren van haar man; het bevolkingsregister noemt november 1853'],
       beroep: 'dienstbode',
       woonde: ['Rozengracht, Amsterdam'],
@@ -720,7 +721,7 @@ window.KWARTIERSTAAT = {
         'Haar jongste zoon Willem was negen toen zij stierf. Haar man hertrouwde binnen acht maanden.'
       ],
       documenten: ['huwelijk1829'],
-      bronnen: ['h1829', 'br15a', 'br62', 'boe62']
+      bronnen: ['h1829', 'br15a', 'br62', 'boe62', 'old1797']
     },
 
     /* Generatie VII: oudgrootouders */
@@ -793,21 +794,24 @@ window.KWARTIERSTAAT = {
       bronnen: ['ot96', 'h1816', 'mh2', 'fs97']
     },
     98: {
-      voornamen: 'Jan', achternaam: 'Hoogendorp',
+      voornamen: 'Jan', achternaam: 'Hoogendorp', ook: 'Jan Hogendorp',
       ovl: ['vóór 11 december 1816'],
       bijzonderheden: [
+        'Bij de doop van zijn zoon Nanning in 1779 waren Nanning Hogendorp en Lijsebet van Slingerland getuige. Misschien waren zij Jans ouders.',
         'Liet op 23 januari 1793 in de Noorderkerk in Amsterdam een tweeling dopen: Isaak Sierag en Pieternella Christina.',
         'Was al overleden toen Pieternella Christina in 1816 trouwde.'
       ],
-      bronnen: ['d1793', 'h1816']
+      bronnen: ['ot98', 'd1779', 'd1793', 'h1816']
     },
     99: {
-      voornamen: 'Kristina', achternaam: 'Sierag', ook: 'Christina Sierag',
+      voornamen: 'Kristina', achternaam: 'Sierag', ook: 'Christina Sierag of Sirag',
+      ged: ['1758-07-20', 'Hooglandse Kerk, Leiden'],
       bijzonderheden: [
+        'Bij haar ondertrouw in 1779 staat dat zij uit Leiden kwam en dat Catrina Witmans haar moeder was.',
         'Kreeg op 20 januari 1793 een tweeling. De jongen kreeg haar achternaam als tweede voornaam: Isaak Sierag.',
         'De huwelijksakte van haar dochter uit 1816 noemt haar overleden, maar ook aanwezig. Waarschijnlijk is een van de twee een vergissing.'
       ],
-      bronnen: ['d1793', 'h1816']
+      bronnen: ['ld1758', 'ot98', 'd1779', 'd1793', 'h1816']
     },
     104: {
       voornamen: 'Dirck', achternaam: 'Beekman', ook: 'Dirk Beekman',
@@ -875,8 +879,27 @@ window.KWARTIERSTAAT = {
       bijzonderheden: ['Gaf in 1829 samen met haar man schriftelijk toestemming voor het huwelijk van haar zoon in Amsterdam.'],
       bronnen: ['h1829']
     },
-    126: { voornamen: 'Aalbert', achternaam: 'Haselaar', ovl: ['vóór 25 maart 1829'], bijzonderheden: ['Was al overleden toen zijn dochter Geertruij in 1829 trouwde.'], bronnen: ['h1829'] },
-    127: { voornamen: 'Wijntje', achternaam: 'Pos', ovl: ['vóór 25 maart 1829'], bijzonderheden: ['Was al overleden toen haar dochter Geertruij in 1829 trouwde.'], bronnen: ['h1829'] },
+    126: {
+      voornamen: 'Aalbert', achternaam: 'Haselaar', ook: 'Albert Haselaar',
+      ovl: ['vóór 25 maart 1829'],
+      woonde: ['Oud-Loosdrecht'],
+      bijzonderheden: [
+        'Kwam waarschijnlijk uit Blaricum. Was weduwnaar toen hij in 1789 met Wijntje Pos trouwde.',
+        'Was al overleden toen zijn dochter Geertruij in 1829 trouwde.'
+      ],
+      bronnen: ['olt1776', 'old1785', 'old1797', 'h1829']
+    },
+    127: {
+      voornamen: 'Wijntje', achternaam: 'Pos',
+      ged: ['1760-07', 'Oud-Loosdrecht', 'de dag is niet te lezen'],
+      ovl: ['tussen 17 juli 1808 en 25 maart 1829'],
+      woonde: ['Oud-Loosdrecht'],
+      bijzonderheden: [
+        'Was op 17 juli 1808 in Oud-Loosdrecht nog getuige bij een doop.',
+        'Was al overleden toen haar dochter Geertruij in 1829 trouwde.'
+      ],
+      bronnen: ['old1750', 'olt1776', 'old1785', 'old1797', 'h1829']
+    },
 
     /* Generatie VIII: oudovergrootouders */
     186: {
@@ -924,6 +947,44 @@ window.KWARTIERSTAAT = {
       voornamen: 'Hester', achternaam: 'van Riensdijk', woonde: ['Amsterdam'], onbevestigd: true,
       bronnen: ['mh2', 'fs195']
     },
+    198: {
+      voornamen: 'Isaak', achternaam: 'Sirag', ook: 'Isaac Sirag of Sierag',
+      ged: ['1726-01-27', 'Hooglandse Kerk, Leiden'],
+      beroep: 'wolwasser',
+      woonde: ['Langegracht, Leiden (1748)'],
+      bijzonderheden: [
+        'Het doopboek schrijft zijn naam als Isaack Zievraij. Getuigen waren zijn grootvader Isaack de Jongh en diens vrouw Geertruijdt Lamars.',
+        'Zijn vader Pieter was in 1748 getuige bij de ondertrouw.'
+      ],
+      bronnen: ['ld1726', 'lo1748', 'ld1758', 'sierag']
+    },
+    199: {
+      voornamen: 'Catharina', achternaam: 'Witmans', ook: 'Catrina Witmans',
+      geb: [null, 'Leiden'],
+      woonde: ['Koppenhinksteeg, Leiden (1748)'],
+      bijzonderheden: [
+        'Haar moeder Stijntie Kleijnenbergh was in 1748 getuige bij de ondertrouw.',
+        'Volgens de stamboom Sierag is zij op 22 juli 1727 in Leiden gedoopt als dochter van Isaak Witmans. Die doop is nog niet nagekeken.'
+      ],
+      bronnen: ['lo1748', 'ld1758', 'ot98', 'sierag']
+    },
+    254: {
+      voornamen: 'Markus Jacobsz', achternaam: 'Pos',
+      ovl: ['na 13 november 1774'],
+      woonde: ['Oud-Loosdrecht'],
+      bijzonderheden: ['Jacobsz betekent: zoon van Jacob. Zijn doop en zijn ouders zijn nog niet gezocht.'],
+      bronnen: ['olt1710', 'old1750', 'old1764']
+    },
+    255: {
+      voornamen: 'Annetje Jans', achternaam: 'Dorland',
+      ovl: ['na 13 november 1774'],
+      woonde: ['Oud-Loosdrecht'],
+      bijzonderheden: [
+        'Jans betekent: dochter van Jan. Zij kwam uit Oud-Loosdrecht. Haar doop is niet gevonden.',
+        'Haar ouders zijn waarschijnlijk Jan Dirksz Dorland en Aaltje Adriaans Meijers. Zij noemde twee dochters Aaltje en Jantje. Bij de dopen van haar kinderen waren Jans tweede vrouw en waarschijnlijk zijn zus getuige.'
+      ],
+      bronnen: ['olt1710', 'old1750', 'old1764']
+    },
 
     /* Generatie IX: oudbetovergrootouders */
     372: {
@@ -970,6 +1031,201 @@ window.KWARTIERSTAAT = {
       woonde: ['Haren bij Megen'],
       documenten: ['trouw1697'],
       bronnen: ['h1697', 'd1700', 'd1701h', 'h1701']
+    },
+    396: {
+      voornamen: 'Pieter', achternaam: 'Sirag', ook: 'Pieter Sirach',
+      ged: ['1702-08-30', 'Pieterskerk, Leiden'],
+      ovl: ['na 9 november 1748'],
+      beroep: 'lakenwerker',
+      woonde: ['Middelstegracht, Leiden (1725)', 'Oude Voldersgracht, Leiden (1731)'],
+      bijzonderheden: [
+        'Het doopboek noemt zijn ouders Gabriel Andriesz en Anna Tregele. Gabriel Sirag was later getuige bij zijn beide ondertrouwen.',
+        'Was in 1748 getuige bij de ondertrouw van zijn zoon Isaak.'
+      ],
+      bronnen: ['ld1702p', 'lo1725', 'lo1731', 'lo1748', 'sierag']
+    },
+    397: {
+      voornamen: 'Eva', achternaam: 'de Jong', ook: 'Eva de Jongh',
+      ged: ['1705-07-14', 'Hooglandse Kerk, Leiden'],
+      ovl: ['vóór 13 oktober 1731'],
+      woonde: ['Middelstegracht, Leiden (1725)'],
+      bijzonderheden: ['Bij haar ondertrouw in 1725 was Geertruit Lamars getuige. Dat was haar stiefmoeder, met wie haar vader in 1716 in ondertrouw was gegaan.'],
+      bronnen: ['ld1705', 'lo1725', 'ld1726', 'lo1731']
+    },
+    510: {
+      voornamen: 'Jan Dirksz', achternaam: 'Dorland',
+      uitleg: 'Hij is waarschijnlijk de vader van Annetje Jans Dorland. Het bewijs is indirect: haar doop is niet gevonden.',
+      ged: ['1712-12-11', 'Oud-Loosdrecht'],
+      ovl: ['na 11 maart 1764'],
+      woonde: ['Oud-Loosdrecht'],
+      bijzonderheden: ['Dirksz betekent: zoon van Dirk. Zijn moeder stierf jong: in januari 1714 was zijn vader al weduwnaar en ging hij hertrouwen.'],
+      bronnen: ['old1709', 'olt1710', 'old1750']
+    },
+    511: {
+      voornamen: 'Aaltje Adriaans', achternaam: 'Meijers', ook: 'Aaltje Aris Meijers',
+      uitleg: 'Zij is waarschijnlijk de moeder van Annetje Jans Dorland. Het bewijs is indirect: Annetjes doop is niet gevonden.',
+      ged: ['1715-07-07', 'Oud-Loosdrecht'],
+      ovl: ['tussen 2 december 1753 en 5 februari 1758'],
+      woonde: ['Oud-Loosdrecht'],
+      bijzonderheden: ['Getuige bij haar doop was Willemtje Pieters de Noij, waarschijnlijk een zus van haar moeder.'],
+      bronnen: ['old1713', 'olt1710', 'old1750']
+    },
+
+    /* Generatie X: stamouders. Vanaf hier staan de voorouders alleen in de lijst, niet in het diagram. */
+    794: {
+      voornamen: 'Isack', achternaam: 'de Jongh', ook: 'Isaac de Jong',
+      geb: [null, 'Leiden'],
+      ovl: ['tussen 27 januari 1726 en 11 januari 1738'],
+      beroep: 'lakenwerker',
+      woonde: ['Oostwestgracht, Leiden (1701)', 'Knottersteeg, Leiden (1716)'],
+      bijzonderheden: [
+        'Zijn vader Abraham de Jongh was in 1701 getuige bij de ondertrouw.',
+        'Bij zijn ondertrouw in 1716 had hij één kind.',
+        'Was in 1726 getuige bij de doop van zijn kleinzoon Isaak Sirag.'
+      ],
+      bronnen: ['lo1701', 'ld1705', 'lo1716', 'ld1726', 'lo1738']
+    },
+    795: {
+      voornamen: 'Maria', achternaam: 'Besijn',
+      ged: ['1673-01-15', 'Hooglandse Kerk, Leiden'],
+      ovl: ['tussen 8 november 1711 en 13 november 1716'],
+      woonde: ['Raamsteeg, Leiden (1701)'],
+      bijzonderheden: [
+        'Haar grootmoeder Katalijntje Goodschalk was getuige bij haar doop.',
+        'Haar moeder Eva Jacobs was in 1701 getuige bij haar ondertrouw.'
+      ],
+      bronnen: ['ld1673', 'lo1701', 'ld1702s', 'ld1705', 'ld1708', 'ld1711', 'lo1716']
+    },
+    1020: {
+      voornamen: 'Dirk Vreke', achternaam: 'Dorland',
+      uitleg: 'Hij is waarschijnlijk een voorouder. Dat hangt af van één stap: dat Jan Dirksz Dorland de vader van Annetje Jans Dorland was.',
+      ovl: ['na januari 1714'],
+      woonde: ['Oud-Loosdrecht'],
+      bijzonderheden: ['Vreke betekent: zoon van Vreek. Dat is een korte vorm van Frederik.'],
+      bronnen: ['olt1710', 'old1709']
+    },
+    1021: {
+      voornamen: 'Annetje Jans', achternaam: 'Hage',
+      uitleg: 'Zij is waarschijnlijk een voorouder. Dat hangt af van één stap: dat Jan Dirksz Dorland de vader van Annetje Jans Dorland was.',
+      ovl: ['tussen 11 december 1712 en januari 1714'],
+      woonde: ['Oud-Loosdrecht'],
+      bijzonderheden: ['Annetje Dorland is waarschijnlijk naar haar genoemd.'],
+      bronnen: ['olt1710', 'old1709']
+    },
+    1022: {
+      voornamen: 'Arie Meijertsz', achternaam: 'Meijers', ook: 'Adriaan Meijers',
+      uitleg: 'Hij is waarschijnlijk een voorouder. Dat hangt af van één stap: dat Aaltje Meijers de moeder van Annetje Jans Dorland was.',
+      ovl: ['na 3 februari 1737'],
+      woonde: ['Oud-Loosdrecht'],
+      bronnen: ['olt1692', 'old1709', 'old1713', 'olt1710']
+    },
+    1023: {
+      voornamen: 'Rijkje Pieters', achternaam: 'de Noij',
+      uitleg: 'Zij is waarschijnlijk een voorouder. Dat hangt af van één stap: dat Aaltje Meijers de moeder van Annetje Jans Dorland was.',
+      ged: ['1682-02-11', 'Nieuw-Loosdrecht', 'waarschijnlijk'],
+      ovl: ['vóór 3 februari 1737'],
+      woonde: ['Nieuw-Loosdrecht (voor haar huwelijk)', 'Oud-Loosdrecht'],
+      bijzonderheden: [
+        'Haar doop is waarschijnlijk die van Rijck, kind van Pieter Dircksz de Nooij. Het doopboek zegt niet of het een jongen of een meisje was.',
+        'Toen haar man in 1737 hertrouwde, schreef men haar voornaam anders. Die is slecht te lezen, misschien Lijsje.'
+      ],
+      bronnen: ['olt1692', 'nld1676', 'old1713', 'olt1710']
+    },
+
+    /* Generatie XI: stamgrootouders */
+    1590: {
+      voornamen: 'Samuel', achternaam: 'Besijn', ook: 'Samuel Vosijn',
+      ged: ['1646-03-27', 'Hooglandse Kerk, Leiden', 'waarschijnlijk'],
+      ovl: ['tussen 10 november 1682 en 25 mei 1686'],
+      bijzonderheden: [
+        'Het doopboek schrijft Samuel Vosijn. Vosijn en Besijn zijn dezelfde naam: ook zijn broer Adriaen en zijn vader Jan komen met beide namen voor.',
+        'Erfde in 1682 met zijn broers en zussen van hun tante Barbara Gootschalk. Die akte noemt zijn ouders. Samuel tekende zelf.'
+      ],
+      bronnen: ['ld1646', 'ld1673', 'ln1682', 'lo1686', 'lo1656']
+    },
+    1591: {
+      voornamen: 'Eva Jacobs', achternaam: 'Terie', ook: 'Eva Terio of Ferje',
+      ovl: ['na 2 juni 1702'],
+      woonde: ['Koepoortsgracht, Leiden (1686)', 'Raamsteeg, Leiden (1701)'],
+      bijzonderheden: [
+        'Jacobs betekent: dochter van Jacob. Alleen de doopboeken noemen haar achternaam, steeds anders gespeld. Waar zij vandaan kwam, is niet bekend.',
+        'Was in 1702 nog getuige bij de doop van haar kleinzoon Samuel de Jong.'
+      ],
+      bronnen: ['ld1671', 'ld1673', 'ld1676', 'ld1678', 'ld1680', 'lo1686', 'lo1701', 'ld1702s']
+    },
+    2046: {
+      voornamen: 'Pieter Dircksz', achternaam: 'de Nooij',
+      uitleg: 'Hij is waarschijnlijk de vader van Rijkje Pieters de Noij. Het bewijs is indirect: haar vadersnaam, haar herkomst en de doop van Rijck in 1682.',
+      woonde: ['Nieuw-Loosdrecht'],
+      bronnen: ['nld1676', 'nld1682']
+    },
+    2047: {
+      voornamen: 'Aeltie', achternaam: 'Adriaens',
+      uitleg: 'Zij is waarschijnlijk de moeder van Rijkje Pieters de Noij. Het bewijs is indirect.',
+      woonde: ['Nieuw-Loosdrecht'],
+      bijzonderheden: ['Adriaens betekent: dochter van Adriaen. Een achternaam is niet bekend.'],
+      bronnen: ['nld1676', 'nld1682']
+    },
+
+    /* Generatie XII: stamovergrootouders */
+    3180: {
+      voornamen: 'Jan', achternaam: 'Vosijn', ook: 'Jan Besijn',
+      ovl: ['vóór 10 november 1682'],
+      beroep: 'saaiwerker',
+      woonde: ['Kijfhoekstraat, Leiden (1630)', 'St. Jacobsgracht, Leiden (1656)'],
+      bijzonderheden: [
+        'Een saaiwerker maakte saai, een lichte wollen stof.',
+        'Bij de ondertrouw van zijn zoon Adriaen Besijn in 1656 staat ‘Jan Vosijn sijn Vader’. Zo is te zien dat Vosijn en Besijn dezelfde naam zijn.'
+      ],
+      bronnen: ['lo1630', 'ld1646', 'lo1656', 'ln1682', 'lvosijn']
+    },
+    3181: {
+      voornamen: 'Cathalijna', achternaam: 'Gootschalk', ook: 'Katalijntje Goodschalk',
+      ovl: ['tussen 15 januari 1673 en 10 november 1682'],
+      woonde: ['Kijfhoekstraat, Leiden (1630)'],
+      bijzonderheden: [
+        'Was in 1673 getuige bij de doop van haar kleindochter Maria Besijn.',
+        'Haar zus Barbara liet haar erfenis na aan de kinderen van Cathalijna en Jan.'
+      ],
+      bronnen: ['lo1630', 'ld1673', 'ln1682']
+    },
+
+    /* Generatie XIII: stambetovergrootouders */
+    6360: {
+      voornamen: 'Adriaen', achternaam: 'Vosijn', ook: 'Ariaen Voisijn',
+      geb: ['ca. 1579', 'Hondschoote'],
+      ovl: ['na 14 september 1639'],
+      beroep: 'saaiwerker, later saaidrapier',
+      woonde: ['Kijfhoekstraat, Leiden (1630)'],
+      bijzonderheden: [
+        'De ondertrouw van 1630 noemt hem als vader van Jan. Waarschijnlijk is hij de Adriaen Vosijn uit Hondschoote die in 1603 in Leiden trouwde: naam, vak en straat zijn gelijk.',
+        'Een saaidrapier liet saai maken, een lichte wollen stof, en verkocht die.',
+        'Werd op 10 oktober 1622 poorter (burger) van Leiden. Hij tekende met een A.'
+      ],
+      verhaal: {
+        titel: 'Uit Vlaanderen naar Leiden',
+        alineas: [
+          'In de familie gaat het verhaal dat er Hugenoten onder de voorouders waren. Dat past het best bij Adriaen. Zijn geboorteplaats Hondschoote ligt nu in Frankrijk, maar hoorde toen bij Vlaanderen.',
+          'Hondschoote was bekend om zijn saai. Veel wevers vertrokken door oorlog en geloofsvervolging, en een deel ging naar Leiden. Adriaen was daar in 1603. Dat is ruim tachtig jaar voordat de meeste Hugenoten naar Nederland kwamen.',
+          'Strikt genomen was hij dus geen Hugenoot, maar een Vlaming. Of hij om zijn geloof vertrok, staat in geen akte. Zijn beide huwelijken staan wel in de ondertrouwboeken van de gereformeerde kerk.'
+        ]
+      },
+      bronnen: ['lo1603', 'lo1605', 'lp1622', 'lo1630', 'ln1639']
+    },
+    6361: {
+      voornamen: 'Neeltgen', achternaam: 'Victoors',
+      uitleg: 'Zij is waarschijnlijk de moeder van Jan Vosijn. Dat is niet bewezen: Jan kan ook uit het eerste huwelijk van Adriaen zijn.',
+      geb: [null, 'Beveren, Vlaanderen'],
+      woonde: ['Leiden'],
+      bijzonderheden: ['Haar moeder Janneken Victoors was in 1605 getuige bij de ondertrouw.'],
+      bronnen: ['lo1605']
+    },
+    6363: {
+      voornamen: 'Janneken', achternaam: 'Godtschalck',
+      ovl: ['na 26 april 1630'],
+      woonde: ['Kijfhoekstraat, Leiden (1630)'],
+      bijzonderheden: ['Was in 1630 getuige bij de ondertrouw van haar dochter Cathalijna. Het is niet bekend of Godtschalck haar eigen naam was of die van haar man.'],
+      bronnen: ['lo1630']
     }
   },
 
@@ -1312,7 +1568,8 @@ window.KWARTIERSTAAT = {
       { naam: 'Hermanus van der Heijden', ged: ['1782-09-29', 'Appeltern'] }
     ] },
     { man: 96, vrouw: 97, tr: ['1797-04-14', 'Amsterdam', 'datum van de ondertrouw'], kinderen: [{ nr: 48 }] },
-    { man: 98, vrouw: 99, kinderen: [
+    { man: 98, vrouw: 99, tr: ['1779-01-15', 'Amsterdam', 'datum van de ondertrouw'], kinderen: [
+      { naam: 'Nanning Hogendorp', ged: ['1779-11-07', 'Westerkerk, Amsterdam'] },
       { nr: 49 },
       { naam: 'Isaak Sierag Hoogendorp', geb: ['1793-01-20', 'Amsterdam'], ged: ['1793-01-23', 'Noorderkerk, Amsterdam'],
         toelichting: 'Tweelingbroer van Pieternella Christina.' }
@@ -1334,7 +1591,15 @@ window.KWARTIERSTAAT = {
     { man: 120, vrouw: 121, kinderen: [{ nr: 60 }] },
     { man: 122, vrouw: 123, kinderen: [{ nr: 61 }] },
     { man: 124, vrouw: 125, kinderen: [{ nr: 62 }] },
-    { man: 126, vrouw: 127, kinderen: [{ nr: 63 }] },
+    { man: 126, vrouw: { naam: 'Hendrikje Man' }, kinderen: [
+      { naam: 'Vrouwtje Haselaar', ged: ['1788-03-16', 'Oud-Loosdrecht'] }
+    ] },
+    { man: 126, vrouw: 127, tr: ['1789-08-02', 'Oud-Loosdrecht'], kinderen: [
+      { naam: 'Lambertje Haselaar', ged: ['1792-07-19', 'Oud-Loosdrecht'] },
+      { naam: 'Annetje Haselaar', geb: ['1794-09-09'], ged: ['1794-09-14', 'Oud-Loosdrecht'] },
+      { naam: 'Annetje Haselaar', geb: ['1798-04-10'], ged: ['1798-04-15', 'Oud-Loosdrecht'] },
+      { nr: 63 }
+    ] },
     { man: 186, vrouw: 187, tr: ['1728-05-30', 'Haren', 'ondertrouw op 15 mei'], kinderen: [
       { nr: 93 },
       { naam: 'Elisabetha van Doornik', ged: ['1731-03-03', 'Haren'], ovl: ['1745-02-28', 'Haren'],
@@ -1348,6 +1613,24 @@ window.KWARTIERSTAAT = {
     ] },
     { man: 188, kinderen: [{ nr: 94 }] },
     { man: 194, vrouw: 195, kinderen: [{ nr: 97 }] },
+    { man: 198, vrouw: 199, tr: ['1748-11-09', 'Leiden', 'datum van de ondertrouw'], kinderen: [
+      { naam: 'Pieter Sirag', ged: ['1750-02-08', 'Leiden'], tr: [['Jannetje van Boksel', '1769', 'Leiden']] },
+      { naam: 'Stijntje Sirag', ged: ['1751-10-20', 'Leiden'] },
+      { naam: 'Geertruij Sirag', ged: ['1753-09-20', 'Leiden'] },
+      { naam: 'Catharina Sirag', ged: ['1756-03-21', 'Leiden'] },
+      { nr: 99 },
+      { naam: 'Isaak Sirag', ged: ['1760-10-22', 'Leiden'], tr: [['Alida Lebbing', '1785', 'Amsterdam'], ['Hendrika Haller', '1808', 'Amsterdam']] },
+      { naam: 'Johannes Sirag', ged: ['1763-04-21', 'Leiden'] },
+      { naam: 'Abraham Sirag', ged: ['1764-07-08', 'Leiden'] },
+      { naam: 'Eva Agatha Sirag', ged: ['1767-09-02', 'Leiden'] },
+      { naam: 'Jannetje Sirag', ged: ['1769-12-03', 'Leiden'] }
+    ] },
+    { man: 254, vrouw: 255, tr: ['1759-04-22', 'Oud-Loosdrecht'], kinderen: [
+      { nr: 127 },
+      { naam: 'Aaltje Pos', ged: ['1764-11-11', 'Oud-Loosdrecht'] },
+      { naam: 'Jantje Pos', ged: ['1769-01-20', 'Oud-Loosdrecht'] },
+      { naam: 'Jacob Pos', ged: ['1774-11-13', 'Oud-Loosdrecht'] }
+    ] },
     { man: 372, vrouw: 373, kinderen: [
       { naam: 'Gerardus Fransen', ged: ['1698-09-30', 'Berghem'],
         tr: [['Joanna Jansen', 'vóór 1724'], ['Petronella Hendrick Willems', '1729-12-04', 'Berghem']] },
@@ -1380,7 +1663,74 @@ window.KWARTIERSTAAT = {
       { naam: 'Marcellus van Oss', ged: ['1711-01-18', 'Haren'],
         tr: [['Maria Bans', 'vóór november 1732'], ['Nicolaa van Beugen', '1737', 'Haren']],
         toelichting: 'Heette later meestal Marcellinus. Zijn eerste vrouw werd op 16 december 1736 in Haren begraven; op 25 januari 1737 ging hij opnieuw in ondertrouw.' }
-    ] }
+    ] },
+    { man: 396, vrouw: 397, tr: ['1725-05-19', 'Leiden', 'datum van de ondertrouw'], kinderen: [
+      { nr: 198 },
+      { naam: 'Anna Sirag', ged: ['1727-03-19', 'Leiden'] },
+      { naam: 'Geertruij Sirag', ged: ['1729-08-03', 'Leiden'] },
+      { naam: 'Maria Sirag', ged: ['1731-06-05', 'Leiden'] }
+    ] },
+    { man: 396, vrouw: { naam: 'Catharina van Meppen', ged: ['1695-10-25', 'Leiden'] },
+      tr: ['1731-10-13', 'Leiden', 'datum van de ondertrouw'], kinderen: [
+      { naam: 'Catharina Sirag', ged: ['1733-07-02', 'Leiden'] },
+      { naam: 'Pieter Sirag', ged: ['1735-07-06', 'Leiden'] },
+      { naam: 'Agatha Sirag', ged: ['1742-01-07', 'Leiden'] }
+    ] },
+    { man: 510, vrouw: 511, tr: ['1737-04-14', 'Oud-Loosdrecht'], kinderen: [{ nr: 255 }] },
+    { man: 510, vrouw: { naam: 'Crijntje Fransse Groen', toelichting: 'Was weduwe van Jasper van der Helm.' },
+      tr: ['1758-02-05', 'Oud-Loosdrecht'], kinderen: [
+      { naam: 'Jannigje Dorland', ged: ['1760-06-01', 'Oud-Loosdrecht'] },
+      { naam: 'Dirkje Dorland', ged: ['1764-03-11', 'Oud-Loosdrecht'] }
+    ] },
+    { man: 794, vrouw: 795, tr: ['1701-07-23', 'Leiden', 'datum van de ondertrouw'], kinderen: [
+      { naam: 'Samuel de Jong', ged: ['1702-06-02', 'Pieterskerk, Leiden'] },
+      { nr: 397 },
+      { naam: 'Abraham de Jongh', ged: ['1708-07-24', 'Hooglandse Kerk, Leiden'] },
+      { naam: 'Lijsbet de Jong', ged: ['1711-11-08', 'Hooglandse Kerk, Leiden'] }
+    ] },
+    { man: 794, vrouw: { naam: 'Geertruijt Lammens', toelichting: 'Alleen bekend uit de ondertrouw van 1716. Het huwelijk zelf is niet gevonden.' },
+      tr: ['tussen 1711 en 1716'], kinderen: [] },
+    { man: 794, vrouw: { naam: 'Geertruijt la Mars', toelichting: 'Ging op 11 januari 1738 als weduwe in ondertrouw met Johannes Boomhouwer.' },
+      tr: ['1716-11-13', 'Leiden', 'datum van de ondertrouw'], kinderen: [] },
+    { man: 1020, vrouw: 1021, tr: ['1712-03-13', 'Oud-Loosdrecht'], kinderen: [{ nr: 510 }] },
+    { man: 1022, vrouw: 1023, tr: ['1703-03-11', 'Oud-Loosdrecht', 'datum van de ondertrouw'], kinderen: [
+      { naam: 'Geertje Meijers', ged: ['1712-10-23', 'Oud-Loosdrecht'] },
+      { nr: 511 }
+    ] },
+    { man: 1022, vrouw: { naam: 'Johanna de Brae', toelichting: 'Kwam uit Amsterdam en was weduwe.' },
+      tr: ['1737-02-03', 'Oud-Loosdrecht', 'datum van de ondertrouw'], kinderen: [] },
+    { man: 1590, vrouw: 1591, tr: ['vóór 28 juni 1671'], kinderen: [
+      { naam: 'Jacobus Besijn', ged: ['1671-06-28', 'Hooglandse Kerk, Leiden'] },
+      { nr: 795 },
+      { naam: 'Joannes Besijn', ged: ['1676-02-19', 'Pieterskerk, Leiden'] },
+      { naam: 'Jacobus Besijn', ged: ['1678-11-30', 'Pieterskerk, Leiden'] },
+      { naam: 'Katrina Besijn', ged: ['1680-12-25', 'Hooglandse Kerk, Leiden'] }
+    ] },
+    { man: { naam: 'Lucas Schoute', toelichting: 'Was weduwnaar van Cornelia Besijn, een zus van Samuel.' }, vrouw: 1591,
+      tr: ['1686-05-25', 'Leiden', 'datum van de ondertrouw'], kinderen: [] },
+    { man: 2046, vrouw: 2047, kinderen: [
+      { naam: 'Dirck de Nooij', ged: ['1677-06-07', 'Nieuw-Loosdrecht'] },
+      { nr: 1023 },
+      { naam: 'Neeltie de Nooij', ged: ['zomer 1684', 'Nieuw-Loosdrecht'] },
+      { naam: 'Adriaen de Nooij', ged: ['1686-11-10', 'Nieuw-Loosdrecht'] }
+    ] },
+    { man: 3180, vrouw: 3181, tr: ['1630-04-26', 'Leiden', 'datum van de ondertrouw'], kinderen: [
+      { naam: 'Adriaen Besijn', ged: ['1633-01-01', 'Leiden'], ovl: ['vóór 10 november 1682'], beroep: 'greinwerker',
+        tr: [['Jannetgen de Roseau', '1656', 'Waalse kerk, Leiden']] },
+      { naam: 'Neeltjen Vosijn', ged: ['1636-11-23', 'Leiden'] },
+      { naam: 'Pieter Vosijn', ged: ['1641-01-02', 'Leiden'] },
+      { naam: 'Een kind', ged: ['1642-12-14', 'Leiden'] },
+      { naam: 'Janneken Vosijn', ged: ['1644-09-11', 'Leiden'] },
+      { nr: 1590 },
+      { naam: 'Catharina Besijn', ged: ['1650-05-25', 'Leiden'], tr: [['Isaac Krenaer', 'vóór 1682']] },
+      { naam: 'Johannes Vosijn', tr: [['Sara Mortiers', '1654', 'Leiden']] },
+      { naam: 'Cornelia Besijn', ovl: ['vóór 25 mei 1686'], tr: [['Jan Jansz Bitter'], ['Lucas Schoute']] },
+      { naam: 'Jacob Besijn' }
+    ] },
+    { man: 6360, vrouw: { naam: 'Tannetgen Blommaerts', geb: [null, 'Nieuwpoort, Vlaanderen'], ovl: ['vóór 1 juni 1605'] },
+      tr: ['1603-10-17', 'Leiden', 'datum van de ondertrouw'], kinderen: [] },
+    { man: 6360, vrouw: 6361, tr: ['1605-06-01', 'Leiden', 'datum van de ondertrouw'], kinderen: [{ nr: 3180 }] },
+    { vrouw: 6363, kinderen: [{ nr: 3181 }] }
   ],
 
   documenten: {
@@ -1689,6 +2039,48 @@ window.KWARTIERSTAAT = {
     d1699: ['Doop Godefridus Geerits, Berghem 20-5-1699', 'https://www.openarchieven.nl/bhi:4292458a-af70-76a6-b461-064270b90f09'],
     d1698: ['Doop Gerardus Geerits, Berghem 30-9-1698', 'https://www.openarchieven.nl/bhi:39326c14-f0e8-fc25-c939-a27fcadbc927'],
     h1697: ['Huwelijk Gerits × Arts, Haren 24-1-1697', 'https://www.openarchieven.nl/bhi:7641605c-4629-11e3-a747-d206bceb4d38'],
+    ot98: ['Ondertrouw Hogendorp × Sirag, Amsterdam 15-1-1779 (archief 5001, inventaris 623)', 'https://archief.amsterdam/indexen/deeds/54c52b37-b110-45ec-9886-c2bab3a05a77'],
+    d1779: ['Doop Nanning Hogendorp, Westerkerk, Amsterdam 7-11-1779 (archief 5001, inventaris 112)', 'https://archief.amsterdam/indexen/deeds/ae11b6a7-4b1c-472e-ae0a-97c6b79f5fa2'],
+    ld1758: ['Doop Christina Sirag, Leiden 20-7-1758 (archief 1004, inventaris 252)', 'https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/499a955b-bec6-cf9a-4a27-302cb373d9d4'],
+    lo1748: ['Ondertrouw Sirag × Witmans, Leiden 9-11-1748 (archief 1004, inventaris 39)', 'https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/b023afbd-0f06-6c58-ed74-719c444a0a38'],
+    lo1738: ['Ondertrouw Boomhouwer × Lamars, Leiden 11-1-1738 (archief 1004, inventaris 37)', 'https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/dad382ff-daf3-84c3-1d7c-9fc5a8ffcc30'],
+    lo1731: ['Ondertrouw Sirach × van Meppen, Leiden 13-10-1731 (archief 1004, inventaris 35)', 'https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/e60aa30b-3b01-d805-6beb-c50825d3c640'],
+    ld1726: ['Doop Isaack Zievraij (Sirag), Leiden 27-1-1726 (archief 1004, inventaris 248)', 'https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/ecd6ff2a-d0a0-5627-898e-530153f3690b'],
+    lo1725: ['Ondertrouw Sirach × de Jongh, Leiden 19-5-1725 (archief 1004, inventaris 34)', 'https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/9758ad32-b599-8176-c249-d47ec1bf077b'],
+    lo1716: ['Ondertrouw de Jongh × la Mars, Leiden 13-11-1716 (archief 1004, inventaris 31)', 'https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/97002742-0a42-2a8c-1b56-3830eb134ad5'],
+    ld1711: ['Doop Lijsbet de Jong, Leiden 8-11-1711 (archief 1004, inventaris 247)', 'https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/18cd0df7-c024-7dfb-b757-bc230385e51b'],
+    ld1708: ['Doop Abraham de Jongh, Leiden 24-7-1708 (archief 1004, inventaris 246)', 'https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/a51733aa-e67a-1306-1917-8382994f19e3'],
+    ld1705: ['Doop Eva de Jong, Leiden 14-7-1705 (archief 1004, inventaris 245)', 'https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/0093f4cd-f3e6-50d8-6e29-cee42631b037'],
+    ld1702p: ['Doop Pieter, zoon van Gabriel Andriesz, Leiden 30-8-1702 (archief 1004, inventaris 226)', 'https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/9e1d3960-a9bf-32ad-2b5d-b8e3f873cb98'],
+    ld1702s: ['Doop Samuel de Jong, Leiden 2-6-1702 (archief 1004, inventaris 226)', 'https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/fbb4c624-2f46-058b-e51e-fc06c097390a'],
+    lo1701: ['Ondertrouw de Jongh × Besijn, Leiden 23-7-1701 (archief 1004, inventaris 27)', 'https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/5b9e6407-4a64-cf22-fa43-4bcf1ffe5eb3'],
+    lo1686: ['Ondertrouw Schoute × Jacobs, Leiden 25-5-1686 (archief 1004, inventaris 24)', 'https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/8c89ad6f-38d8-60a9-148e-6b585e55103a'],
+    ln1682: ['Notariële akte van de erfgenamen van Barbara Gootschalk, Leiden 10-11-1682 (archief 0506, inventaris 1244, akte 95)', 'https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/eaf482e3-e309-710a-1060-b4eb07818072'],
+    ld1680: ['Doop Katrina Besijn, Leiden 25-12-1680 (archief 1004, inventaris 240)', 'https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/7ae83d89-0255-3df8-f876-d13f15a094be'],
+    ld1678: ['Doop Jacobus Besijn, Leiden 30-11-1678 (archief 1004, inventaris 223)', 'https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/ca0c7310-1dcd-f2d1-2f8b-b519a4f5f364'],
+    ld1676: ['Doop Joannes Besijn, Leiden 19-2-1676 (archief 1004, inventaris 223)', 'https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/20543ea2-3fa2-bb0b-3d7d-099b40cf7f51'],
+    ld1673: ['Doop Maria Besijn, Leiden 15-1-1673 (archief 1004, inventaris 238)', 'https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/c765a830-c3ba-2f50-0a74-b187da491c36'],
+    ld1671: ['Doop Jacobus Besijn, Leiden 28-6-1671 (archief 1004, inventaris 238)', 'https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/0e4e34ef-6245-ff45-82a3-b26894ddb434'],
+    lo1656: ['Ondertrouw Besijn × de Roseau, Leiden 31-3-1656 (archief 1004, inventaris 15)', 'https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/798fb724-3032-2f45-eb8f-29f390682edc'],
+    ld1646: ['Doop Samuel Vosijn, Leiden 27-3-1646 (archief 1004, inventaris 235)', 'https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/c7037cf7-a06d-b6c8-510e-c556ff3ed76c'],
+    ln1639: ['Notariële akten van Adriaen Vosijn, Leiden 14-9-1639 (archief 0506, inventaris 271, akten 57 en 58)', 'https://collecties.erfgoedleiden.nl/collecties/archieven/archievenoverzicht/01585301-49de-36c0-87b2-c7fdbe5bd4dc'],
+    lo1630: ['Ondertrouw Vosijn × Gootschalk, Leiden 26-4-1630 (archief 1004, inventaris 10)', 'https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/0303d201-712c-ddc9-7292-9c9e9b4d5c83'],
+    lp1622: ['Inschrijving van Adriaen Vosijn als poorter, Leiden 10-10-1622', null, 'Erfgoed Leiden, archief 0501A, inventaris 1267, blad 148v'],
+    lo1605: ['Ondertrouw Vosijn × Victoors, Leiden 1-6-1605 (archief 1004, inventaris 6)', 'https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/8a0eb81c-6661-82e6-8e20-136206c3ee21'],
+    lo1603: ['Ondertrouw Vosijn × Blommaerts, Leiden 17-10-1603 (archief 1004, inventaris 5)', 'https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/74b403e6-a93a-8d9f-9f6d-0baaac385792'],
+    lvosijn: ['Leidse doop- en trouwboeken, index op Vosijn', 'https://collecties.erfgoedleiden.nl/collecties/personen/zoek-op-personen/persons?rows=100&ss=%7B%22q%22:%22Vosijn%22%7D'],
+    sierag: ['Stamboom van de familie Sierag op Mijn Stambomen', 'https://www.mijnstambomen.nl/leiden/sirag.htm'],
+    old1797: ['Doopboek Oud-Loosdrecht 1797-1808, index van Frans Teutscher (pdf)', 'https://vpnd.nl/bronnen/nh/oudloosdrecht/oud-loosdrecht_index_ref-dopen-1797-1808.pdf'],
+    old1785: ['Doopboek Oud-Loosdrecht 1785-1797, index van Frans Teutscher (pdf)', 'https://vpnd.nl/bronnen/nh/oudloosdrecht/oud-loosdrecht_index_ref-dopen-1785-1797.pdf'],
+    old1764: ['Doopboek Oud-Loosdrecht 1764-1775, index van Frans Teutscher (pdf)', 'https://vpnd.nl/bronnen/nh/oudloosdrecht/oud-loosdrecht_index_ref-dopen-1764-1775.pdf'],
+    old1750: ['Doopboek Oud-Loosdrecht 1750-1764, index van Frans Teutscher (pdf)', 'https://vpnd.nl/bronnen/nh/oudloosdrecht/oud-loosdrecht_index_ref-dopen-1750-1764.pdf'],
+    old1713: ['Doopboek Oud-Loosdrecht 1713-1716 (scans, pdf)', 'https://vpnd.nl/bronnen/nh/oudloosdrecht/oudloosdrecht_doop_17131716.pdf'],
+    old1709: ['Doopboek Oud-Loosdrecht 1709-1713 (scans, pdf)', 'https://vpnd.nl/bronnen/nh/oudloosdrecht/oudloosdrecht_doop_17091713.pdf'],
+    olt1776: ['Trouwboek Oud-Loosdrecht 1776-1814, index van Frans Teutscher (pdf)', 'https://vpnd.nl/bronnen/nh/oudloosdrecht/oud-loosdrecht_index_ref-trouwen-1776-1814.pdf'],
+    olt1710: ['Trouwboek Oud-Loosdrecht 1710-1776, index van Frans Teutscher (pdf)', 'https://vpnd.nl/bronnen/nh/oudloosdrecht/oud-loosdrecht_index_ref-trouwen-1710-1776.pdf'],
+    olt1692: ['Trouwboek Oud-Loosdrecht 1692-1710 (scans, pdf)', 'https://vpnd.nl/bronnen/nh/oudloosdrecht/oudloosdrecht_tr_1692-1710.pdf'],
+    nld1682: ['Doopboek Nieuw-Loosdrecht 1682-1688 (scans, pdf)', 'https://vpnd.nl/bronnen/nh/nw_loosdrecht/nw_loosdrecht_doop_16821688.pdf'],
+    nld1676: ['Doopboek Nieuw-Loosdrecht 1676-1682 (scans, pdf)', 'https://vpnd.nl/bronnen/nh/nw_loosdrecht/nw_loosdrecht_doop_16761682.pdf'],
     o1800: ['Overlijden Johannes Jubels, Amsterdam 5-12-1800 (Spin- en Werkhuis)', 'https://www.openarchieven.nl/saa:39dc83e1-481a-407a-b28a-4d61311a39ee'],
     d1787: ['Doop Gerrit Runneboom, Raalte 6-3-1787 (r.k. doopboek, scan 5, pdf)', 'https://www.vpnd.nl/bronnen/ov/raalte/raalte_dooprk_178603-178705.pdf'],
     fs97: ['Stijntje Klijssen in de FamilySearch-stamboom', 'https://www.myheritage.nl/research/collection/familysearch-family-tree/colid-40001?itemId=13650503&action=showRecord&perm_id=T_x1v3977xj633792b_6e1377vvx3b92b27'],
