@@ -1095,7 +1095,7 @@ window.KWARTIERSTAAT = {
       bronnen: ['old1713', 'olt1710', 'old1750']
     },
 
-    /* Generatie X: stamouders. Vanaf hier staan de voorouders alleen in de lijst, niet in het diagram. */
+    /* Generatie X: stamouders */
     794: {
       voornamen: 'Isack', achternaam: 'de Jongh', ook: 'Isaac de Jong',
       geb: [null, 'Leiden'],

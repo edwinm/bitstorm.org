@@ -101,10 +101,16 @@
   const SVG = 'http://www.w3.org/2000/svg';
   // Straal per generatie: binnenrand en buitenrand, met lettergrootte.
   const RINGEN = [null, [0, 74, 15], [74, 134, 15.5], [134, 204, 15], [204, 294, 14.5], [294, 396, 14],
-    [396, 516, 14], [516, 632, 13.5], [632, 790, 14], [790, 960, 14]];
-  const KADER = { x: -600, y: -970, breedte: 1200, hoogte: 1916 };
-  // Oudere voorouders hebben geen ring, want hun vak zou te smal zijn. Zij staan alleen in de lijst.
-  const inDiagram = nummers.filter(nr => generatie(nr) < RINGEN.length);
+    [396, 516, 14], [516, 632, 13.5]];
+  // Voor oudere generaties is een vak te smal voor tekst. Zij krijgen een rechthoekje van vaste grootte.
+  const EERSTE_BLOKJES = RINGEN.length;
+  const BLOKJE = 32, TUSSENRUIMTE = 14;
+  while (RINGEN.length < GENERATIES.length) {
+    const binnen = RINGEN.at(-1)[1] + TUSSENRUIMTE;
+    RINGEN.push([binnen, binnen + BLOKJE]);
+  }
+  const isBlokje = nr => generatie(nr) >= EERSTE_BLOKJES;
+  const KADER = { x: -600, y: -824, breedte: 1200, hoogte: 1706 };
 
   const svgEl = (naam, eigenschappen = {}, ...inhoud) => {
     const element = document.createElementNS(SVG, naam);
@@ -125,10 +131,54 @@
    * vaderskant links, moederskant rechts. De oudste generaties steken bovenaan en onderaan uit.
    */
   function hoeken(nr) {
+    if (isBlokje(nr)) return blokhoeken.get(nr);
     const aantal = 2 ** (generatie(nr) - 1);
     const breedte = 360 / aantal;
     const eind = 180 - (nr - aantal) * breedte;
     return [eind - breedte, eind];
+  }
+  const middelhoek = nr => hoeken(nr).reduce((a, b) => a + b) / 2;
+
+  /**
+   * Begin- en eindhoek van de rechthoekjes. Ouders staan zo dicht mogelijk bij hun kind: de vader links
+   * en de moeder rechts ervan, net als in de ringen. Waar dat niet past, schuiven buren samen opzij,
+   * maar nooit over de lijn tussen vaderskant en moederskant.
+   */
+  const blokhoeken = new Map();
+  for (let gen = EERSTE_BLOKJES; gen < RINGEN.length; gen++) {
+    const [binnen, buiten] = RINGEN[gen];
+    const breedte = BLOKJE / ((binnen + buiten) / 2) * 180 / Math.PI;
+    for (const [kant, grens] of [[2, 0], [3, -180]]) {
+      // De nummers lopen af, zodat de hoeken oplopen.
+      const rij = nummers.filter(nr => generatie(nr) === gen && nr >> (gen - 2) === kant).reverse();
+      const gemiddelde = groep => groep.som / groep.leden.length;
+      const groepen = []; // aaneengesloten rechthoekjes; som van de gewenste hoek van het eerste rechthoekje in de rij
+      rij.forEach((nr, i) => {
+        const wens = middelhoek(nr >> 1) + (nr % 2 ? -breedte : breedte) / 2;
+        groepen.push({ leden: [nr], som: wens - i * breedte });
+        while (groepen.length > 1 && gemiddelde(groepen.at(-2)) > gemiddelde(groepen.at(-1))) {
+          const { leden, som } = groepen.pop();
+          groepen.at(-1).leden.push(...leden);
+          groepen.at(-1).som += som;
+        }
+      });
+      let plek = 0;
+      for (const groep of groepen) {
+        const begin = Math.max(grens, Math.min(grens + 180 - rij.length * breedte, gemiddelde(groep) - breedte / 2));
+        for (const nr of groep.leden) {
+          const van = begin + plek++ * breedte;
+          blokhoeken.set(nr, [van, van + breedte]);
+        }
+      }
+    }
+  }
+
+  /** Lijntje van een persoon naar het midden van de ouders, als die als rechthoekje in het diagram staan. */
+  function ouderlijn(nr) {
+    const ouders = [2 * nr, 2 * nr + 1].filter(n => blokhoeken.has(n));
+    if (!ouders.length) return null;
+    const midden = ouders.map(middelhoek).reduce((a, b) => a + b) / ouders.length;
+    return `M${xy(RINGEN[generatie(nr)][1], middelhoek(nr))}L${xy(RINGEN[generatie(nr) + 1][0], midden)}`;
   }
 
   function vakPad(nr) {
@@ -194,12 +244,10 @@
         { tekst: 'en Bertha', klasse: 'naam' }
       ];
     }
-    const jaren = { tekst: [nr, levensjaren(p)].filter(Boolean).join(' · '), klasse: 'jaren' };
-    const gen = generatie(nr);
-    if (gen <= 3) return [{ tekst: volledigeNaam(nr), klasse: 'naam' }, jaren];
-    if (gen >= 8) return [{ tekst: volledigeNaam(nr), klasse: 'naam' }];
+    const jaren = levensjaren(p) ? [{ tekst: levensjaren(p), klasse: 'jaren' }] : [];
+    if (generatie(nr) <= 3 || isBlokje(nr)) return [{ tekst: volledigeNaam(nr), klasse: 'naam' }, ...jaren];
     const [boven, onder] = p.vaktekst ?? [p.voornamen, p.achternaam];
-    return [{ tekst: boven, klasse: 'voornaam' }, { tekst: onder, klasse: 'naam' }, jaren];
+    return [{ tekst: boven, klasse: 'voornaam' }, { tekst: onder, klasse: 'naam' }, ...jaren];
   }
 
   // Hetzelfde icoon als --icoon-tekst in iconen.css ('file-text' van Lucide; de licentie staat daar).
@@ -228,8 +276,51 @@
     }
   }
 
+  /** Het documenticoon midden in een rechthoekje. */
+  function blokicoon(nr) {
+    const midden = middelhoek(nr);
+    const maat = BLOKJE * 0.6;
+    return svgEl('use', {
+      href: '#icoon-document', class: 'vak__icoon', x: -maat / 2, y: -maat / 2, width: maat, height: maat,
+      transform: `translate(${xy(RINGEN[generatie(nr)][0] + BLOKJE / 2, midden)})`
+        + ` rotate(${(Math.abs(midden) < 90 ? midden : midden + 180).toFixed(2)})`
+    });
+  }
+
   const vakken = new Map();
   let svg, accenten, focusrand;
+
+  /* Een rechthoekje heeft geen tekst. De naam komt erboven als het wordt aangewezen of de focus krijgt. */
+  const naamkaartje = el('div', { class: 'naamkaartje', 'aria-hidden': 'true', hidden: true });
+  let aangewezen = null;
+
+  function toonNaam(vak) {
+    const nr = Number(vak?.dataset.nr);
+    aangewezen = vak && isBlokje(nr) ? vak : null;
+    naamkaartje.hidden = !aangewezen;
+    if (!aangewezen) return;
+    naamkaartje.replaceChildren(...regelsVoor(nr).map(({ tekst, klasse }) => el('span', { class: klasse }, tekst)));
+    plaatsNaam();
+  }
+
+  function plaatsNaam() {
+    if (!aangewezen) return;
+    const RUIMTE = 8;
+    const r = aangewezen.getBoundingClientRect();
+    const { offsetWidth: breedte, offsetHeight: hoogte } = naamkaartje;
+    const links = Math.min(r.left + (r.width - breedte) / 2, document.documentElement.clientWidth - breedte - RUIMTE);
+    const boven = r.top - hoogte - RUIMTE;
+    naamkaartje.style.left = `${Math.max(RUIMTE, links)}px`;
+    naamkaartje.style.top = `${boven < RUIMTE ? r.bottom + RUIMTE : boven}px`;
+  }
+
+  function stelNaamkaartjeIn() {
+    document.body.append(naamkaartje);
+    svg.addEventListener('pointerover', e => { if (e.pointerType !== 'touch') toonNaam(e.target.closest('.vak')); });
+    svg.addEventListener('pointerleave', () => toonNaam(null));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') toonNaam(null); });
+    window.addEventListener('scroll', plaatsNaam, { capture: true, passive: true });
+  }
 
   function tekenDiagram() {
     svg = svgEl('svg', {
@@ -246,19 +337,28 @@
         svgEl('path', { d: vakPad(nr) }), vakTekst(nr, [{ tekst: 'onbekend', klasse: 'jaren' }])));
     }
 
-    for (const nr of inDiagram) {
-      const inRing = inDiagram.filter(n => generatie(n) === generatie(nr));
+    for (const nr of nummers) {
+      const d = ouderlijn(nr);
+      if (d) svg.append(svgEl('path', { class: `ouderlijn tak-${tak(nr)}`, d, 'aria-hidden': 'true' }));
+    }
+
+    for (const nr of nummers) {
+      const inRing = nummers.filter(n => generatie(n) === generatie(nr));
       // Het label begint met precies de zichtbare tekst, zodat spraakbediening het vak herkent (WCAG 2.5.3).
       const regels = regelsVoor(nr);
       const zichtbaar = regels.map(regel => regel.tekst).join(' ');
       const vak = svgEl('g', {
-        class: `vak tak-${tak(nr)} gen-${generatie(nr)}`, role: 'treeitem', id: `vak-${nr}`, 'data-nr': nr,
+        class: `vak tak-${tak(nr)} ${isBlokje(nr) ? 'blokje' : `gen-${generatie(nr)}`}`, role: 'treeitem', id: `vak-${nr}`, 'data-nr': nr,
         tabindex: nr === 1 ? 0 : -1, 'aria-selected': 'false', 'aria-level': generatie(nr),
         'aria-posinset': inRing.indexOf(nr) + 1, 'aria-setsize': inRing.length,
         'aria-label': [zichtbaar, !zichtbaar.includes(weergavenaam(nr)) && weergavenaam(nr), nr > 1 && verwantschap(nr), documenttelling(nr)]
           .filter(Boolean).join(', ')
-      }, svgEl('path', { class: 'vak__vlak', d: vakPad(nr) }), vakTekst(nr, regels));
-      if (personen[nr].documenten) reserveerIcoon(vak);
+      }, svgEl('path', { class: 'vak__vlak', d: vakPad(nr) }));
+      if (!isBlokje(nr)) vak.append(vakTekst(nr, regels));
+      if (personen[nr].documenten) {
+        if (isBlokje(nr)) vak.append(blokicoon(nr));
+        else reserveerIcoon(vak);
+      }
       vakken.set(nr, vak);
       svg.append(vak);
     }
@@ -288,10 +388,16 @@
       if (!vak) return;
       maakTabstop(vak);
       const d = vakPad(Number(vak.dataset.nr));
-      focusrand.replaceChildren(...(vak.matches(':focus-visible')
+      const zichtbaar = vak.matches(':focus-visible');
+      focusrand.replaceChildren(...(zichtbaar
         ? [svgEl('path', { d, class: 'focusrand__buiten' }), svgEl('path', { d, class: 'focusrand__binnen' })] : []));
+      toonNaam(zichtbaar ? vak : null);
     });
-    svg.addEventListener('focusout', () => focusrand.replaceChildren());
+    svg.addEventListener('focusout', () => {
+      focusrand.replaceChildren();
+      toonNaam(null);
+    });
+    stelNaamkaartjeIn();
   }
 
   function maakTabstop(vak) {
@@ -299,14 +405,8 @@
     vak.setAttribute('tabindex', '0');
   }
 
-  /** Het vak van deze persoon. Staat die niet in het diagram, dan het vak van de oudste nazaat die er wel in staat. */
-  function vakVoor(nr) {
-    while (!vakken.has(nr)) nr >>= 1;
-    return vakken.get(nr);
-  }
-
   function buurvak(nr, toets) {
-    const ring = inDiagram.filter(n => generatie(n) === generatie(nr));
+    const ring = nummers.filter(n => generatie(n) === generatie(nr));
     const plek = ring.indexOf(nr);
     switch (toets) {
       case 'ArrowUp': return [2 * nr, 2 * nr + 1].find(n => vakken.has(n));
@@ -315,7 +415,7 @@
       case 'ArrowRight': return ring.length > 1 ? ring.at(plek - 1) : undefined;
       case 'ArrowLeft': return ring.length > 1 ? ring[(plek + 1) % ring.length] : undefined;
       case 'Home': return 1;
-      case 'End': return inDiagram.at(-1);
+      case 'End': return nummers.at(-1);
     }
   }
 
@@ -338,13 +438,14 @@
   /** Markeer de gekozen persoon en de lijn terug naar het midden. */
   function markeer(nr) {
     for (const [n, vak] of vakken) vak.setAttribute('aria-selected', String(n === nr));
-    maakTabstop(vakVoor(nr));
+    maakTabstop(vakken.get(nr));
     const lijn = [];
     for (let n = nr >> 1; n >= 1; n >>= 1) {
-      if (vakken.has(n)) lijn.push(svgEl('path', { d: vakPad(n), class: 'accent-lijn' }));
+      // Een rechthoekje krijgt alleen een rand als het zelf gekozen is; de lijn loopt daar via de verbindingslijntjes.
+      const d = (isBlokje(n) ? '' : vakPad(n)) + (ouderlijn(n) ?? '');
+      lijn.push(svgEl('path', { d, class: 'accent-lijn' }));
     }
-    accenten.replaceChildren(...lijn);
-    if (vakken.has(nr)) accenten.append(svgEl('path', { d: vakPad(nr), class: 'accent-keuze' }));
+    accenten.replaceChildren(...lijn, svgEl('path', { d: vakPad(nr), class: 'accent-keuze' }));
     for (const rij of document.querySelectorAll('.rij')) {
       rij.classList.toggle('rij--gekozen', Number(rij.dataset.nr) === nr);
     }
@@ -786,7 +887,7 @@
   }
 
   function naarVorigePlek() {
-    const doel = teruggang?.isConnected && teruggang !== document.body ? teruggang : vakVoor(huidig ?? 1);
+    const doel = teruggang?.isConnected && teruggang !== document.body ? teruggang : vakken.get(huidig ?? 1);
     doel.focus({ preventScroll: true });
     doel.scrollIntoView({ block: 'nearest', inline: 'nearest' });
   }
@@ -834,10 +935,7 @@
         el('li', { class: `tak-${tak(nr)}` }, persoonslink(nr),
           el('span', { class: 'detail' }, soort === 'naam' ? `${nr}. ${verwantschap(nr)}` : `${soort}: ${tekst}`))));
       const aantal = resultaten.length;
-      const geel = resultaten.every(({ nr }) => vakken.has(nr))
-        ? 'alle zijn geel in het diagram'
-        : 'in het diagram zijn de treffers geel, maar generatie X en ouder staat alleen in de lijst';
-      const meer = aantal > TOON ? ` De eerste ${TOON} staan hier; ${geel}.` : '';
+      const meer = aantal > TOON ? ` De eerste ${TOON} staan hier; alle zijn geel in het diagram.` : '';
       const melding = `${aantal === 1 ? '1 persoon' : `${aantal || 'Geen'} personen`} gevonden.${meer}`;
       if (vraag.length >= 2 && (!aantal || meer)) lijst.append(el('li', { class: 'zoeken__meer' }, melding));
       status.textContent = vraag.length < 2 ? '' : melding;

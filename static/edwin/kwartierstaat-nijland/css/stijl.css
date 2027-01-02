@@ -151,9 +151,12 @@ main:focus { outline: none; }
 .vak { cursor: pointer; outline: none; --kleur: var(--t1); --tekst: #fff; }
 .vak:focus-visible { outline: none; box-shadow: none; }
 .vak.gen-4 { --kleur: var(--t2); --tekst: var(--inkt); }
-.vak:is(.gen-5, .gen-7, .gen-8) { --kleur: var(--t3); --tekst: var(--inkt); }
-.vak:is(.gen-6, .gen-9) { --kleur: var(--t4); --tekst: var(--inkt); }
+.vak:is(.gen-5, .gen-7) { --kleur: var(--t3); --tekst: var(--inkt); }
+.vak.gen-6 { --kleur: var(--t4); --tekst: var(--inkt); }
 .vak.gen-1 { --kleur: #fff; --tekst: var(--blauw); }
+/* De oudste generaties: rechthoekjes zonder tekst */
+.vak.blokje { --kleur: var(--t2); --tekst: var(--inkt); }
+.ouderlijn { fill: none; stroke: var(--t1); stroke-width: 2.5; }
 
 .vak__vlak { fill: var(--kleur); stroke: #fff; stroke-width: 2.5; }
 .vak.gen-1 .vak__vlak { stroke: var(--blauw); stroke-width: 3; }
@@ -167,8 +170,11 @@ main:focus { outline: none; }
 .vak.gen-1:hover:not([aria-selected="true"]) .vak__vlak { fill: var(--vlak); }
 .vak--treffer { --tekst: var(--inkt); }
 .vak--treffer .vak__vlak { fill: #ffdc5e; }
-.vak[aria-selected="true"] { --tekst: #fff; }
-.vak[aria-selected="true"] .vak__vlak { fill: var(--nacht); }
+/* Gekozen: dezelfde kleur, maar donkerder */
+.vak[aria-selected="true"] { --gekozen: var(--t1); --tekst: #fff; }
+.vak:is(.gen-2, .gen-3)[aria-selected="true"] { --gekozen: color-mix(in srgb, var(--t1) 72%, #000); }
+.vak.gen-1[aria-selected="true"] { --gekozen: color-mix(in srgb, var(--blauw) 18%, #fff); --tekst: var(--blauw); }
+.vak[aria-selected="true"] .vak__vlak { fill: var(--gekozen); }
 
 .leeg path { fill: #f3f5f7; stroke: #fff; stroke-width: 2.5; }
 .leeg .vak__tekst path { fill: none; stroke: none; }
@@ -179,6 +185,15 @@ main:focus { outline: none; }
 .accent-keuze { stroke: var(--geel); stroke-width: 5; }
 .focusrand__buiten { stroke: #fff; stroke-width: 11; }
 .focusrand__binnen { stroke: #000; stroke-width: 5; }
+
+/* Naam bij een rechthoekje, zolang het wordt aangewezen of de focus heeft */
+.naamkaartje {
+  position: fixed; z-index: 5; width: max-content; max-width: min(20rem, 100vw - 1rem); padding: .375rem .75rem;
+  border: 1px solid var(--nacht); border-radius: 3px; background: var(--nacht); color: #fff;
+  font-size: 1rem; line-height: 1.35; text-align: center; pointer-events: none;
+}
+.naamkaartje span { display: block; }
+.naamkaartje .naam { font-weight: 700; }
 
 .legenda { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin-top: 1.25rem; }
 .legenda li { display: flex; align-items: center; gap: .5rem; }
@@ -388,7 +403,7 @@ main:focus { outline: none; }
   .vak__icoon { stroke: CanvasText; }
   .vak--treffer .vak__icoon { stroke: MarkText; }
   .vak[aria-selected="true"] .vak__icoon { stroke: HighlightText; }
-  .accent-lijn { stroke: CanvasText; }
+  .accent-lijn, .ouderlijn { stroke: CanvasText; }
   .focusrand__binnen { stroke: Highlight; }
   .legenda li::before { forced-color-adjust: none; }
 }
