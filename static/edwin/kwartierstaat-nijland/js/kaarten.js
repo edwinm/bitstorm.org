@@ -824,6 +824,366 @@ window.KAARTTEKSTEN = {
     ]
   },
 
+  /* ---------- Ondertrouwen, dopen en een begrafenis in Amsterdam (Stadsarchief Amsterdam) ---------- */
+
+  ondertrouw1642: {
+    soort: 'akte',
+    vakken: [
+      { breed: 12, titel: 'Datum', regels: ['{Den lesten february 1642}'] },
+      { breed: 12, titel: 'Inschrijving', regels: [
+        'Compareerden {voor Heyndrick Reynst & Jacob bicker Jacobsz Jan meliss van A, goutsmit, geasst met Risgie (?) Jans zyn moeder, woonen inde halsteech & Sara van mansdale van A, out 23 Jaer geen ouders hebbende woonende Inde Nes, geasst met haer neve & voocht (?) Jan van Mansdaele}',
+        'Versoeckende hare drye Sondaeghse uytroepingen, omme naer de selve de voorsz. trouwe te solemniseren, ende in alles te voltrecken, so verre daer anders gene wettige verhinderinge voor en valle. Ende naer dien zy by de waerheyt verclaerden datse vrye Persoonen waren, ende malcanderen in bloede waer door een Christelijck Huwelijck mochte verhindert worden, niet en bestonden, zijn hun hare gheboden verwillighet.'] },
+      { breed: 12, titel: 'Ondertekening', regels: ['{Jan melisz}', '{Sara van mansdale}'] }
+    ],
+    uitleg: [
+      ['Koppen', 'Deze koppen zijn voor de site toegevoegd.'],
+      ['den lesten february', 'de laatste dag van februari: de 28ste'],
+      ['Compareerden', 'verschenen. Heyndrick Reynst en Jacob Bicker waren de commissarissen die de akte opmaakten.'],
+      ['Jan meliss', 'Jan Melisz Verkuijlen (948). De akte noemt zijn achternaam niet, maar die staat wel in zijn tweede ondertrouw, van 1660.'],
+      ['A', 'Amsterdam'],
+      ['goutsmit', 'goudsmid'],
+      ['geasst', 'geassisteerd: bijgestaan door'],
+      ['neve & voocht', 'neef en voogd. Sara had geen ouders meer.'],
+      ['Gedrukte tekst', 'Het paar vraagt om op drie zondagen te worden afgekondigd. Het verklaart dat beiden vrij zijn om te trouwen en geen naaste familie van elkaar zijn. De afkondigingen worden toegestaan.']
+    ]
+  },
+
+  ondertrouw1660: {
+    soort: 'akte',
+    vakken: [
+      { breed: 3, titel: 'Kantlijn', regels: ['{hij heeft den 14 Jan 1660 de weescamer voldaen}'] },
+      { breed: 9, titel: 'Inschrijving', regels: [
+        'Compareerden {als vooren Jan melis vercuijlen van A pottebacker (?) wedr van Sara van mansdalen woonende op ’t eijnde vande Princegraft & Elisabeth van eijsselmuijde van A out 26 Jaer geasstr met Albert van eijsselmuijde haer vader op de Kaysersgraft}',
+        'Versoeckende hare drye Sondaeghse uytroepingen, omme naer de selve de voorsz trouwe te solemniseren ende in alles te voltrecken, so verre daer anders gene wettige verhinderinge voor en valle. Ende naer dien sy by waerheyt verklaerden datse vrye Persoonen waren, ende malkanderen in bloede waer door een Christelijck Huwelijck mochte verhindert worden, niet en bestonden, zijn hun hare geboden verwillighet.'] },
+      { breed: 12, titel: 'Ondertekening', regels: ['{Jan Melisen Verkuijlen}', '{Elisabeth van Iselmuijden}'] }
+    ],
+    uitleg: [
+      ['Koppen', 'Deze koppen zijn voor de site toegevoegd. De datum, 22 januari 1660, staat bovenaan de bladzijde, buiten deze uitsnede.'],
+      ['vercuijlen', 'Deze naam is later boven de regel bijgeschreven.'],
+      ['A', 'Amsterdam'],
+      ['pottebacker', 'pottenbakker. De schrijver heeft in dit woord iets verbeterd. Daardoor is het slecht te lezen.'],
+      ['wedr', 'weduwnaar'],
+      ['weescamer voldaen', 'Een weduwnaar met kinderen moest voor een nieuw huwelijk bij de weeskamer regelen wat zij van hun moeder erfden. Dat had Jan op 14 januari gedaan.'],
+      ['geasstr', 'geassisteerd: bijgestaan door'],
+      ['Gedrukte tekst', 'Het paar vraagt om op drie zondagen te worden afgekondigd. Het verklaart dat beiden vrij zijn om te trouwen en geen naaste familie van elkaar zijn. De afkondigingen worden toegestaan.']
+    ]
+  },
+
+  ondertrouw1694: {
+    soort: 'akte',
+    vakken: [
+      { breed: 3, titel: 'Kantlijn', regels: [
+        '{Also de bruijdegom minderjarig sijnde van A geboortig & geen ouders nog voogden hebbende voor burgemrn gecompareert is hebben haer EGA (?) d’Inteekening toegestaen & is sulx door de bode A: van Heusden (?) aende Hrn Commiss: gerapporteert}'] },
+      { breed: 9, titel: 'Inschrijving', regels: [
+        'Compareerden als voren {davit verkuijle van A: schilder oud 24 jaren int klooster ouders doot geassist met sijn halve broedr reijnier […]elder, & Sara van hoboke van utrecht oud 25 jaren op de o: bierkaij ouders doot geassist met Catrina harmens}',
+        'Versoekende hare drie Sondaagse uytroepinge, omme naar de selve de voorsz. trouwe te solemniseren en in alles te voltrekken, soo verre daar anders geene wettige verhinderige voor en valle. En naar dien sy by waarheyd verklaarden datse vrye Persoonen waren, en malkanderen in bloede niet en bestonden, waar door een Christelijk Huwelijk mochte verhindert worden, zijn hun hare geboden verwilliget.'] },
+      { breed: 12, titel: 'Ondertekening', regels: ['{David Verkuijlen}', '{+}'] }
+    ],
+    uitleg: [
+      ['Koppen', 'Deze koppen zijn voor de site toegevoegd. De datum, 8 oktober 1694, staat bovenaan de bladzijde, buiten deze uitsnede.'],
+      ['Kantlijn', 'David was nog minderjarig en had geen ouders of voogden. Daarom vroeg hij de burgemeesters om toestemming. De stadsbode meldde dat zij die hadden gegeven.'],
+      ['haer EGA', 'waarschijnlijk: hun Edele Groot Achtbaren, de burgemeesters'],
+      ['A', 'Amsterdam'],
+      ['geassist', 'geassisteerd: bijgestaan door'],
+      ['[…]elder', 'De kantlijn loopt door de eerste letter van deze naam heen.'],
+      ['o: bierkaij', 'waarschijnlijk: oude Bierkaai'],
+      ['+', 'Sara van Hoboken zette een kruisje.'],
+      ['Gedrukte tekst', 'Het paar vraagt om op drie zondagen te worden afgekondigd. Het verklaart dat beiden vrij zijn om te trouwen en geen naaste familie van elkaar zijn. De afkondigingen worden toegestaan.']
+    ]
+  },
+
+  ondertrouw1702: {
+    soort: 'akte',
+    vakken: [
+      { breed: 12, titel: 'Inschrijving', regels: [
+        'Compareerden als voren {Mangenus andriesse van tonderen varentman oud 21 Jaren Inde binnevisserstraat ouders doodt geasst: met zijn neeff hans roelofsz & Marike Claas van tonderen oud 29 Jaren opde binnen amstel ouders doodt geasst: met haar nigt marretie Christiaanse}',
+        'Versoekende hare dire Sondaagse uytroepinge, omme naar de selve de voorsz. trouwe te solemniseren en in alles te voltrekken, soo verre daar anders geene wettige verhinderinge voor en valle. En naar dien sy by waarheyd verklaarden datse vrye Persoonen waren, en malkanderen in bloede niet en bestonden, waar door een Christelijk Huwelijk mochte verhindert worden, zijn hun hare geboden verwilliget.'] },
+      { breed: 12, titel: 'Ondertekening', regels: ['{+}', '{+}'] }
+    ],
+    uitleg: [
+      ['Koppen', 'Deze koppen zijn voor de site toegevoegd. De datum, 18 februari 1702, staat bovenaan de bladzijde, buiten deze uitsnede.'],
+      ['Marike Claas', 'Marretje Claas (479). Dit is haar eerste huwelijk.'],
+      ['tonderen', 'Tønder, nu in Denemarken'],
+      ['varentman', 'zeeman'],
+      ['geasst:', 'geassisteerd: bijgestaan door'],
+      ['nigt', 'nicht'],
+      ['dire', 'een zetfout op het formulier, voor ‘drie’'],
+      ['+', 'Bruid en bruidegom zetten allebei een kruisje.'],
+      ['Gedrukte tekst', 'Het paar vraagt om op drie zondagen te worden afgekondigd. Het verklaart dat beiden vrij zijn om te trouwen en geen naaste familie van elkaar zijn. De afkondigingen worden toegestaan.']
+    ]
+  },
+
+  ondertrouw1709: {
+    soort: 'akte',
+    vakken: [
+      { breed: 3, titel: 'Kantlijn', regels: ['{~~Sij WKamer~~ Voldaan den 6 april 1709}'] },
+      { breed: 9, titel: 'Inschrijving', regels: [
+        '{~~mans doot~~ goet}',
+        'Compareerden als voren {tjerk ulders van norden varentman oud 22 Jaren op uijlenburg ouders doot geasst: met roelof roelofsz & marretje Claas van holsburg (?) wedue mangenus andriese woont als voorn}',
+        'Versoekende hare drie Sondaagse uytroepingen, omme, naar de selve, de voorsz. trouwe te solemniseren, en in alles te voltrekken, so verre daar anders gene wettige verhinderinge voor en valle. En naar dien sy by waarheyd verklaarden, dat sy vrye Personen waren, en malkanderen in bloede niet en bestonden, waar door een Christelijk Huwelijk mochte verhinderd worden, zijn hun hare geboden verwilliget.'] },
+      { breed: 12, titel: 'Ondertekening', regels: ['{+}', '{+}'] }
+    ],
+    uitleg: [
+      ['Koppen', 'Deze koppen zijn voor de site toegevoegd. De datum, 5 april 1709, staat bovenaan de bladzijde, buiten deze uitsnede.'],
+      ['mans doot goet', 'Het bewijs dat haar eerste man was overleden, is in orde bevonden.'],
+      ['Sij WKamer voldaan', 'Een weduwe met kinderen moest voor een nieuw huwelijk bij de weeskamer regelen wat zij van hun vader erfden. Dat deed Marretje op 6 april, een dag na deze inschrijving.'],
+      ['norden', 'Norden in Oost-Friesland, nu in Duitsland'],
+      ['varentman', 'zeeman'],
+      ['geasst:', 'geassisteerd: bijgestaan door'],
+      ['holsburg', 'De eerste letter is onzeker; er kan ook ‘golsburg’ staan. In 1702 was zij volgens de akte ‘van tonderen’.'],
+      ['woont als voorn', 'woont op dezelfde plek: ook op Uilenburg'],
+      ['+', 'Bruid en bruidegom zetten allebei een kruisje.'],
+      ['Gedrukte tekst', 'Het paar vraagt om op drie zondagen te worden afgekondigd. Het verklaart dat beiden vrij zijn om te trouwen en geen naaste familie van elkaar zijn. De afkondigingen worden toegestaan.']
+    ]
+  },
+
+  ondertrouw1733: {
+    soort: 'akte',
+    vakken: [
+      { breed: 12, titel: 'Inschrijving', regels: [
+        'Compareerden als vooren {Pieter Faber van bolswaard oud 25 Jaar op kattenburg geasst. met Syn Vader Jacob Faber & Sara Verkuijlen van a. oud 28 (?) Jaar op de looyersgraft ouders dood geasst. met Jan Wielinga}',
+        'Verzoekende hare drie Sondaagse uytroepingen, omme, naar deselve, de voorsz. trouwe te solemniseren, en in alles te voltrekken, so verre daar anders gene wettige verhinderinge voor en valle. En naar dien sy by waarheyd verklaarden, dat sy vrye Personen waren, en malkander in bloede niet en bestonden, waar door een Christelyk Huwelyk mochte verhindert worden, zyn hun hare geboden verwilliget.'] },
+      { breed: 12, titel: 'Ondertekening', regels: ['{Pieter faber}', '{+}'] }
+    ],
+    uitleg: [
+      ['Koppen', 'Deze koppen zijn voor de site toegevoegd. De datum, 17 april 1733, staat bovenaan de bladzijde, buiten deze uitsnede.'],
+      ['bolswaard', 'Bolsward in Friesland'],
+      ['geasst.', 'geassisteerd: bijgestaan door'],
+      ['van a.', 'van Amsterdam'],
+      ['28', 'Het tweede cijfer is verbeterd. Er kan ook 24 staan.'],
+      ['looyersgraft', 'Looiersgracht'],
+      ['+', 'Sara Verkuijlen zette een kruisje.'],
+      ['Gedrukte tekst', 'Het paar vraagt om op drie zondagen te worden afgekondigd. Het verklaart dat beiden vrij zijn om te trouwen en geen naaste familie van elkaar zijn. De afkondigingen worden toegestaan.']
+    ]
+  },
+
+  ondertrouw1736: {
+    soort: 'akte',
+    vakken: [
+      { breed: 12, titel: 'Inschrijving', regels: [
+        'Compareerden als vooren {Willem Ranne. van Am oud 29 Jaar op Cattenburg Geasst met Syn Moeder Grietje Hendriks &, Elsje Tjerks, van Am oud 25 Jaar op Uijlenburg, Geasst met haar Moeder Marritje Claasz}',
+        'Versoekende hare drie Sondaagse uytroepingen, omme, naar deselve, de voorsz. trouwe te solemniseren, en in alles te voltrekken, so verre daar anders gene wettige verhinderinge voor en valle. En naar dien sy by waarheyt verklaarden, dat sy vrye Personen waren, en malkanderen in bloede niet en bestonden, waar door een Christelyk Huwelyk mochte verhindert worden, zyn hun hare geboden verwilliget.'] },
+      { breed: 12, titel: 'Ondertekening', regels: ['{+}', '{elsie terks}'] }
+    ],
+    uitleg: [
+      ['Koppen', 'Deze koppen zijn voor de site toegevoegd. De datum, 19 oktober 1736, staat bovenaan de bladzijde, buiten deze uitsnede.'],
+      ['Ranne', 'In andere akten heet hij Ranning. Op twee letters van de naam zit een vlek.'],
+      ['Am', 'Amsterdam'],
+      ['Geasst', 'geassisteerd: bijgestaan door'],
+      ['Tjerks', 'vadersnaam: dochter van Tjerk. Later heette zij Haring.'],
+      ['+', 'Willem Ranning zette een kruisje.'],
+      ['Gedrukte tekst', 'Het paar vraagt om op drie zondagen te worden afgekondigd. Het verklaart dat beiden vrij zijn om te trouwen en geen naaste familie van elkaar zijn. De afkondigingen worden toegestaan.']
+    ]
+  },
+
+  ondertrouw1769: {
+    soort: 'akte',
+    vakken: [
+      { breed: 12, titel: 'Inschrijving', regels: [
+        'Compareerden als vooren {David Faber, Van Amst Gereform. oud 27 Jaren op Wittenburg geadst met Syn Vader, Pieter Faber}',
+        '{Grietje Ranning, Van Amst Gereformeerd Oud 29 Jaren op Cattenburg, geadst met haar Vader Willem Ranning}',
+        'Versoekende hare drie Sondaagse uytroepingen, omme, naar deselve, de voorsz. trouwe te solemniseren, en in alles te voltrekken, so verre daar anders gene wettige verhinderingen voor en valle. En naar dien sy by waarheid verklaaren, dat sy vrye Personen waren, en malkanderen in bloede niet en bestonden, waar door een Christelyk Huwelyk mochte verhindert worden, zyn hun hare geboden verwilliget.'] },
+      { breed: 12, titel: 'Ondertekening', regels: ['{David Faber}', '{Grietje ranning}'] }
+    ],
+    uitleg: [
+      ['Koppen', 'Deze koppen zijn voor de site toegevoegd. De datum, 14 april 1769, staat bovenaan de bladzijde, buiten deze uitsnede.'],
+      ['Amst', 'Amsterdam'],
+      ['geadst', 'geadsisteerd: bijgestaan door'],
+      ['Wittenburg, Cattenburg', 'Wittenburg en Kattenburg, twee eilanden in het oosten van de stad, bij de scheepswerven'],
+      ['27 en 29 jaren', 'Volgens de doopboeken was David 26 en Grietje 30.'],
+      ['Gedrukte tekst', 'Het paar vraagt om op drie zondagen te worden afgekondigd. Het verklaart dat beiden vrij zijn om te trouwen en geen naaste familie van elkaar zijn. De afkondigingen worden toegestaan.']
+    ]
+  },
+
+  ondertrouw1790: {
+    soort: 'akte',
+    vakken: [
+      { breed: 3, titel: 'Kantlijn', regels: ['{Kerk}', '{Huysen}', '{hy vrous doot goet}'] },
+      { breed: 9, titel: 'Inschrijving', regels: [
+        'Compareerden als vooren {Willem Bosdijker van Boor in ’t Osnabrugse Luthers wedr van Jannetje de Wijman woont onder Huijsen}',
+        '{Sara Faber, van Amsterdam Gerefor: Oud 21 (?) Jaar op wittenburg inde Grootestraat over de Werf de Boot Geadst met haar Vader David Faber Woont als boven}',
+        'Versoekende hare drie Sondaagse uytroepingen, omme, naar deselve, de voorsz. trouwe te solemniseren, en in alles te voltrekken, so verre daar anders gene wettige verhinderinge voor en valle. En naar dien sy by waarheyd verklaaren, dat sy vrye Personen waren, en malkanderen in bloede niet en bestonden, waar door een Christelyk Huwelyk mochte verhindert worden, zyn hun hare geboden verwilliget.'] },
+      { breed: 12, titel: 'Ondertekening', regels: ['{wilem bosdijker}', '{Saara Faber}'] }
+    ],
+    uitleg: [
+      ['Koppen', 'Deze koppen zijn voor de site toegevoegd. De datum, 7 mei 1790, staat bovenaan de bladzijde, buiten deze uitsnede.'],
+      ['hy vrous doot goet', 'Het bewijs dat zijn eerste vrouw was overleden, is in orde bevonden.'],
+      ['’t Osnabrugse', 'de streek rond Osnabrück, nu in Duitsland'],
+      ['wedr', 'weduwnaar'],
+      ['Huijsen', 'Huizen in het Gooi'],
+      ['Gerefor:', 'gereformeerd'],
+      ['21', 'Er kan ook 25 staan. Volgens het doopboek was Sara 20.'],
+      ['Grootestraat', 'de Grote Wittenburgerstraat'],
+      ['Geadst', 'geadsisteerd: bijgestaan door'],
+      ['Andere regels', 'Onderaan, naast de handtekening van Sara, begint de inschrijving van een ander paar. Die is hier weggelaten.'],
+      ['Gedrukte tekst', 'Het paar vraagt om op drie zondagen te worden afgekondigd. Het verklaart dat beiden vrij zijn om te trouwen en geen naaste familie van elkaar zijn. De afkondigingen worden toegestaan.']
+    ]
+  },
+
+  doop1634: {
+    soort: 'kerkboek',
+    vakken: [
+      { breed: 9, titel: 'Inschrijving', regels: [
+        '{Albert Albertsz van ijselmonde Aeltjen Joris van Stamhorst en}',
+        '{Joris hendrixsz hester Albers en Elijsabet Adriaens brachten.}'] },
+      { breed: 3, titel: 'Kind', regels: ['{Elijsabet}'] }
+    ],
+    uitleg: [
+      ['Koppen', 'In het doopboek staan geen koppen. Die zijn voor deze site toegevoegd. De datum staat hoger op de bladzijde, buiten deze uitsnede: ‘Opdonderdach 9 dijto’, donderdag 9 februari 1634.'],
+      ['ijselmonde', 'Zo staat het er. In andere akten heet de vader van IJsselmuijden.'],
+      ['Joris hendrixsz', 'waarschijnlijk Joris Hendricksz van Stamhorst (3798), de vader van Aeltje'],
+      ['brachten', 'De laatste drie namen zijn van de getuigen. Zij brachten het kind ten doop.'],
+      ['Andere regels', 'Erboven staan inschrijvingen van andere kinderen. Die zijn hier weggelaten.']
+    ]
+  },
+
+  doop1671: {
+    soort: 'kerkboek',
+    vakken: [
+      { breed: 12, titel: 'Datum', regels: ['{Den 4 februwarij 1671 van Do: Lourentius}'] },
+      { breed: 9, titel: 'Ouders en getuige', regels: [
+        'V {Jan Melisz Verkuijlen}',
+        'M {Elisabet van Isselmuijden}',
+        'G {Margrita Smits}'] },
+      { breed: 3, titel: 'Kind', regels: ['{David}'] }
+    ],
+    uitleg: [
+      ['Koppen', 'Deze koppen zijn voor de site toegevoegd.'],
+      ['Do:', 'dominee'],
+      ['V, M, G', 'vader, moeder en getuige. Ook deze letters zijn met de hand geschreven.'],
+      ['Andere regels', 'Erboven staat de doop van een ander kind, Johannes. Die is hier weggelaten.']
+    ]
+  },
+
+  doop1702: {
+    soort: 'kerkboek',
+    vakken: [
+      { breed: 6, titel: 'Ouders', regels: ['{davit verkuijlen}', '{Sara van hoboken}'] },
+      { breed: 6, titel: 'Getuigen', regels: ['{mighiel hages}', '{Sara verkuijlen}'] },
+      { breed: 12, titel: 'Kind', regels: ['{Sara}'] }
+    ],
+    uitleg: [
+      ['Koppen', 'In het doopboek staan geen koppen. Die zijn voor deze site toegevoegd.'],
+      ['Datum', 'De datums staan in de kantlijn, buiten deze uitsnede. Sara staat in de groep van ‘den 21 feb’. De volgende datum, ‘den 22 feb’, staat pas bij het kind na haar. De index van het archief geeft 22 februari 1702.'],
+      ['Sara', 'Waarschijnlijk is het kind de Sara Verkuijlen (237) die in 1733 met Pieter Faber in ondertrouw ging. Het bewijs is indirect.'],
+      ['Getuigen', 'Sara Verkuijlen was een halfzus van de vader. Michiel Hages was haar man.']
+    ]
+  },
+
+  doop1710: {
+    soort: 'kerkboek',
+    vakken: [
+      { breed: 6, titel: 'Datum', regels: ['{18 november D. waker}'] },
+      { breed: 6, titel: 'Kind', regels: ['{Elsje}'] },
+      { breed: 12, titel: 'Ouders en getuigen', regels: [
+        'V {tjerk ulderich}',
+        'M {marretje klaas}',
+        'G {jakob roelofse}, {leijsbet roelofs}'] }
+    ],
+    uitleg: [
+      ['Koppen', 'Deze koppen zijn voor de site toegevoegd. Het jaar 1710 staat bovenaan de bladzijde.'],
+      ['D. waker', 'dominee Waker (?)'],
+      ['V, M, G', 'vader, moeder en getuigen. Ook deze letters zijn met de hand geschreven.'],
+      ['ulderich', 'vadersnaam: zoon van Ulderich. Bij de ondertrouw in 1709 stond er ‘ulders’.']
+    ]
+  },
+
+  doop1738: {
+    soort: 'kerkboek',
+    vakken: [
+      { breed: 12, titel: 'Datum', regels: ['{Sondagh den 16 dito door Do Haring 2 kinderen}'] },
+      { breed: 9, titel: 'Ouders en getuigen', regels: [
+        'V {Willem Rannich}',
+        'M {Elsie Treeks}',
+        'G {Christiaan Smit. & Johanna margreta Rannich}'] },
+      { breed: 3, titel: 'Kind', regels: ['{Margreta}'] }
+    ],
+    uitleg: [
+      ['Koppen', 'Deze koppen zijn voor de site toegevoegd.'],
+      ['16 dito', '16 november 1738. De maand en het jaar staan bovenaan de bladzijde.'],
+      ['Do', 'dominee'],
+      ['V, M, G', 'vader, moeder en getuigen. Ook deze letters zijn met de hand geschreven.'],
+      ['Treeks', 'Zo staat het er. Haar naam was Tjerks: dochter van Tjerk.'],
+      ['Andere regels', 'Erboven staat de doop van een ander kind, Samuel. Die is hier weggelaten.']
+    ]
+  },
+
+  doop1742: {
+    soort: 'kerkboek',
+    vakken: [
+      { breed: 3, titel: 'Datum en kind', regels: ['{12 dito}', '{David}'] },
+      { breed: 9, titel: 'Dominee, ouders en getuigen', regels: [
+        '{Do. Houthoff.}',
+        'O {Pieter Faber. Sara verKuijle.}',
+        'G {Cornelis van der Putten. Hillitie Faber.}'] }
+    ],
+    uitleg: [
+      ['Koppen', 'In het doopboek staan geen koppen. Die zijn voor deze site toegevoegd.'],
+      ['12 dito', '12 augustus 1742. De maand en het jaar staan hoger op de bladzijde.'],
+      ['Do.', 'dominee'],
+      ['O, G', 'ouders en getuigen. Ook deze letters zijn met de hand geschreven.']
+    ]
+  },
+
+  doop1770: {
+    soort: 'kerkboek',
+    vakken: [
+      { breed: 3, titel: 'Datum en kind', regels: ['{14 dito}', '{Sara}'] },
+      { breed: 9, titel: 'Dominee, ouders en getuigen', regels: [
+        '{~~Oud~~ dito van Essen.}',
+        '{Ouds David Faber Grietie Ranning}',
+        '{Getuij Jacob Faber Antie Faber}'] }
+    ],
+    uitleg: [
+      ['Koppen', 'In het doopboek staan geen koppen. Die zijn voor deze site toegevoegd.'],
+      ['14 dito', '14 maart 1770. De maand en het jaar staan hoger op de bladzijde.'],
+      ['dito van Essen', 'dezelfde dominee Van Essen als bij de doop erboven'],
+      ['Ouds', 'ouders'],
+      ['Getuij', 'getuigen']
+    ]
+  },
+
+  doop1803: {
+    soort: 'kerkboek',
+    vakken: [
+      { breed: 12, titel: 'Datum', regels: ['{Zondag den 4o December s’avonds door Ds Takens (?).}'] },
+      { breed: 4, titel: 'Kind', regels: ['{No 628.}', '{Johannes}', '{No 1}', '{Geb: 26 Novr}'] },
+      { breed: 8, titel: 'Ouders en getuigen', regels: [
+        '{Jan Jurgens}',
+        '{Cornelia Lena}',
+        '{Getuygen}',
+        '{Lourens de Bruyn}',
+        '{Johanna Jurgens.}'] }
+    ],
+    uitleg: [
+      ['Koppen', 'Deze koppen zijn voor de site toegevoegd. Het jaar 1803 staat bovenaan de bladzijde.'],
+      ['Ds', 'dominee'],
+      ['No 628', 'het volgnummer van de doop'],
+      ['No 1', 'Dit is later bijgeschreven, met andere inkt. De betekenis is niet bekend.']
+    ]
+  },
+
+  begraven1682: {
+    soort: 'kerkboek',
+    vakken: [
+      { breed: 3, titel: 'Datum', regels: ['{5 febrew.}'] },
+      { breed: 9, titel: 'Inschrijving', regels: [
+        '{Elijsabet van Isellmuijden huijsvrou van Jan Melise Verkuijlen inde cleijne cattenburg straet voor aen … 436}',
+        '{voor de roef (?)}',
+        '{ady 16 febrewary 1682 betaelt}'] },
+      { breed: 12, titel: 'Kosten', regels: ['{20 –}', '{– 15}', '{20 – 15}'] }
+    ],
+    uitleg: [
+      ['Koppen', 'In het begraafboek staan geen koppen. Die zijn voor deze site toegevoegd.'],
+      ['huijsvrou', 'echtgenote'],
+      ['cleijne cattenburg straet', 'de Kleine Kattenburgerstraat'],
+      ['436', 'waarschijnlijk het nummer van het graf'],
+      ['roef', 'waarschijnlijk het verhoogde deksel van de kist. Daarvoor werd extra betaald.'],
+      ['ady', 'op de dag van'],
+      ['Kosten', 'in guldens en stuivers: 20 gulden en 15 stuivers']
+    ]
+  },
+
   overleden1813: {
     soort: 'akte',
     vakken: [

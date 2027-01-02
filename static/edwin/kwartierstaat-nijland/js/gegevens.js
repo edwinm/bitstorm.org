@@ -423,8 +423,8 @@ window.KWARTIERSTAAT = {
         'Was in militaire dienst van 1 mei 1822 tot 10 maart 1827.',
         'Kreeg met zijn gezin armenzorg van 1840 tot en met 1854. In 1855 nam de diaconie de zorg over.'
       ],
-      documenten: ['huwelijk1840'],
-      bronnen: ['h1840', 'h1873', 'arm29'],
+      documenten: ['doop1803', 'huwelijk1840'],
+      bronnen: ['ad1803', 'h1840', 'h1873', 'arm29'],
       stambomen: [
         ['wettenkaskens', '2511982/johannes-jurgens'],
         ['vankooten', '1510355/johannes-jurgens']
@@ -747,10 +747,30 @@ window.KWARTIERSTAAT = {
       ],
       bronnen: ['h1853', 'arm55']
     },
-    56: { voornamen: 'Jan', achternaam: 'Jurgens', ovl: ['vóór 30 september 1840'], bijzonderheden: ['Was al overleden toen zijn zoon Johannes in 1840 trouwde.'], bronnen: ['h1840'] },
-    57: { voornamen: 'Cornelia', achternaam: 'Lena', ovl: ['vóór 30 september 1840'], bijzonderheden: ['Was al overleden toen haar zoon Johannes in 1840 trouwde.'], bronnen: ['h1840'] },
-    58: { voornamen: 'Frans Willem', achternaam: 'Dresselhuis', ovl: ['vóór 30 september 1840'], bijzonderheden: ['Was al overleden toen zijn dochter Anna Margaretha in 1840 trouwde.'], bronnen: ['h1840'] },
-    59: { voornamen: 'Sara', achternaam: 'Faber', ovl: ['vóór 30 september 1840'], bijzonderheden: ['Was al overleden toen haar dochter Anna Margaretha in 1840 trouwde.'], bronnen: ['h1840'] },
+    56: { voornamen: 'Jan', achternaam: 'Jurgens', ovl: ['vóór 30 september 1840'], woonde: ['Amsterdam (1803)'], bijzonderheden: ['Was al overleden toen zijn zoon Johannes in 1840 trouwde.'], bronnen: ['ad1803', 'h1840'] },
+    57: { voornamen: 'Cornelia', achternaam: 'Lena', ovl: ['vóór 30 september 1840'], woonde: ['Amsterdam (1803)'], bijzonderheden: ['Was al overleden toen haar zoon Johannes in 1840 trouwde.'], bronnen: ['ad1803', 'h1840'] },
+    58: {
+      voornamen: 'Frans Willem', achternaam: 'Dresselhuis', ovl: ['vóór 30 september 1840'],
+      woonde: ['Sloterdijk (1806)', 'Sloten (1808-1821)'],
+      bijzonderheden: [
+        'Verloor in juni 1820 zijn vrouw. In januari 1821 overleden binnen twee weken drie van hun kinderen: Jan van 6, Johanna van 12 en Frans Wilhelm van 9 jaar.',
+        'Was al overleden toen zijn dochter Anna Margaretha in 1840 trouwde. Waar hij vandaan kwam, is niet bekend.'
+      ],
+      bronnen: ['h1840', 'o1820', 'o1821a', 'o1821b', 'o1821c']
+    },
+    59: {
+      voornamen: 'Sara', achternaam: 'Faber',
+      ged: ['1770-03-14', 'Oosterkerk, Amsterdam'], ovl: ['1820-06-13', 'Sloten'],
+      woonde: ['Grote Wittenburgerstraat, Amsterdam (1790)', 'Sloterdijk (1806)', 'Sloten (1808-1820)'],
+      bijzonderheden: [
+        'Ging in 1790 in ondertrouw met Willem Bosdijker, een lutherse weduwnaar uit de streek van Osnabrück (Duitsland). Haar vader was erbij. Ze tekende zelf, met ‘Saara Faber’.',
+        'Willem Bosdijker werd in augustus 1793 begraven. Haar huwelijk met Frans Willem is niet gevonden.',
+        'Volgens de overlijdensakte werd zij 48 jaar. Volgens het doopboek was zij 50.',
+        'Haar dochter Anna Margaretha noemde in 1835 een kind Engelina. Zo heette ook de dochter uit Sara’s eerste huwelijk.'
+      ],
+      documenten: ['doop1770', 'ondertrouw1790'],
+      bronnen: ['h1840', 'ad1770', 'ot59', 'ab1793', 'ad1791', 'h1819b', 'o1820', 'o1821a', 'o1821b', 'o1821c']
+    },
     60: {
       voornamen: 'Jakop Filiep', achternaam: 'van der Nolden', ook: 'Jakop Fieliep van der Nolden',
       geb: ['ca. 1795', 'Doesburg', 'afgeleid uit de huwelijksakte'], ovl: ['vóór 1854'],
@@ -993,6 +1013,29 @@ window.KWARTIERSTAAT = {
       ],
       bronnen: ['ot106', 'arm107', 'h1824', 'mh2']
     },
+    118: {
+      voornamen: 'David', achternaam: 'Faber',
+      ged: ['1742-08-12', 'Oosterkerk, Amsterdam'], ovl: ['na 4 mei 1791'],
+      woonde: ['Wittenburg, Amsterdam (1769)', 'Grote Wittenburgerstraat, Amsterdam (1790)'],
+      bijzonderheden: [
+        'Kocht in februari 1788 samen met Jacob Faber, waarschijnlijk zijn broer, een huis in de Grote Wittenburgerstraat. In november kocht hij van Jacob een half huis in die straat, waarschijnlijk hetzelfde. In de gevel stond De Vergulde Klok.',
+        'Was in 1791 samen met Grietje getuige bij de doop van zijn kleindochter Engelina Bosdijker.',
+        'Kon schrijven: hij tekende zelf bij zijn ondertrouw.'
+      ],
+      documenten: ['doop1742', 'ondertrouw1769'],
+      bronnen: ['ad1742', 'ot118', 'ad1770', 'ad1771', 'ad1775', 'kw1788a', 'kw1788b', 'ot59', 'ad1791', 'o1820']
+    },
+    119: {
+      voornamen: 'Margaretha', achternaam: 'Ranning', ook: 'Grietje Ranning, Margaretha Ransing',
+      ged: ['1738-11-16', 'Zuiderkerk, Amsterdam'], ovl: ['na 4 mei 1791'],
+      woonde: ['Kattenburg, Amsterdam (1769)'],
+      bijzonderheden: [
+        'Ging in 1769 als Grietje Ranning in ondertrouw. Haar vader Willem was erbij. Ze tekende zelf.',
+        'De overlijdensakte van haar dochter Sara noemt haar Margaretha Ransing.'
+      ],
+      documenten: ['doop1738', 'ondertrouw1769'],
+      bronnen: ['ad1738', 'ot118', 'ad1770', 'ad1771', 'ad1775', 'ad1791', 'o1820']
+    },
     120: {
       voornamen: 'Derk', achternaam: 'van der Nolden',
       woonde: ['Leiden (1826)'],
@@ -1103,6 +1146,55 @@ window.KWARTIERSTAAT = {
       ],
       bronnen: ['lo1748', 'ld1758', 'ot98', 'sierag']
     },
+    236: {
+      voornamen: 'Pieter', achternaam: 'Faber',
+      geb: ['ca. 1707', 'Bolsward'], ovl: ['na 14 april 1769'],
+      woonde: ['Kattenburg, Amsterdam (1733)'],
+      bijzonderheden: [
+        'Kwam uit Bolsward in Friesland. Was 25 jaar bij zijn ondertrouw in 1733. Zijn vader Jacob was erbij.',
+        'Was in 1769 getuige bij de ondertrouw van zijn zoon David.',
+        'Kon schrijven: hij tekende zelf bij zijn ondertrouw.'
+      ],
+      documenten: ['ondertrouw1733'],
+      bronnen: ['ot236', 'ad1734', 'ad1736', 'ad1738f', 'ad1742', 'ad1745', 'ot118']
+    },
+    237: {
+      voornamen: 'Sara', achternaam: 'Verkuijlen', ook: 'Sara Verkuijle',
+      ged: ['1702-02-21', 'Nieuwe Kerk, Amsterdam', 'waarschijnlijk'], ovl: ['na 31 januari 1745'],
+      woonde: ['Looiersgracht, Amsterdam (1733)'],
+      bijzonderheden: [
+        'Haar ouders waren al overleden toen zij in 1733 in ondertrouw ging. Jan Wielinga stond haar bij. Hij kwam ook uit Bolsward en was waarschijnlijk haar zwager.',
+        'De leeftijd in die akte is slecht te lezen: 24 of 28 jaar. Volgens het doopboek was zij 31. Ze tekende met een kruisje.',
+        'De index van het archief geeft 22 februari 1702 als doopdatum. In het doopboek staat zij bij 21 februari.'
+      ],
+      documenten: ['doop1702', 'ondertrouw1733'],
+      bronnen: ['ad1702', 'ot1726', 'ot236', 'ad1734', 'ad1736', 'ad1738f', 'ad1742', 'ad1745']
+    },
+    238: {
+      voornamen: 'Willem', achternaam: 'Ranning', ook: 'Willem Rannich',
+      geb: ['ca. 1707', 'Amsterdam'], ovl: ['na 17 oktober 1779'],
+      woonde: ['Kattenburg, Amsterdam (1736-1767)', 'Grote Kattenburgerstraat, Amsterdam (1779)'],
+      bijzonderheden: [
+        'Was 29 jaar bij zijn ondertrouw in 1736. Zijn moeder was erbij.',
+        'Kon niet schrijven: hij tekende in 1736 met een kruisje en in 1779 met een merk.',
+        'Maakte op 17 oktober 1779 samen met Elsje een testament.',
+        'Op 7 april 1793 werd op het Sint-Anthonieskerkhof een Willem Ranning begraven. Het is niet zeker dat hij dit was.'
+      ],
+      documenten: ['ondertrouw1736'],
+      bronnen: ['ot238', 'ad1737', 'ad1738', 'ad1740', 'ad1742t', 'ad1744', 'na1745', 'ot1765', 'ot1767', 'ot118', 'na1779', 'ab1793r']
+    },
+    239: {
+      voornamen: 'Elsje Tjerks', achternaam: 'Haring', ook: 'Elsje Tjerks',
+      ged: ['1710-11-18', 'Lutherse Kerk, Amsterdam'], ovl: ['na 17 oktober 1779'],
+      woonde: ['Uilenburg, Amsterdam (1736)', 'Grote Kattenburgerstraat, Amsterdam (1779)'],
+      bijzonderheden: [
+        'Tjerks betekent: dochter van Tjerk. De naam Haring komt voor het eerst voor in 1731, toen zij en haar broer Claas getuigen waren bij een doop.',
+        'Verklaarde in 1745 bij een notaris wie de erfgenamen waren van haar zwager Frederik. Hij was met de VOC naar Oost-Indië gevaren en zou op die reis zijn overleden.',
+        'Kon schrijven. Ze tekende in 1736 met ‘elsie terks’ en in 1779 met ‘elsie haring’.'
+      ],
+      documenten: ['doop1710', 'ondertrouw1736'],
+      bronnen: ['ad1710', 'ad1731', 'ot238', 'ad1737', 'ad1738', 'ad1740', 'ad1742t', 'ad1744', 'na1745', 'na1779']
+    },
     254: {
       voornamen: 'Markus Jacobsz', achternaam: 'Pos',
       ged: ['1728-09-26', 'Oud-Loosdrecht'],
@@ -1191,6 +1283,87 @@ window.KWARTIERSTAAT = {
       bijzonderheden: ['Bij haar ondertrouw in 1725 was Geertruit Lamars getuige. Dat was haar stiefmoeder, met wie haar vader in 1716 in ondertrouw was gegaan.'],
       bronnen: ['ld1705', 'lo1725', 'ld1726', 'lo1731']
     },
+    472: {
+      voornamen: 'Jacob', achternaam: 'Faber',
+      ovl: ['na 17 april 1733'],
+      woonde: ['Bolsward (rond 1707)'],
+      bijzonderheden: [
+        'Was in 1733 getuige bij de ondertrouw van zijn zoon Pieter.',
+        'Waarschijnlijk was hij ook de Jacob Faber die in 1738 getuige was bij de doop van Pieters dochter Antje. De naam van zijn vrouw is niet gevonden.'
+      ],
+      bronnen: ['ot236', 'ad1738f']
+    },
+    474: {
+      voornamen: 'David', achternaam: 'Verkuijlen', ook: 'Davit Verkuijle',
+      uitleg: 'Hij is waarschijnlijk de vader van Sara Verkuijlen. Het bewijs is indirect. Jan Wielinga van de Looiersgracht trouwde in 1726 met Davids dochter Maria. Hij stond Sara in 1733 bij, en zij woonde toen ook op de Looiersgracht.',
+      ged: ['1671-02-04', 'Zuiderkerk, Amsterdam'], ovl: ['tussen 18 oktober 1726 en 17 april 1733'],
+      beroep: 'schilder (1694)',
+      woonde: ['Amsterdam, ‘in het Klooster’ (1694)'],
+      bijzonderheden: [
+        'Zijn ouders waren al overleden toen hij in 1694 in ondertrouw ging. Hij was nog minderjarig en had geen voogden. Daarom vroeg hij de burgemeesters om toestemming. Hij tekende zelf.',
+        'Was in 1698 een van de erfgenamen van Geurt Wouters, een voorvader van zijn moeder. Het ging om een graf.',
+        'Was in 1726 getuige bij de ondertrouw van zijn dochter Maria.'
+      ],
+      documenten: ['doop1671', 'ondertrouw1694'],
+      bronnen: ['ad1671', 'ot474', 'na1698', 'ad1702', 'ot1726']
+    },
+    475: {
+      voornamen: 'Sara', achternaam: 'van Hoboken',
+      uitleg: 'Zij is waarschijnlijk de moeder van Sara Verkuijlen. Het bewijs is indirect, net als bij David Verkuijlen.',
+      geb: ['ca. 1669', 'Utrecht'], ovl: ['vóór 17 april 1733'],
+      woonde: ['Bierkaai, Amsterdam (1694)'],
+      bijzonderheden: [
+        'Was 25 jaar bij haar ondertrouw in 1694. Haar ouders waren toen al overleden. Ze tekende met een kruisje.'
+      ],
+      documenten: ['ondertrouw1694'],
+      bronnen: ['ot474', 'ad1702']
+    },
+    476: {
+      voornamen: 'Jurgen', achternaam: 'Ranning', ook: 'Jurriaan Rannick',
+      ovl: ['vóór 26 januari 1745', null, 'waarschijnlijk al vóór 13 mei 1735'],
+      bijzonderheden: [
+        'Bij de ondertrouw van zijn zonen Hendrik en Willem, in 1735 en 1736, was alleen hun moeder aanwezig.',
+        'Zijn zoon Frederik voer in 1742 met de VOC naar Oost-Indië. Een verklaring uit 1745 noemt Jurgen en zijn hele gezin.'
+      ],
+      bronnen: ['na1745', 'ot1735', 'ad1735']
+    },
+    477: {
+      voornamen: 'Margaretha', achternaam: 'Minke', ook: 'Grietje Hendriks',
+      ovl: ['na 26 januari 1745'],
+      woonde: ['Amsterdam (1735-1745)'],
+      bijzonderheden: [
+        'Hendriks betekent: dochter van Hendrik. Zo heet zij bij de ondertrouw van haar zoon Willem in 1736. Een jaar eerder, bij zoon Hendrik, heet zij Margreta Minke.',
+        'Was in 1735, 1737 en 1744 getuige bij de doop van kleinkinderen.',
+        'Was in 1745 weduwe. Haar zoon Frederik zou toen op reis naar Oost-Indië zijn overleden.'
+      ],
+      bronnen: ['na1745', 'ot1735', 'ad1735', 'ot238', 'ad1737', 'ad1744']
+    },
+    478: {
+      voornamen: 'Tjerk', achternaam: 'Ulders', ook: 'Tjerk Ulderich, mogelijk Tjerk Haring',
+      geb: ['ca. 1686', 'Norden, Oost-Friesland (Duitsland)'], ovl: ['na 24 april 1714'],
+      beroep: 'zeeman',
+      woonde: ['Uilenburg, Amsterdam (1709)'],
+      bijzonderheden: [
+        'Was 22 jaar bij zijn ondertrouw in 1709. Zijn ouders waren toen al overleden. De akte noemt hem ‘varentman’: zeeman. Hij tekende met een kruisje.',
+        'Ulders betekent: zoon van Ulder of Ulderich. Zijn kinderen werden luthers gedoopt en gebruikten later de naam Haring.',
+        'In 1750 waren Tjerk Haring en Marretje Claas getuigen bij de doop van een kind van zoon Claas. Waarschijnlijk waren zij dat.'
+      ],
+      documenten: ['ondertrouw1709'],
+      bronnen: ['ot478', 'ad1710', 'ad1714', 'ad1750']
+    },
+    479: {
+      voornamen: 'Marretje', achternaam: 'Claas', ook: 'Marike Claas',
+      geb: ['ca. 1672', 'Tonderen (Tønder, nu Denemarken)'], ovl: ['na 19 oktober 1736'],
+      woonde: ['Binnen-Amstel, Amsterdam (1702)', 'Uilenburg, Amsterdam (1709)'],
+      bijzonderheden: [
+        'Claas betekent: dochter van Claas. Was 29 jaar bij haar eerste ondertrouw in 1702. Haar ouders waren toen al overleden.',
+        'Was weduwe van de zeeman Mangenus Andriesse, ook uit Tonderen, toen zij met Tjerk trouwde. Zij was ongeveer veertien jaar ouder dan Tjerk.',
+        'Tekende in 1702 en in 1709 met een kruisje.',
+        'Was in 1736 getuige bij de ondertrouw van haar dochter Elsje, en waarschijnlijk in 1750 nog bij een doop.'
+      ],
+      documenten: ['ondertrouw1702', 'ondertrouw1709'],
+      bronnen: ['ot479', 'ad1702c', 'ad1704', 'ot478', 'ad1710', 'ad1714', 'ot238', 'ad1750']
+    },
     508: {
       voornamen: 'Jacob Harmensz', achternaam: 'Pos', ook: 'Jacob Hemensse Pos',
       ovl: ['na 27 december 1752'],
@@ -1255,6 +1428,34 @@ window.KWARTIERSTAAT = {
       ],
       bronnen: ['ld1673', 'lo1701', 'ld1702s', 'ld1705', 'ld1708', 'ld1711', 'lo1716']
     },
+    948: {
+      voornamen: 'Jan Melisz', achternaam: 'Verkuijlen', ook: 'Jan Melisz',
+      uitleg: 'Hij is waarschijnlijk een voorouder. Dat hangt af van één stap: dat zijn zoon David de vader van Sara Verkuijlen was.',
+      geb: [null, 'Amsterdam'], ovl: ['tussen 26 januari 1682 en 8 oktober 1694'],
+      beroep: 'goudsmid (1642); pottenbakker (?) (1660)',
+      woonde: ['Halsteeg, Amsterdam (1642)', 'Prinsengracht, Amsterdam (1660)', 'Kleine Kattenburgerstraat, Amsterdam (1682)'],
+      bijzonderheden: [
+        'Melisz betekent: zoon van Melis. Zijn moeder was in 1642 getuige bij zijn eerste ondertrouw. De akte noemt hem goudsmid.',
+        'Kreeg zeven kinderen met zijn eerste vrouw Sara van Mansdale en ten minste drie met Elisabeth.',
+        'Kocht in 1656 een huis aan de Prinsengracht. Albert van IJsselmuijden, later zijn schoonvader, komt in dezelfde akte voor.',
+        'Verkocht in 1677 een pakhuis op de hoek van de Prinsengracht en het Molenpad.'
+      ],
+      documenten: ['ondertrouw1642', 'ondertrouw1660'],
+      bronnen: ['ot1642', 'na1656', 'ot948', 'ad1671', 'kw1677', 'ad1682', 'ab1682', 'na1698']
+    },
+    949: {
+      voornamen: 'Elisabeth', achternaam: 'van IJsselmuijden', ook: 'Lijsbeth van IJsselmuijden',
+      uitleg: 'Zij is waarschijnlijk een voorouder. Dat hangt af van één stap: dat haar zoon David de vader van Sara Verkuijlen was.',
+      ged: ['1634-02-09', 'Oude Kerk, Amsterdam'],
+      ovl: ['1682-02-05', 'Amsterdam', 'datum van de begrafenis in de Oosterkerk'],
+      woonde: ['Keizersgracht, Amsterdam (1660)', 'Prinsengracht, Amsterdam', 'Kleine Kattenburgerstraat, Amsterdam (1682)'],
+      bijzonderheden: [
+        'Haar vader was in 1660 getuige bij haar ondertrouw. Ze tekende zelf.',
+        'Werd begraven tien dagen na de doop van haar jongste dochter Elisabet. Ze was 47 of net 48 jaar. De begrafenis kostte 20 gulden en 15 stuivers.'
+      ],
+      documenten: ['doop1634', 'ondertrouw1660', 'begraven1682'],
+      bronnen: ['ad1634', 'ot948', 'ad1671', 'ad1682', 'ab1682', 'na1698']
+    },
     1020: {
       voornamen: 'Dirk Vreke', achternaam: 'Dorland',
       uitleg: 'Hij is waarschijnlijk een voorouder. Dat hangt af van één stap: dat Jan Dirksz Dorland de vader van Annetje Jans Dorland was.',
@@ -1312,6 +1513,38 @@ window.KWARTIERSTAAT = {
       ],
       bronnen: ['ld1671', 'ld1673', 'ld1676', 'ld1678', 'ld1680', 'lo1686', 'lo1701', 'ld1702s']
     },
+    1897: {
+      voornamen: 'Risgie (?)', achternaam: 'Jans',
+      uitleg: 'Zij is waarschijnlijk een voorouder. Dat hangt af van één stap: dat haar kleinzoon David de vader van Sara Verkuijlen was.',
+      ovl: ['na 28 februari 1642'],
+      woonde: ['Amsterdam'],
+      bijzonderheden: [
+        'Jans betekent: dochter van Jan. Haar voornaam is slecht te lezen.',
+        'Was in 1642 getuige bij de ondertrouw van haar zoon Jan. Haar man heette Melis. Meer is over hem niet bekend.'
+      ],
+      bronnen: ['ot1642']
+    },
+    1898: {
+      voornamen: 'Albert Albertsz', achternaam: 'van IJsselmuijden',
+      uitleg: 'Hij is waarschijnlijk een voorouder. Dat hangt af van één stap: dat zijn kleinzoon David de vader van Sara Verkuijlen was.',
+      ovl: ['na 7 september 1669'],
+      woonde: ['Keizersgracht, Amsterdam (1660-1669)'],
+      bijzonderheden: [
+        'Albertsz betekent: zoon van Albert.',
+        'Kocht in 1642 samen met Joris Hendricksz van Stamhorst een huis aan de Blauwburgwal.',
+        'Was in 1669 als oom getuige bij de ondertrouw van Lijsbet, een dochter van zijn broer Geurt.',
+        'Op 30 september 1670 werd in de Nieuwezijds Kapel een Albert van IJsselmuijden begraven. Het is niet zeker dat hij dit was.'
+      ],
+      bronnen: ['ad1634', 'kw1642', 'ad1647', 'ad1649', 'ot948', 'ot1669', 'ab1670', 'na1698']
+    },
+    1899: {
+      voornamen: 'Aeltje Joris', achternaam: 'van Stamhorst',
+      uitleg: 'Zij is waarschijnlijk een voorouder. Dat hangt af van één stap: dat haar kleinzoon David de vader van Sara Verkuijlen was.',
+      ovl: ['na 10 oktober 1649'],
+      woonde: ['Amsterdam'],
+      bijzonderheden: ['Joris betekent hier: dochter van Joris. Haar ondertrouw is niet gevonden.'],
+      bronnen: ['ad1634', 'ad1647', 'ad1649']
+    },
     2046: {
       voornamen: 'Pieter Dircksz', achternaam: 'de Nooij',
       uitleg: 'Hij is waarschijnlijk de vader van Rijkje Pieters de Noij. Het bewijs is indirect: haar vadersnaam, haar herkomst en de doop van Rijck in 1682.',
@@ -1347,6 +1580,32 @@ window.KWARTIERSTAAT = {
         'Haar zus Barbara liet haar erfenis na aan de kinderen van Cathalijna en Jan.'
       ],
       bronnen: ['lo1630', 'ld1646', 'ld1673', 'ln1682']
+    },
+    3796: {
+      voornamen: 'Albert Jansz', achternaam: 'van IJsselmuijden',
+      uitleg: 'Hij is waarschijnlijk een voorouder. Dat hangt af van één stap: dat zijn achterkleinzoon David de vader van Sara Verkuijlen was.',
+      bijzonderheden: [
+        'Jansz betekent: zoon van Jan. Hij is alleen bekend uit een verklaring over een erfenis uit 1698. Hij was toen al lang overleden.',
+        'Had met Lijsbeth vier zonen: Albert, Jan, Claas en Geurt. Er was ook een dochter.'
+      ],
+      bronnen: ['na1698']
+    },
+    3797: {
+      voornamen: 'Lijsbeth', achternaam: 'Geurts',
+      uitleg: 'Zij is waarschijnlijk een voorouder. Dat hangt af van één stap: dat haar achterkleinzoon David de vader van Sara Verkuijlen was.',
+      bijzonderheden: ['Geurts betekent: dochter van Geurt. Haar kleindochter Elisabeth van IJsselmuijden is waarschijnlijk naar haar genoemd.'],
+      bronnen: ['na1698']
+    },
+    3798: {
+      voornamen: 'Joris Hendricksz', achternaam: 'van Stamhorst',
+      uitleg: 'Hij is waarschijnlijk de vader van Aeltje Joris van Stamhorst. Het bewijs is indirect: haar vadersnaam, de doop van haar dochter Elisabeth in 1634, waar een Joris Hendricksz getuige was, en het huis dat hij in 1642 samen met haar man kocht.',
+      ovl: ['tussen 12 mei 1645 en 3 januari 1648'],
+      woonde: ['Amsterdam'],
+      bijzonderheden: [
+        'Hendricksz betekent: zoon van Hendrick.',
+        'Kocht in 1642 met Albert van IJsselmuijden een huis aan de Blauwburgwal. Zijn erfgenamen verkochten in 1648 een half huis op dezelfde gracht.'
+      ],
+      bronnen: ['kw1642', 'kw1645', 'kw1648', 'ad1634']
     },
 
     /* Generatie XIII: stambetovergrootouders */
@@ -1385,6 +1644,21 @@ window.KWARTIERSTAAT = {
       woonde: ['Kijfhoekstraat, Leiden (1630)'],
       bijzonderheden: ['Was in 1630 getuige bij de ondertrouw van haar dochter Cathalijna. Het is niet bekend of Godtschalck haar eigen naam was of die van haar man.'],
       bronnen: ['lo1630']
+    },
+    7594: {
+      voornamen: 'Geurt', achternaam: 'Wouters',
+      uitleg: 'Hij is waarschijnlijk een voorouder. Dat hangt af van één stap: dat David Verkuijlen, een nazaat van hem, de vader van Sara Verkuijlen was.',
+      beroep: 'slotenmaker',
+      bijzonderheden: ['Wouters betekent: zoon van Wouter. Zijn achterkleindochter Elisabeth werd in 1634 gedoopt. Hij leefde dus waarschijnlijk in de tweede helft van de zestiende eeuw.'],
+      verhaal: {
+        titel: 'Het graf van Geurt',
+        alineas: [
+          'Geurt is alleen bekend doordat hij een graf had: nummer 339 in wat waarschijnlijk de ‘grote Capel’ heette. De index op de akte noemt Leiden.',
+          'In 1698 wilden zijn nazaten laten vastleggen dat het graf van hen was. Twee vrouwen uit de familie vertelden een notaris in Amsterdam wie van wie afstamde, van Geurt tot en met de kinderen van Jan Melisz Verkuijlen.',
+          'De akte volgt ook andere takken. Een neef overleed in Oost-Indië. Een andere was volgens de akte ‘geworden een renegaat in Turkijen’. Dat betekende dat hij zijn geloof had opgegeven.'
+        ]
+      },
+      bronnen: ['na1698']
     }
   },
 
@@ -1703,7 +1977,18 @@ window.KWARTIERSTAAT = {
     ] },
     { man: 54, vrouw: 55, kinderen: [{ nr: 27 }] },
     { man: 56, vrouw: 57, kinderen: [{ nr: 28 }] },
-    { man: 58, vrouw: 59, kinderen: [{ nr: 29 }] },
+    { man: { naam: 'Willem Bosdijker', ovl: ['1793-08-27', 'Amsterdam', 'datum van de begrafenis'],
+        toelichting: 'Was weduwnaar van Jannetje de Wijman.' },
+      vrouw: 59, tr: ['1790-05-07', 'Amsterdam', 'datum van de ondertrouw'], kinderen: [
+      { naam: 'Engelina Bosdijker', geb: ['1791-05-01', 'Amsterdam'], ged: ['1791-05-04', 'Nieuwe Kerk, Amsterdam'],
+        tr: [['Nicolaas van der Horst', '1819-08-04', 'Amsterdam']] }
+    ] },
+    { man: 58, vrouw: 59, kinderen: [
+      { nr: 29 },
+      { naam: 'Johanna Dresselhuis', geb: ['ca. 1808', 'Sloten'], ovl: ['1821-01-18', 'Sloten'] },
+      { naam: 'Frans Wilhelm Dresselhuis', geb: ['ca. 1811', 'Sloten'], ovl: ['1821-01-19', 'Sloten'] },
+      { naam: 'Jan Dresselhuis', geb: ['ca. 1814', 'Sloten'], ovl: ['1821-01-06', 'Sloten'] }
+    ] },
     { man: 60, vrouw: 61, tr: ['1826-12-27', 'Amsterdam'], kinderen: [
       { naam: 'Maria Sofia van der Nolden', geb: ['ca. 1829'], tr: [['Harmanus van Raam', '1846-11-04', 'Amsterdam']] },
       { naam: 'Jacob Dirk van der Nolden', geb: ['1830-05-02', 'Amsterdam'], beroep: 'suikerbakker',
@@ -1812,6 +2097,11 @@ window.KWARTIERSTAAT = {
       { naam: 'Margretha Swart', geb: ['1806-07-20', 'Amsterdam'] },
       { naam: 'Casper Swart', geb: ['1810-01-07', 'Amsterdam'] }
     ] },
+    { man: 118, vrouw: 119, tr: ['1769-04-14', 'Amsterdam', 'datum van de ondertrouw'], kinderen: [
+      { nr: 59 },
+      { naam: 'Willem Faber', ged: ['1771-08-18', 'Zuiderkerk, Amsterdam'] },
+      { naam: 'Pieter Faber', ged: ['1775-08-06', 'Oudezijds Kapel, Amsterdam'] }
+    ] },
     { man: 120, vrouw: 121, kinderen: [{ nr: 60 }] },
     { man: 122, vrouw: 123, kinderen: [{ nr: 61 }] },
     { man: 124, vrouw: 125, kinderen: [{ nr: 62 }] },
@@ -1848,6 +2138,22 @@ window.KWARTIERSTAAT = {
       { naam: 'Abraham Sirag', ged: ['1764-07-08', 'Leiden'] },
       { naam: 'Eva Agatha Sirag', ged: ['1767-09-02', 'Leiden'] },
       { naam: 'Jannetje Sirag', ged: ['1769-12-03', 'Leiden'] }
+    ] },
+    { man: 236, vrouw: 237, tr: ['1733-04-17', 'Amsterdam', 'datum van de ondertrouw'], kinderen: [
+      { naam: 'Jacobus Faber', ged: ['1734-02-17', 'Zuiderkerk, Amsterdam'] },
+      { naam: 'David Faber', ged: ['1736-12-25', 'Amsterdam'], ovl: ['vóór 12 augustus 1742'] },
+      { naam: 'Antje Faber', ged: ['1738-12-04', 'Amstelkerk, Amsterdam'] },
+      { nr: 118 },
+      { naam: 'Sara Faber', ged: ['1745-01-31', 'Oosterkerk, Amsterdam'] }
+    ] },
+    { man: 238, vrouw: 239, tr: ['1736-10-19', 'Amsterdam', 'datum van de ondertrouw'], kinderen: [
+      { naam: 'Jurian Ranning', ged: ['1737-07-28', 'Nieuwe Kerk, Amsterdam'] },
+      { nr: 119 },
+      { naam: 'Catharina (Caatje) Ranning', ged: ['1740-08-28', 'Zuiderkerk, Amsterdam'],
+        tr: [['Willem Brent (?)', '1765', 'Amsterdam']] },
+      { naam: 'Tjerk Ranning', ged: ['1742-10-26', 'Oude Kerk, Amsterdam'] },
+      { naam: 'Pieternelletje Ranning', ged: ['1744-11-01', 'Oude Kerk, Amsterdam'],
+        tr: [['Jacob Baalen', '1767', 'Amsterdam']], toelichting: 'De index op het doopboek noemt haar Pieter.' }
     ] },
     { man: 254, vrouw: 255, tr: ['1759-04-22', 'Oud-Loosdrecht'], kinderen: [
       { nr: 127 },
@@ -1900,6 +2206,36 @@ window.KWARTIERSTAAT = {
       { naam: 'Pieter Sirag', ged: ['1735-07-06', 'Leiden'] },
       { naam: 'Agatha Sirag', ged: ['1742-01-07', 'Leiden'] }
     ] },
+    { man: 472, kinderen: [{ nr: 236 }] },
+    { man: 474, vrouw: 475, tr: ['1694-10-08', 'Amsterdam', 'datum van de ondertrouw'], kinderen: [
+      { naam: 'Johannis Verkuijlen', ged: ['1696-07-20', 'Westerkerk, Amsterdam'] },
+      { naam: 'Maria Elisabeth Verkuijlen', ged: ['1698-08-24', 'Nieuwezijds Kapel, Amsterdam'],
+        tr: [['Jan Wielinga', '1726', 'Amsterdam']] },
+      { naam: 'Sara Verkuijlen', ged: ['1700-10-27', 'Nieuwe Kerk, Amsterdam'], ovl: ['vóór 21 februari 1702'] },
+      { nr: 237 },
+      { naam: 'David Verkuijlen', ged: ['1704-10-29', 'Amsterdam'], tr: [['Anna Doorte Lutjens', '1742', 'Amsterdam']] },
+      { naam: 'Jacob Verkuijlen', ged: ['1707-09-16', 'Oude Kerk, Amsterdam'], ovl: ['vóór 12 mei 1709'] },
+      { naam: 'Jacob Verkuijlen', ged: ['1709-05-12', 'Nieuwe Kerk, Amsterdam'] }
+    ] },
+    { man: 476, vrouw: 477, kinderen: [
+      { naam: 'Hendrik Ranning', geb: ['ca. 1703', 'Amsterdam'], tr: [['Elisabeth Uurling', '1735', 'Amsterdam']] },
+      { nr: 238 },
+      { naam: 'Johanna Ranning', geb: ['ca. 1709'] },
+      { naam: 'Egbert Ranning', geb: ['ca. 1714'], tr: [['Trijntje de Bruijn', '1750', 'Amsterdam']] },
+      { naam: 'Frederik Ranning', geb: [null, 'Amsterdam'], ovl: ['tussen 1742 en 26 januari 1745', null, 'volgens de verklaring van zijn familie'],
+        beroep: 'matroos', toelichting: 'Voer in 1742 voor de VOC met het schip Nieuwerkerk naar Oost-Indië.' }
+    ] },
+    { man: { naam: 'Mangenus Andriesse', geb: ['ca. 1680', 'Tonderen (Tønder, nu Denemarken)'], ovl: ['tussen 16 november 1704 en 5 april 1709'], beroep: 'zeeman' },
+      vrouw: 479, tr: ['1702-02-18', 'Amsterdam', 'datum van de ondertrouw'], kinderen: [
+      { naam: 'Christina, dochter van Mangenus', ged: ['1702-11-08', 'Lutherse Kerk, Amsterdam'], tr: [['Cornelis de Bruijn', 'vóór 23 augustus 1731']],
+        toelichting: 'Heette later Christina Magnus de Graaf.' },
+      { naam: 'Catharina, dochter van Mangenus', ged: ['1704-11-16', 'Lutherse Kerk, Amsterdam'] }
+    ] },
+    { man: 478, vrouw: 479, tr: ['1709-04-05', 'Amsterdam', 'datum van de ondertrouw'], kinderen: [
+      { nr: 239 },
+      { naam: 'Claas Tjerks Haring', ged: ['1714-04-24', 'Lutherse Kerk, Amsterdam'], beroep: 'scheepstimmerman',
+        tr: [['Anna Burggraaff'], ['Aaltje ten Poel', '1749', 'Amsterdam']] }
+    ] },
     { man: 508, vrouw: 509, tr: ['ca. maart 1722', 'Oud-Loosdrecht', 'waarschijnlijk; de inschrijving is bijna niet te lezen'], kinderen: [
       { naam: 'Harmen Pos', ged: ['1725-01-03', 'Oud-Loosdrecht'], tr: [['Aaltje Groenhof', '1753-11-11', 'Oud-Loosdrecht']] },
       { naam: 'Jan Pos', ged: ['1726-09-27', 'Oud-Loosdrecht'], tr: [['Dievertje Gerrits Krijt', '1752-05-24', 'Oud-Loosdrecht']] },
@@ -1927,6 +2263,22 @@ window.KWARTIERSTAAT = {
       tr: ['tussen 1711 en 1716'], kinderen: [] },
     { man: 794, vrouw: { naam: 'Geertruijt la Mars', toelichting: 'Ging op 11 januari 1738 als weduwe in ondertrouw met Johannes Boomhouwer.' },
       tr: ['1716-11-13', 'Leiden', 'datum van de ondertrouw'], kinderen: [] },
+    { man: 948, vrouw: { naam: 'Sara van Mansdale', geb: ['ca. 1618', 'Amsterdam'], ovl: ['1658-10-11', 'Amsterdam', 'datum van de begrafenis'] },
+      tr: ['1642-02-28', 'Amsterdam', 'datum van de ondertrouw'], kinderen: [
+      { naam: 'David, zoon van Jan Melisz', ged: ['1643-01-22', 'Oude Kerk, Amsterdam'], ovl: ['vóór 16 september 1649'] },
+      { naam: 'Johannis, zoon van Jan Melisz', ged: ['1644-04-03', 'Oude Kerk, Amsterdam'] },
+      { naam: 'Sara Verkuijlen', ged: ['1646-05-15', 'Oude Kerk, Amsterdam'], ovl: ['na 21 februari 1702'],
+        tr: [['Michiel Hages', '1668', 'Amsterdam']], toelichting: 'Vertelde in 1698 bij de notaris wie de nazaten van Geurt Wouters waren.' },
+      { naam: 'Melis, zoon van Jan Melisz', ged: ['1647-11-24', 'Oude Kerk, Amsterdam'] },
+      { naam: 'David, zoon van Jan Melisz', ged: ['1649-09-16', 'Nieuwe Kerk, Amsterdam'], ovl: ['vóór 4 februari 1671'] },
+      { naam: 'Anneken, dochter van Jan Melisz', ged: ['1652-12-03', 'Nieuwe Kerk, Amsterdam'] },
+      { naam: 'Jacob, zoon van Jan Melisz', ged: ['1655-05-09', 'Zuiderkerk, Amsterdam'] }
+    ] },
+    { man: 948, vrouw: 949, tr: ['1660-01-22', 'Amsterdam', 'datum van de ondertrouw'], kinderen: [
+      { naam: 'Anneke Verkuijlen', ged: ['1665-10-28', 'Westerkerk, Amsterdam'], ovl: ['vóór 8 maart 1698'] },
+      { nr: 474 },
+      { naam: 'Elisabet Verkuijlen', ged: ['1682-01-26', 'Oosterkerk, Amsterdam'], ovl: ['na 8 maart 1698'] }
+    ] },
     { man: 1020, vrouw: 1021, tr: ['1712-03-13', 'Oud-Loosdrecht'], kinderen: [{ nr: 510 }] },
     { man: 1022, vrouw: 1023, tr: ['1703-03-11', 'Oud-Loosdrecht', 'datum van de ondertrouw'], kinderen: [
       { naam: 'Geertje Meijers', ged: ['1712-10-23', 'Oud-Loosdrecht'] },
@@ -1943,6 +2295,14 @@ window.KWARTIERSTAAT = {
     ] },
     { man: { naam: 'Lucas Schoute', toelichting: 'Was weduwnaar van Cornelia Besijn, een zus van Samuel.' }, vrouw: 1591,
       tr: ['1686-05-25', 'Leiden', 'datum van de ondertrouw'], kinderen: [] },
+    { vrouw: 1897, kinderen: [{ nr: 948 }] },
+    { man: 1898, vrouw: 1899, tr: ['vóór 9 februari 1634'], kinderen: [
+      { nr: 949 },
+      { naam: 'Aeltje van IJsselmuijden', ged: ['1647-03-03', 'Oude Kerk, Amsterdam'] },
+      { naam: 'Claas van IJsselmuijden', ged: ['1649-10-10', 'Nieuwe Kerk, Amsterdam'], ovl: ['vóór 8 maart 1698'] },
+      { naam: 'Joris van IJsselmuijden', ovl: ['vóór 8 maart 1698'], tr: [['Sara Stuurmans']] },
+      { naam: 'Albert van IJsselmuijden' }
+    ] },
     { man: 2046, vrouw: 2047, kinderen: [
       { naam: 'Dirck de Nooij', ged: ['1677-06-07', 'Nieuw-Loosdrecht'] },
       { nr: 1023 },
@@ -1962,10 +2322,18 @@ window.KWARTIERSTAAT = {
       { naam: 'Cornelia Besijn', ovl: ['vóór 25 mei 1686'], tr: [['Jan Jansz Bitter'], ['Lucas Schoute']] },
       { naam: 'Jacob Besijn' }
     ] },
+    { man: 3796, vrouw: 3797, kinderen: [
+      { nr: 1898 },
+      { naam: 'Jan Albertsz van IJsselmuijden' },
+      { naam: 'Claas Albertsz van IJsselmuijden' },
+      { naam: 'Geurt Albertsz van IJsselmuijden' }
+    ] },
+    { man: 3798, kinderen: [{ nr: 1899 }] },
     { man: 6360, vrouw: { naam: 'Tannetgen Blommaerts', geb: [null, 'Nieuwpoort, Vlaanderen'], ovl: ['vóór 1 juni 1605'] },
       tr: ['1603-10-17', 'Leiden', 'datum van de ondertrouw'], kinderen: [] },
     { man: 6360, vrouw: 6361, tr: ['1605-06-01', 'Leiden', 'datum van de ondertrouw'], kinderen: [{ nr: 3180 }] },
-    { vrouw: 6363, kinderen: [{ nr: 3181 }] }
+    { vrouw: 6363, kinderen: [{ nr: 3181 }] },
+    { man: 7594, kinderen: [{ nr: 3797 }] }
   ],
 
   documenten: {
@@ -2093,6 +2461,96 @@ window.KWARTIERSTAAT = {
       src: 'afbeeldingen/begraafboek-berghem-1728.jpg', breedte: 1165, hoogte: 491,
       alt: 'Uitsnede uit het begraafboek van Berghem, met de handgeschreven regels van juli tot september 1728',
       bijschrift: 'Begrafenis van Franciscus Gerit Sebers op 25 augustus 1728, uit het begraafboek van Berghem. BHIC.'
+    },
+    ondertrouw1642: {
+      src: 'afbeeldingen/ondertrouw-amsterdam-1642.jpg', breedte: 1500, hoogte: 821,
+      alt: 'Uitsnede uit het ondertrouwregister van Amsterdam, met de inschrijving van Jan Melisz en Sara van Mansdale en hun handtekeningen',
+      bijschrift: 'Eerste ondertrouw van Jan Melisz Verkuijlen, met Sara van Mansdale, Amsterdam, 28 februari 1642. Stadsarchief Amsterdam, archief 5001, inventaris 457.'
+    },
+    ondertrouw1660: {
+      src: 'afbeeldingen/ondertrouw-amsterdam-1660.jpg', breedte: 1500, hoogte: 836,
+      alt: 'Uitsnede uit het ondertrouwregister van Amsterdam, met de inschrijving van Jan Melisz Verkuijlen en Elisabeth van IJsselmuijden en hun handtekeningen',
+      bijschrift: 'Ondertrouw van Jan Melisz Verkuijlen en Elisabeth van IJsselmuijden, Amsterdam, 22 januari 1660. Stadsarchief Amsterdam, archief 5001, inventaris 480.'
+    },
+    ondertrouw1694: {
+      src: 'afbeeldingen/ondertrouw-amsterdam-1694.jpg', breedte: 1500, hoogte: 716,
+      alt: 'Uitsnede uit het ondertrouwregister van Amsterdam, met de inschrijving van David Verkuijlen en Sara van Hoboken, een aantekening in de kantlijn, zijn handtekening en haar kruisje',
+      bijschrift: 'Ondertrouw van David Verkuijlen en Sara van Hoboken, Amsterdam, 8 oktober 1694. Stadsarchief Amsterdam, archief 5001, inventaris 523.'
+    },
+    ondertrouw1702: {
+      src: 'afbeeldingen/ondertrouw-amsterdam-1702.jpg', breedte: 1500, hoogte: 827,
+      alt: 'Uitsnede uit het ondertrouwregister van Amsterdam, met de inschrijving van Mangenus Andriesse en Marike Claas en twee kruisjes',
+      bijschrift: 'Eerste ondertrouw van Marretje Claas, met Mangenus Andriesse, Amsterdam, 18 februari 1702. Stadsarchief Amsterdam, archief 5001, inventaris 534.'
+    },
+    ondertrouw1709: {
+      src: 'afbeeldingen/ondertrouw-amsterdam-1709.jpg', breedte: 1500, hoogte: 746,
+      alt: 'Uitsnede uit het ondertrouwregister van Amsterdam, met de inschrijving van Tjerk Ulders en Marretje Claas en twee kruisjes',
+      bijschrift: 'Ondertrouw van Tjerk Ulders en Marretje Claas, Amsterdam, 5 april 1709. Stadsarchief Amsterdam, archief 5001, inventaris 706.'
+    },
+    ondertrouw1733: {
+      src: 'afbeeldingen/ondertrouw-amsterdam-1733.jpg', breedte: 1500, hoogte: 949,
+      alt: 'Uitsnede uit het ondertrouwregister van Amsterdam, met de inschrijving van Pieter Faber en Sara Verkuijlen, zijn handtekening en haar kruisje',
+      bijschrift: 'Ondertrouw van Pieter Faber en Sara Verkuijlen, Amsterdam, 17 april 1733. Stadsarchief Amsterdam, archief 5001, inventaris 574.'
+    },
+    ondertrouw1736: {
+      src: 'afbeeldingen/ondertrouw-amsterdam-1736.jpg', breedte: 1500, hoogte: 834,
+      alt: 'Uitsnede uit het ondertrouwregister van Amsterdam, met de inschrijving van Willem Ranning en Elsje Tjerks, zijn kruisje en haar handtekening',
+      bijschrift: 'Ondertrouw van Willem Ranning en Elsje Tjerks Haring, Amsterdam, 19 oktober 1736. Stadsarchief Amsterdam, archief 5001, inventaris 579.'
+    },
+    ondertrouw1769: {
+      src: 'afbeeldingen/ondertrouw-amsterdam-1769.jpg', breedte: 1500, hoogte: 961,
+      alt: 'Uitsnede uit het ondertrouwregister van Amsterdam, met de inschrijving van David Faber en Grietje Ranning en hun handtekeningen',
+      bijschrift: 'Ondertrouw van David Faber en Margaretha (Grietje) Ranning, Amsterdam, 14 april 1769. Stadsarchief Amsterdam, archief 5001, inventaris 614.'
+    },
+    ondertrouw1790: {
+      src: 'afbeeldingen/ondertrouw-amsterdam-1790.jpg', breedte: 1500, hoogte: 769,
+      alt: 'Uitsnede uit het ondertrouwregister van Amsterdam, met de inschrijving van Willem Bosdijker en Sara Faber en hun handtekeningen',
+      bijschrift: 'Ondertrouw van Sara Faber met haar eerste man, Willem Bosdijker, Amsterdam, 7 mei 1790. Stadsarchief Amsterdam, archief 5001, inventaris 758.'
+    },
+    doop1634: {
+      src: 'afbeeldingen/doopboek-amsterdam-1634.jpg', breedte: 1500, hoogte: 147,
+      alt: 'Uitsnede van twee regels uit het doopboek van de Oude Kerk in Amsterdam, met de handgeschreven inschrijving van 9 februari 1634',
+      bijschrift: 'Doop van Elisabeth van IJsselmuijden op 9 februari 1634, uit het gereformeerde doopboek van de Oude Kerk in Amsterdam. Stadsarchief Amsterdam, archief 5001, inventaris 6.'
+    },
+    doop1671: {
+      src: 'afbeeldingen/doopboek-amsterdam-1671.jpg', breedte: 1500, hoogte: 347,
+      alt: 'Uitsnede uit het doopboek van de Zuiderkerk in Amsterdam, met twee handgeschreven inschrijvingen van 4 februari 1671',
+      bijschrift: 'Doop van David Verkuijlen op 4 februari 1671 (onderste inschrijving), uit het gereformeerde doopboek van de Zuiderkerk in Amsterdam. Stadsarchief Amsterdam, archief 5001, inventaris 96.'
+    },
+    doop1702: {
+      src: 'afbeeldingen/doopboek-amsterdam-1702.jpg', breedte: 1110, hoogte: 606,
+      alt: 'Uitsnede uit het doopboek van de Nieuwe Kerk in Amsterdam, met de handgeschreven inschrijving van Sara, dochter van David Verkuijlen en Sara van Hoboken',
+      bijschrift: 'Doop van Sara, dochter van David Verkuijlen, op 21 februari 1702. Waarschijnlijk is zij de Sara Verkuijlen die met Pieter Faber trouwde. Uit het gereformeerde doopboek van de Nieuwe Kerk in Amsterdam. Stadsarchief Amsterdam, archief 5001, inventaris 47.'
+    },
+    doop1710: {
+      src: 'afbeeldingen/doopboek-amsterdam-1710.jpg', breedte: 962, hoogte: 577,
+      alt: 'Uitsnede uit het doopboek van de Lutherse Kerk in Amsterdam, met de handgeschreven inschrijving van 18 november 1710',
+      bijschrift: 'Doop van Elsje, dochter van Tjerk Ulderich, op 18 november 1710, uit het doopboek van de Lutherse Kerk in Amsterdam. Stadsarchief Amsterdam, archief 5001, inventaris 194.'
+    },
+    doop1738: {
+      src: 'afbeeldingen/doopboek-amsterdam-1738.jpg', breedte: 1500, hoogte: 327,
+      alt: 'Uitsnede uit het doopboek van de Zuiderkerk in Amsterdam, met twee handgeschreven inschrijvingen van 16 november 1738',
+      bijschrift: 'Doop van Margaretha Ranning op 16 november 1738 (onderste inschrijving), uit het gereformeerde doopboek van de Zuiderkerk in Amsterdam. Stadsarchief Amsterdam, archief 5001, inventaris 101.'
+    },
+    doop1742: {
+      src: 'afbeeldingen/doopboek-amsterdam-1742.jpg', breedte: 1500, hoogte: 203,
+      alt: 'Uitsnede uit het doopboek van de Oosterkerk in Amsterdam, met de handgeschreven inschrijving van 12 augustus 1742',
+      bijschrift: 'Doop van David Faber op 12 augustus 1742, uit het gereformeerde doopboek van de Oosterkerk in Amsterdam. Stadsarchief Amsterdam, archief 5001, inventaris 90.'
+    },
+    doop1770: {
+      src: 'afbeeldingen/doopboek-amsterdam-1770.jpg', breedte: 1500, hoogte: 239,
+      alt: 'Uitsnede uit het doopboek van de Oosterkerk in Amsterdam, met de handgeschreven inschrijving van 14 maart 1770',
+      bijschrift: 'Doop van Sara Faber op 14 maart 1770, uit het gereformeerde doopboek van de Oosterkerk in Amsterdam. Stadsarchief Amsterdam, archief 5001, inventaris 91.'
+    },
+    doop1803: {
+      src: 'afbeeldingen/doopboek-amsterdam-1803.jpg', breedte: 1500, hoogte: 760,
+      alt: 'Uitsnede uit het doopboek van de Westerkerk in Amsterdam, met de handgeschreven inschrijving van 4 december 1803',
+      bijschrift: 'Doop van Johannes Jurgens op 4 december 1803, uit het gereformeerde doopboek van de Westerkerk in Amsterdam. Stadsarchief Amsterdam, archief 5001, inventaris 114.'
+    },
+    begraven1682: {
+      src: 'afbeeldingen/begraafboek-amsterdam-1682.jpg', breedte: 1500, hoogte: 376,
+      alt: 'Uitsnede uit het begraafboek van de Oosterkerk in Amsterdam, met de handgeschreven inschrijving van 5 februari 1682 en de kosten',
+      bijschrift: 'Begrafenis van Elisabeth van IJsselmuijden op 5 februari 1682, uit het begraafboek van de Oosterkerk in Amsterdam. Stadsarchief Amsterdam, archief 5001, inventaris 1086.'
     },
     overleden1813: {
       src: 'afbeeldingen/overlijden-megen-1813.jpg', breedte: 1500, hoogte: 2029,
@@ -2233,6 +2691,67 @@ window.KWARTIERSTAAT = {
     ot104: ['Ondertrouw Beekman × Prans, Amsterdam 19-11-1784 (archief 5001, inventaris 754)', 'https://archief.amsterdam/indexen/deeds/9e564a8a-862a-483a-883e-0ce4eba3b943'],
     ot106: ['Ondertrouw Swart × Boekstal, Amsterdam 5-5-1797 (archief 5001, inventaris 642)', 'https://archief.amsterdam/indexen/deeds/34e150b1-2782-4f0b-a817-3e9cd7bd69e8'],
     d1793: ['Doop Isaak Sierag en Pieternella Christina Hoogendorp, Noorderkerk, Amsterdam 23-1-1793 (archief 5001, inventaris 85)', 'https://archief.amsterdam/indexen/deeds/88660b1a-955b-4a95-b14f-0eb7298d0c44'],
+    ot59: ['Ondertrouw Bosdijker × Faber, Amsterdam 7-5-1790 (archief 5001, inventaris 758)', 'https://www.openarchieven.nl/saa:02ce686d-46c5-4cb3-9968-af0460da55b5'],
+    ot118: ['Ondertrouw Faber × Ranning, Amsterdam 14-4-1769 (archief 5001, inventaris 614)', 'https://www.openarchieven.nl/saa:6f90005b-8fc6-43c8-89f7-ebf2d98ad323'],
+    ot236: ['Ondertrouw Faber × Verkuijlen, Amsterdam 17-4-1733 (archief 5001, inventaris 574)', 'https://www.openarchieven.nl/saa:239d304f-5d85-41bf-934e-ccb726e2c685'],
+    ot238: ['Ondertrouw Ranning × Tjerks, Amsterdam 19-10-1736 (archief 5001, inventaris 579)', 'https://www.openarchieven.nl/saa:07744c9c-62b0-48e8-92df-9c1a07868503'],
+    ot474: ['Ondertrouw Verkuijlen × van Hoboken, Amsterdam 8-10-1694 (archief 5001, inventaris 523)', 'https://www.openarchieven.nl/saa:bbcf48a7-4484-45aa-9557-7a0e0f5c2a57'],
+    ot478: ['Ondertrouw Ulders × Claas, Amsterdam 5-4-1709 (archief 5001, inventaris 706)', 'https://www.openarchieven.nl/saa:f10b1d53-957b-4cc6-9ac9-8936bf1b450a'],
+    ot479: ['Ondertrouw Andriesse × Claas, Amsterdam 18-2-1702 (archief 5001, inventaris 534)', 'https://www.openarchieven.nl/saa:73a8af66-a808-4cb6-981b-2413226ebe11'],
+    ot948: ['Ondertrouw Verkuijlen × van IJsselmuijden, Amsterdam 22-1-1660 (archief 5001, inventaris 480)', 'https://www.openarchieven.nl/saa:742e1696-8739-4dd2-8af5-d174fb35867f'],
+    ot1642: ['Ondertrouw Melisz × van Mansdale, Amsterdam 28-2-1642 (archief 5001, inventaris 457)', 'https://www.openarchieven.nl/saa:775c0e49-f105-41cd-85e9-aec1f03d2453'],
+    ot1669: ['Ondertrouw Meijnderts × van IJsselmuijden, Amsterdam 7-9-1669', 'https://www.openarchieven.nl/saa:76fa82a7-b327-4fa2-97d7-b809d5570d55'],
+    ot1726: ['Ondertrouw Wielinga × Verkuijlen, Amsterdam 18-10-1726 (archief 5001, inventaris 565)', 'https://www.openarchieven.nl/saa:9e4c06d3-51cf-4585-8267-30c98f04825f'],
+    ot1735: ['Ondertrouw Ranning × Uurling, Amsterdam 13-5-1735 (archief 5001, inventaris 577)', 'https://www.openarchieven.nl/saa:ef31d5ee-cf08-42c7-b9c9-44efe747e7ce'],
+    ot1765: ['Ondertrouw Brent × Ranning, Amsterdam 7-6-1765', 'https://www.openarchieven.nl/saa:a9a49a55-5e1b-4c4b-bad1-dd9bc4ec66f7'],
+    ot1767: ['Ondertrouw Baalen × Ranning, Amsterdam 8-5-1767', 'https://www.openarchieven.nl/saa:f7763767-73ea-44fe-9727-01f00ad5acee'],
+    ad1634: ['Doop Elisabeth van IJsselmuijden, Oude Kerk, Amsterdam 9-2-1634 (archief 5001, inventaris 6)', 'https://www.openarchieven.nl/saa:dec4bbd8-7545-4386-b2b4-709597bcf3f5'],
+    ad1647: ['Doop Aeltje van IJsselmuijden, Oude Kerk, Amsterdam 3-3-1647', 'https://www.openarchieven.nl/saa:0cd2c4c6-24ae-4aef-b034-979d1bcb62d9'],
+    ad1649: ['Doop Claas van IJsselmuijden, Nieuwe Kerk, Amsterdam 10-10-1649 (archief 5001, inventaris 43)', 'https://www.openarchieven.nl/saa:c39b8121-f700-4573-b5b9-f55baa485f02'],
+    ad1671: ['Doop David Verkuijlen, Zuiderkerk, Amsterdam 4-2-1671 (archief 5001, inventaris 96)', 'https://www.openarchieven.nl/saa:401d07f0-c5ed-4d93-9593-140e47782012'],
+    ad1682: ['Doop Elisabet Verkuijlen, Oosterkerk, Amsterdam 26-1-1682', 'https://www.openarchieven.nl/saa:e9548067-7674-45c5-a0af-b107731ddc3c'],
+    ad1702: ['Doop Sara Verkuijlen, Nieuwe Kerk, Amsterdam 21-2-1702 (archief 5001, inventaris 47)', 'https://www.openarchieven.nl/saa:e1281362-6fb7-4738-8b5b-b4d4bfb92ca1'],
+    ad1702c: ['Doop Christina, dochter van Mangenus Andriesse, Lutherse Kerk, Amsterdam 8-11-1702', 'https://www.openarchieven.nl/saa:da7f240c-164e-44ac-a5c9-fa5b19138f09'],
+    ad1704: ['Doop Catharina, dochter van Mangenus Andriesse, Lutherse Kerk, Amsterdam 16-11-1704', 'https://www.openarchieven.nl/saa:173180f4-c08b-4df7-8e09-46a79b5327fc'],
+    ad1710: ['Doop Elsje, dochter van Tjerk Ulderich, Lutherse Kerk, Amsterdam 18-11-1710 (archief 5001, inventaris 194)', 'https://www.openarchieven.nl/saa:99984213-a7c6-4d19-827c-f7ece8370312'],
+    ad1714: ['Doop Claas, zoon van Tjerk Ulderich, Lutherse Kerk, Amsterdam 24-4-1714 (archief 5001, inventaris 198)', 'https://www.openarchieven.nl/saa:19c185fe-9295-4f50-ae74-eb8d0c94d92b'],
+    ad1731: ['Doop van een kind van Cornelis de Bruijn, met Elsje en Claas Haring als getuigen, Amsterdam 23-8-1731', 'https://www.openarchieven.nl/saa:dff91afb-bb47-49e4-b01d-84b620aac733'],
+    ad1734: ['Doop Jacobus Faber, Zuiderkerk, Amsterdam 17-2-1734', 'https://www.openarchieven.nl/saa:943d0c32-6060-4c8f-900f-3d1e45794949'],
+    ad1735: ['Doop Jurrian, zoon van Hendrik Ranning, Amsterdam 2-10-1735', 'https://www.openarchieven.nl/saa:9e3229ee-90a7-4d5c-8b11-9dd6fd6daece'],
+    ad1736: ['Doop van de eerste David Faber, Amsterdam 25-12-1736', 'https://www.openarchieven.nl/saa:54db9d6e-c123-496a-ab22-564a2edf6519'],
+    ad1737: ['Doop Jurian Ranning, Nieuwe Kerk, Amsterdam 28-7-1737 (archief 5001, inventaris 52)', 'https://www.openarchieven.nl/saa:f59497d6-3067-42aa-a48c-c563a1422688'],
+    ad1738: ['Doop Margaretha Ranning, Zuiderkerk, Amsterdam 16-11-1738 (archief 5001, inventaris 101)', 'https://www.openarchieven.nl/saa:4e4a4661-50e1-4366-a78c-b378230bb108'],
+    ad1738f: ['Doop Antje Faber, Amstelkerk, Amsterdam 4-12-1738', 'https://www.openarchieven.nl/saa:960d5bd4-3d3e-4a0a-8712-7de1fa25d7b8'],
+    ad1740: ['Doop Catharina Ranning, Zuiderkerk, Amsterdam 28-8-1740 (archief 5001, inventaris 101)', 'https://www.openarchieven.nl/saa:933d9178-1167-412d-84b6-c5eec72552ea'],
+    ad1742: ['Doop David Faber, Oosterkerk, Amsterdam 12-8-1742 (archief 5001, inventaris 90)', 'https://www.openarchieven.nl/saa:3a69778e-441e-45b8-9f99-2491ca3a614d'],
+    ad1742t: ['Doop Tjerk Ranning, Oude Kerk, Amsterdam 26-10-1742 (archief 5001, inventaris 24)', 'https://www.openarchieven.nl/saa:72604ddf-0376-4007-924d-77a99ef6d3c5'],
+    ad1744: ['Doop Pieternelletje Ranning, Oude Kerk, Amsterdam 1-11-1744 (archief 5001, inventaris 24)', 'https://www.openarchieven.nl/saa:06b6094b-ff37-40c8-b597-324a85e96814'],
+    ad1745: ['Doop Sara Faber, Oosterkerk, Amsterdam 31-1-1745', 'https://www.openarchieven.nl/saa:12c752ce-1f2e-4889-a51e-3473cdeb161a'],
+    ad1750: ['Doop van een kind van Claas Haring, Amsterdam 3-1-1750', 'https://www.openarchieven.nl/saa:af2ab5fb-85c7-4e37-b243-67bc635b813a'],
+    ad1770: ['Doop Sara Faber, Oosterkerk, Amsterdam 14-3-1770 (archief 5001, inventaris 91)', 'https://www.openarchieven.nl/saa:65d552cc-7a38-404f-b2a9-2f0020991dc3'],
+    ad1771: ['Doop Willem Faber, Zuiderkerk, Amsterdam 18-8-1771', 'https://www.openarchieven.nl/saa:faa7b22a-3d1f-4dfd-9c7a-51d10b71f97f'],
+    ad1775: ['Doop Pieter Faber, Oudezijds Kapel, Amsterdam 6-8-1775', 'https://www.openarchieven.nl/saa:5bb24cbf-b9ec-44d9-a268-5843f00247ea'],
+    ad1791: ['Doop Engelina Bosdijker, Nieuwe Kerk, Amsterdam 4-5-1791 (archief 5001, inventaris 59)', 'https://www.openarchieven.nl/saa:91f25e51-c775-47c7-a9a3-a33476f317ad'],
+    ad1803: ['Doop Johannes Jurgens, Westerkerk, Amsterdam 4-12-1803 (archief 5001, inventaris 114)', 'https://www.openarchieven.nl/saa:36e65430-3b4f-461c-88ee-ac0aa26d1e6b'],
+    ab1670: ['Begrafenis Albert van IJsselmuijden, Nieuwezijds Kapel, Amsterdam 30-9-1670 (archief 5001, inventaris 1068; mogelijk deze persoon)', 'https://www.openarchieven.nl/saa:5f896da1-790d-4e5c-bf1f-a7393a23f38e'],
+    ab1682: ['Begrafenis Elisabeth van IJsselmuijden, Oosterkerk, Amsterdam 5-2-1682 (archief 5001, inventaris 1086)', 'https://www.openarchieven.nl/saa:9eaaab87-cc02-448d-a204-6220cd4e349d'],
+    ab1793: ['Begrafenis Willem Bosdijker, Amsterdam 27-8-1793', 'https://www.openarchieven.nl/saa:8988751e-aadd-48e8-9837-f3ffac676f7c'],
+    ab1793r: ['Begrafenis Willem Ranning, Sint-Anthonieskerkhof, Amsterdam 7-4-1793 (mogelijk deze persoon)', 'https://www.openarchieven.nl/saa:04386f81-321b-4ea2-919a-a7a9df554e6d'],
+    na1656: ['Koop van een huis aan de Prinsengracht door Jan Melisz Verkuijlen, Amsterdam 19-10-1656, notaris Joris de Wijse', 'https://www.openarchieven.nl/saa:b21a5c6d-46ad-6a83-e053-b784100a6e32'],
+    na1698: ['Verklaring over de nazaten van Geurt Wouters, Amsterdam 8-3-1698, notaris David des Pommare (archief 5075, inventaris 6933)', 'https://www.openarchieven.nl/saa:9d6d21e1-3594-666d-e053-b784100a1840'],
+    na1745: ['Verklaring over de familie van Frederik Ranning, Amsterdam 26-1-1745, notaris Benjamin Phaff (archief 5075, inventaris 10231)', 'https://www.openarchieven.nl/saa:a3cb51cc-7ed2-50ee-e053-b784100a6caf'],
+    na1779: ['Testament Willem Ranning en Elsje Haring, Amsterdam 17-10-1779, notaris Abraham Meijsenheijm (archief 5075, inventaris 16432)', 'https://www.openarchieven.nl/saa:ec1346cc-982f-1855-d9ce-416bfd09885c'],
+    kw1642: ['Koop van een huis aan de Blauwburgwal door Albert van IJsselmuijden en Joris Hendricksz van Stamhorst, Amsterdam 19-5-1642', 'https://www.openarchieven.nl/saa:03fa1cea-80da-4873-9684-3559f235becb'],
+    kw1645: ['Koop door Joris Hendricksz van Stamhorst, Amsterdam 12-5-1645', 'https://www.openarchieven.nl/saa:8c1bc7de-838a-40d0-a70b-988607f86408'],
+    kw1648: ['Verkoop van een half huis aan de Blauwburgwal door de erven van Joris van Stamhorst, Amsterdam 3-1-1648', 'https://www.openarchieven.nl/saa:78fdb94b-c2a6-4e92-a9a3-0854b70ad05f'],
+    kw1677: ['Verkoop van een pakhuis aan de Prinsengracht door Jan Melisz Verkuijlen, Amsterdam 14-12-1677', 'https://www.openarchieven.nl/saa:95f16581-f052-4861-8af7-1afcac680c46'],
+    kw1788a: ['Koop van een huis in de Grote Wittenburgerstraat door Jacob en David Faber, Amsterdam 26-2-1788 (archief 5062, inventaris 162)', 'https://www.openarchieven.nl/saa:bf489426-6bf2-4a60-980c-6f239cdca8ec'],
+    kw1788b: ['Koop van een half huis in de Grote Wittenburgerstraat door David Faber, Amsterdam 19-11-1788', 'https://www.openarchieven.nl/saa:69738c00-52ff-49eb-8877-54feb02631bb'],
+    h1819b: ['Huwelijk van der Horst × Bosdijker, Amsterdam 4-8-1819', 'https://www.openarchieven.nl/nha:780C6FA2-AF7C-4D7D-A9C2-6E2386A4BA93'],
+    o1820: ['Overlijden Sara Faber, Sloten 13-6-1820', 'https://www.openarchieven.nl/nha:D19A7A26-3A3A-4FBF-BC73-1073CEE8D4A5'],
+    o1821a: ['Overlijden Jan Dresselhuis, Sloten 6-1-1821', 'https://www.openarchieven.nl/nha:262136F2-C6AC-4607-B24D-748DE429AF76'],
+    o1821b: ['Overlijden Johanna Dresselhuis, Sloten 18-1-1821', 'https://www.openarchieven.nl/nha:1948046D-9119-446E-A57A-AC5BE0897F48'],
+    o1821c: ['Overlijden Frans Wilhelm Dresselhuis, Sloten 19-1-1821', 'https://www.openarchieven.nl/nha:1842C4A8-54BD-4BF8-87A1-1236DD01D5BE'],
     kr: ['Huwelijksaankondiging in De Telegraaf van 10-5-1934 en Het Volk van 11-5-1934', null, 'gevonden via MyHeritage'],
     pk: ['Persoonskaart Bertha Cornelia Jubels (archief 30408, inventaris 243)', 'https://archief.amsterdam/indexen/deeds/9cde6c96-fce3-42ce-ab1a-b25bdef49f7c'],
     andb1: ['Ledenkaart 1 van de ANDB, lid vanaf 5-12-1898', 'https://diamantbewerkers.nl/nl/card?id=https%3A%2F%2Fiisg.amsterdam%2Fid%2Fandb%2F26236'],

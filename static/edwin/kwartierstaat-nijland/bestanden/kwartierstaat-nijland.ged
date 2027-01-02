@@ -16,6 +16,7 @@
 2 CONT De familie van den Boogaard uit Appeltern en haar voorouders uit Haren en Berghem (I500345 tot en met I500410) zijn op 1 januari 2027 toegevoegd, ook in de stamboom op MyHeritage.
 2 CONT Daarna zijn bijzonderheden uit registers en boedelpapieren van het Stadsarchief Amsterdam toegevoegd, met zes kinderen (I500411 tot en met I500416) en de bronnen S104 tot en met S132. Die staan nog niet in de stamboom op MyHeritage.
 2 CONT Op 2 januari 2027 zijn 23 voorouders uit Leiden en Loosdrecht toegevoegd (I500417 tot en met I500439), met de bronnen S133 tot en met S174. Ook die staan nog niet in de stamboom op MyHeritage. Bij onzekere stappen staat een aantekening die met Waarschijnlijk begint.
+2 CONT Later op 2 januari 2027 zijn 22 voorouders van Sara Faber toegevoegd (I500454 tot en met I500475), met de bronnen S221 tot en met S281. Ook die staan nog niet in de stamboom op MyHeritage.
 1 _PROJECT_GUID 6B33723DD6898401402FFE3172891A00
 1 _EXPORTED_FROM_SITE_ID 1722562062
 0 @I2@ INDI
@@ -1302,6 +1303,8 @@
 2 DATE 10 MAR 1827
 1 FAMS @F14@
 1 FAMC @F24@
+1 SOUR @S221@
+2 QUAY 3
 1 SOUR @S10@
 2 QUAY 0
 1 SOUR @S15@
@@ -1982,6 +1985,8 @@
 1 DEAT Y
 2 DATE BEF 30 SEP 1840
 1 FAMS @F24@
+1 SOUR @S221@
+2 QUAY 3
 1 SOUR @S10@
 2 QUAY 0
 1 RIN MH:I47
@@ -1994,6 +1999,8 @@
 1 DEAT Y
 2 DATE BEF 30 SEP 1840
 1 FAMS @F24@
+1 SOUR @S221@
+2 QUAY 3
 1 SOUR @S10@
 2 QUAY 0
 1 RIN MH:I48
@@ -2008,6 +2015,15 @@
 1 FAMS @F25@
 1 SOUR @S10@
 2 QUAY 0
+1 SOUR @S226@
+2 QUAY 2
+1 SOUR @S227@
+2 QUAY 2
+1 SOUR @S228@
+2 QUAY 2
+1 SOUR @S229@
+2 QUAY 2
+1 NOTE Woonde in Sloterdijk (1806) en Sloten (1808-1821). In januari 1821 overleden in Sloten drie van zijn kinderen: Jan (6 jaar) op 6 januari, Johanna (12) op 18 januari en Frans Wilhelm (9) op 19 januari.
 1 RIN MH:I49
 1 _UID 6B33723DD4FFB3FD702FFE3172891A00
 0 @I50@ INDI
@@ -2015,11 +2031,36 @@
 2 GIVN Sara
 2 SURN Faber
 1 SEX F
+1 CHR
+2 DATE 14 MAR 1770
+2 PLAC Oosterkerk, Amsterdam
 1 DEAT Y
-2 DATE BEF 30 SEP 1840
+2 DATE 13 JUN 1820
+2 PLAC Sloten
 1 FAMS @F25@
+1 FAMC @F500107@
 1 SOUR @S10@
 2 QUAY 0
+1 SOUR @S222@
+2 QUAY 3
+1 SOUR @S223@
+2 QUAY 3
+1 SOUR @S224@
+2 QUAY 2
+1 SOUR @S225@
+2 QUAY 2
+1 SOUR @S226@
+2 QUAY 2
+1 SOUR @S227@
+2 QUAY 2
+1 SOUR @S228@
+2 QUAY 2
+1 SOUR @S229@
+2 QUAY 2
+1 SOUR @S230@
+2 QUAY 2
+1 NOTE Ging op 7 mei 1790 in Amsterdam in ondertrouw met Willem Bosdijker, die op 27 augustus 1793 werd begraven. Zij woonde toen bij haar vader in de Grote Wittenburgerstraat en tekende zelf. Hun dochter Engelina, geboren op 1 mei 1791, trouwde op 4 augustus 1819 met Nicolaas van der Horst.
+1 NOTE Volgens de overlijdensakte werd zij 48 jaar, volgens het doopboek 50.
 1 RIN MH:I50
 1 _UID 6B33723DD500D3FD802FFE3172891A00
 0 @I500001@ INDI
@@ -12065,6 +12106,523 @@ Aangiftedatum: 25-01-1862
 1 SOUR @S192@
 2 QUAY 2
 1 RIN MH:I500453
+0 @I500454@ INDI
+1 NAME David /Faber/
+2 GIVN David
+2 SURN Faber
+1 SEX M
+1 CHR
+2 DATE 12 AUG 1742
+2 PLAC Oosterkerk, Amsterdam
+1 DEAT Y
+2 DATE AFT 4 MAY 1791
+1 FAMS @F500107@
+1 FAMC @F500108@
+1 SOUR @S231@
+2 QUAY 3
+1 SOUR @S232@
+2 QUAY 3
+1 SOUR @S222@
+2 QUAY 3
+1 SOUR @S233@
+2 QUAY 2
+1 SOUR @S234@
+2 QUAY 2
+1 SOUR @S235@
+2 QUAY 2
+1 SOUR @S236@
+2 QUAY 2
+1 SOUR @S223@
+2 QUAY 3
+1 SOUR @S224@
+2 QUAY 2
+1 SOUR @S226@
+2 QUAY 2
+1 NOTE Was 27 jaar en woonde op Wittenburg bij zijn ondertrouw in 1769, met zijn vader Pieter erbij. Hij tekende zelf. Andere kinderen: Willem (gedoopt op 18 augustus 1771) en Pieter (6 augustus 1775).
+1 NOTE Kocht in 1788 met Jacob Faber, waarschijnlijk zijn broer, een huis in de Grote Wittenburgerstraat.
+1 RIN MH:I500454
+0 @I500455@ INDI
+1 NAME Margaretha /Ranning/
+2 GIVN Margaretha
+2 SURN Ranning
+1 SEX F
+1 CHR
+2 DATE 16 NOV 1738
+2 PLAC Zuiderkerk, Amsterdam
+1 DEAT Y
+2 DATE AFT 4 MAY 1791
+1 FAMS @F500107@
+1 FAMC @F500109@
+1 SOUR @S237@
+2 QUAY 3
+1 SOUR @S232@
+2 QUAY 3
+1 SOUR @S222@
+2 QUAY 3
+1 SOUR @S233@
+2 QUAY 2
+1 SOUR @S234@
+2 QUAY 2
+1 SOUR @S224@
+2 QUAY 2
+1 SOUR @S226@
+2 QUAY 2
+1 NOTE Heet in 1769 Grietje Ranning, 29 jaar, wonend op Kattenburg, met haar vader Willem erbij. Zij tekende zelf. De overlijdensakte van haar dochter schrijft Margaretha Ransing.
+1 RIN MH:I500455
+0 @I500456@ INDI
+1 NAME Pieter /Faber/
+2 GIVN Pieter
+2 SURN Faber
+1 SEX M
+1 BIRT
+2 DATE ABT 1707
+2 PLAC Bolsward
+1 DEAT Y
+2 DATE AFT 14 APR 1769
+1 FAMS @F500108@
+1 FAMC @F500110@
+1 SOUR @S238@
+2 QUAY 3
+1 SOUR @S239@
+2 QUAY 2
+1 SOUR @S240@
+2 QUAY 2
+1 SOUR @S241@
+2 QUAY 2
+1 SOUR @S231@
+2 QUAY 3
+1 SOUR @S242@
+2 QUAY 2
+1 SOUR @S232@
+2 QUAY 3
+1 NOTE Was 25 jaar en woonde op Kattenburg bij zijn ondertrouw in 1733, met zijn vader Jacob erbij. Andere kinderen: Jacobus (gedoopt op 17 februari 1734), David (25 december 1736, jong overleden), Antje (4 december 1738) en Sara (31 januari 1745).
+1 RIN MH:I500456
+0 @I500457@ INDI
+1 NAME Sara /Verkuijlen/
+2 GIVN Sara
+2 SURN Verkuijlen
+1 SEX F
+1 CHR
+2 DATE 21 FEB 1702
+2 PLAC Nieuwe Kerk, Amsterdam
+2 NOTE Waarschijnlijk.
+1 DEAT Y
+2 DATE AFT 31 JAN 1745
+1 FAMS @F500108@
+1 FAMC @F500111@
+1 SOUR @S243@
+2 QUAY 1
+1 SOUR @S244@
+2 QUAY 1
+1 SOUR @S238@
+2 QUAY 3
+1 SOUR @S239@
+2 QUAY 2
+1 SOUR @S240@
+2 QUAY 2
+1 SOUR @S241@
+2 QUAY 2
+1 SOUR @S231@
+2 QUAY 3
+1 SOUR @S242@
+2 QUAY 2
+1 NOTE Waarschijnlijk een dochter van David Verkuijlen en Sara van Hoboken. Jan Wielinga van de Looiersgracht ging in 1726 in ondertrouw met Davids dochter Maria. Hij stond Sara in 1733 bij, toen zij ook op de Looiersgracht woonde en haar ouders waren overleden.
+1 NOTE De leeftijd in de akte van 1733 is slecht te lezen: 24 of 28 jaar. Volgens de doop was zij 31. Ze tekende met een kruisje. De index geeft 22 februari 1702 als doopdatum; in het doopboek staat zij bij 21 februari.
+1 RIN MH:I500457
+0 @I500458@ INDI
+1 NAME Willem /Ranning/
+2 GIVN Willem
+2 SURN Ranning
+1 SEX M
+1 BIRT
+2 DATE ABT 1707
+2 PLAC Amsterdam
+1 DEAT Y
+2 DATE AFT 17 OCT 1779
+1 FAMS @F500109@
+1 FAMC @F500112@
+1 SOUR @S245@
+2 QUAY 3
+1 SOUR @S246@
+2 QUAY 2
+1 SOUR @S237@
+2 QUAY 3
+1 SOUR @S247@
+2 QUAY 2
+1 SOUR @S248@
+2 QUAY 2
+1 SOUR @S249@
+2 QUAY 2
+1 SOUR @S250@
+2 QUAY 3
+1 SOUR @S251@
+2 QUAY 3
+1 SOUR @S252@
+2 QUAY 3
+1 SOUR @S232@
+2 QUAY 3
+1 SOUR @S253@
+2 QUAY 3
+1 SOUR @S254@
+2 QUAY 1
+1 NOTE Was 29 jaar en woonde op Kattenburg bij zijn ondertrouw in 1736, met zijn moeder erbij. Tekende in 1736 met een kruisje en in 1779 met een merk. Andere kinderen: Jurian (gedoopt op 28 juli 1737), Catharina (28 augustus 1740), Tjerk (26 oktober 1742) en Pieternelletje (1 november 1744).
+1 NOTE Op 7 april 1793 werd in Amsterdam een Willem Ranning begraven. Het is niet zeker dat hij dit was.
+1 RIN MH:I500458
+0 @I500459@ INDI
+1 NAME Elsje Tjerks /Haring/
+2 GIVN Elsje Tjerks
+2 SURN Haring
+1 SEX F
+1 CHR
+2 DATE 18 NOV 1710
+2 PLAC Lutherse Kerk, Amsterdam
+1 DEAT Y
+2 DATE AFT 17 OCT 1779
+1 FAMS @F500109@
+1 FAMC @F500113@
+1 SOUR @S255@
+2 QUAY 3
+1 SOUR @S256@
+2 QUAY 2
+1 SOUR @S245@
+2 QUAY 3
+1 SOUR @S246@
+2 QUAY 2
+1 SOUR @S237@
+2 QUAY 3
+1 SOUR @S247@
+2 QUAY 2
+1 SOUR @S248@
+2 QUAY 2
+1 SOUR @S249@
+2 QUAY 2
+1 SOUR @S250@
+2 QUAY 3
+1 SOUR @S253@
+2 QUAY 3
+1 NOTE Was 25 jaar en woonde op Uilenburg bij haar ondertrouw in 1736, met haar moeder Marritje Claasz erbij. Tekende in 1736 met elsie terks en in 1779 met elsie haring.
+1 NOTE Verklaarde in 1745 bij een notaris wie de familie was van haar zwager Frederik Ranning, die op reis naar Oost-Indië zou zijn overleden.
+1 RIN MH:I500459
+0 @I500460@ INDI
+1 NAME Jacob /Faber/
+2 GIVN Jacob
+2 SURN Faber
+1 SEX M
+1 DEAT Y
+2 DATE AFT 17 APR 1733
+1 FAMS @F500110@
+1 SOUR @S238@
+2 QUAY 3
+1 SOUR @S241@
+2 QUAY 1
+1 NOTE Zijn zoon Pieter kwam uit Bolsward. Jacob was getuige bij diens ondertrouw in 1733 en waarschijnlijk bij de doop van Antje Faber in 1738. Zijn vrouw is niet gevonden.
+1 RIN MH:I500460
+0 @I500461@ INDI
+1 NAME David /Verkuijlen/
+2 GIVN David
+2 SURN Verkuijlen
+1 SEX M
+1 CHR
+2 DATE 4 FEB 1671
+2 PLAC Zuiderkerk, Amsterdam
+1 OCCU schilder (1694)
+1 DEAT Y
+2 DATE BET 18 OCT 1726 AND 17 APR 1733
+1 FAMS @F500111@
+1 FAMC @F500114@
+1 SOUR @S257@
+2 QUAY 3
+1 SOUR @S258@
+2 QUAY 3
+1 SOUR @S259@
+2 QUAY 3
+1 SOUR @S243@
+2 QUAY 3
+1 SOUR @S244@
+2 QUAY 3
+1 NOTE Waarschijnlijk de vader van Sara Verkuijlen. Het bewijs is indirect; zie de aantekening bij haar.
+1 NOTE Was 24 jaar bij zijn ondertrouw in 1694. Zijn ouders waren toen overleden. Hij was minderjarig en had geen voogden; de burgemeesters gaven toestemming. Andere kinderen: Johannis (1696), Maria Elisabeth (1698), Sara (1700), David (1704), Jacob (1707) en Jacob (1709).
+1 RIN MH:I500461
+0 @I500462@ INDI
+1 NAME Sara /van Hoboken/
+2 GIVN Sara
+2 SURN van Hoboken
+1 SEX F
+1 BIRT
+2 DATE ABT 1669
+2 PLAC Utrecht
+1 DEAT Y
+2 DATE BEF 17 APR 1733
+1 FAMS @F500111@
+1 SOUR @S258@
+2 QUAY 3
+1 SOUR @S243@
+2 QUAY 3
+1 NOTE Waarschijnlijk de moeder van Sara Verkuijlen. Het bewijs is indirect; zie de aantekening bij haar.
+1 NOTE Was 25 jaar bij haar ondertrouw in 1694. Haar ouders waren toen overleden. Zij tekende met een kruisje.
+1 RIN MH:I500462
+0 @I500463@ INDI
+1 NAME Jurgen /Ranning/
+2 GIVN Jurgen
+2 SURN Ranning
+1 SEX M
+1 DEAT Y
+2 DATE BEF 26 JAN 1745
+1 FAMS @F500112@
+1 SOUR @S250@
+2 QUAY 3
+1 SOUR @S260@
+2 QUAY 3
+1 SOUR @S261@
+2 QUAY 2
+1 NOTE Overleed waarschijnlijk al vóór 13 mei 1735. Kinderen volgens een verklaring uit 1745: Hendrik (ca. 42 jaar), Willem (38), Johanna (35), Egbert (30) en Frederik. Frederik voer in 1742 als matroos met het VOC-schip Nieuwerkerk naar Oost-Indië en zou op die reis zijn overleden.
+1 RIN MH:I500463
+0 @I500464@ INDI
+1 NAME Margaretha /Minke/
+2 GIVN Margaretha
+2 SURN Minke
+1 SEX F
+1 DEAT Y
+2 DATE AFT 26 JAN 1745
+1 FAMS @F500112@
+1 SOUR @S250@
+2 QUAY 3
+1 SOUR @S260@
+2 QUAY 3
+1 SOUR @S261@
+2 QUAY 2
+1 SOUR @S245@
+2 QUAY 3
+1 SOUR @S246@
+2 QUAY 2
+1 SOUR @S249@
+2 QUAY 2
+1 NOTE Heet bij de ondertrouw van haar zoon Willem in 1736 Grietje Hendriks, en bij die van Hendrik in 1735 Margreta Minke. Was in 1745 weduwe.
+1 RIN MH:I500464
+0 @I500465@ INDI
+1 NAME Tjerk /Ulders/
+2 GIVN Tjerk
+2 SURN Ulders
+1 SEX M
+1 BIRT
+2 DATE ABT 1686
+2 PLAC Norden, Oost-Friesland, Duitsland
+1 OCCU varentman (zeeman)
+1 DEAT Y
+2 DATE AFT 24 APR 1714
+1 FAMS @F500113@
+1 SOUR @S262@
+2 QUAY 3
+1 SOUR @S255@
+2 QUAY 3
+1 SOUR @S263@
+2 QUAY 2
+1 SOUR @S264@
+2 QUAY 1
+1 NOTE Was 22 jaar en woonde op Uilenburg bij zijn ondertrouw in 1709. Zijn ouders waren toen overleden. Hij tekende met een kruisje. Het doopboek noemt hem Tjerk Ulderich. Zijn kinderen Elsje en Claas (gedoopt op 24 april 1714) gebruikten de naam Haring.
+1 RIN MH:I500465
+0 @I500466@ INDI
+1 NAME Marretje /Claas/
+2 GIVN Marretje
+2 SURN Claas
+1 SEX F
+1 BIRT
+2 DATE ABT 1672
+2 PLAC Tonderen (Tønder, Denemarken)
+1 DEAT Y
+2 DATE AFT 19 OCT 1736
+1 FAMS @F500113@
+1 SOUR @S265@
+2 QUAY 3
+1 SOUR @S266@
+2 QUAY 2
+1 SOUR @S267@
+2 QUAY 2
+1 SOUR @S262@
+2 QUAY 3
+1 SOUR @S255@
+2 QUAY 3
+1 SOUR @S263@
+2 QUAY 2
+1 SOUR @S245@
+2 QUAY 3
+1 SOUR @S264@
+2 QUAY 1
+1 NOTE Was 29 jaar bij haar ondertrouw op 18 februari 1702 met de zeeman Mangenus Andriesse, ook uit Tonderen. Hun kinderen: Christina (gedoopt op 8 november 1702) en Catharina (16 november 1704). Was weduwe toen zij in 1709 met Tjerk in ondertrouw ging.
+1 RIN MH:I500466
+0 @I500467@ INDI
+1 NAME Jan Melisz /Verkuijlen/
+2 GIVN Jan Melisz
+2 SURN Verkuijlen
+1 SEX M
+1 BIRT
+2 PLAC Amsterdam
+1 OCCU goudsmid (1642); pottenbakker (?) (1660)
+1 DEAT Y
+2 DATE BET 26 JAN 1682 AND 8 OCT 1694
+1 FAMS @F500114@
+1 FAMC @F500115@
+1 SOUR @S268@
+2 QUAY 3
+1 SOUR @S269@
+2 QUAY 2
+1 SOUR @S270@
+2 QUAY 3
+1 SOUR @S257@
+2 QUAY 3
+1 SOUR @S271@
+2 QUAY 2
+1 SOUR @S272@
+2 QUAY 2
+1 SOUR @S274@
+2 QUAY 3
+1 SOUR @S259@
+2 QUAY 3
+1 NOTE Waarschijnlijk een voorouder: dat hangt af van de afstamming van Sara Verkuijlen.
+1 NOTE Ging op 28 februari 1642 in ondertrouw met Sara van Mansdale, die op 11 oktober 1658 werd begraven. Hun kinderen: David (1643), Johannis (1644), Sara (1646), Melis (1647), David (1649), Anneken (1652) en Jacob (1655). Met Elisabeth kreeg hij ook Anneke (1665) en Elisabet (1682).
+1 RIN MH:I500467
+0 @I500468@ INDI
+1 NAME Elisabeth /van IJsselmuijden/
+2 GIVN Elisabeth
+2 SURN van IJsselmuijden
+1 SEX F
+1 CHR
+2 DATE 9 FEB 1634
+2 PLAC Oude Kerk, Amsterdam
+1 DEAT Y
+1 BURI
+2 DATE 5 FEB 1682
+2 PLAC Oosterkerk, Amsterdam
+1 FAMS @F500114@
+1 FAMC @F500116@
+1 SOUR @S273@
+2 QUAY 3
+1 SOUR @S270@
+2 QUAY 3
+1 SOUR @S257@
+2 QUAY 3
+1 SOUR @S272@
+2 QUAY 2
+1 SOUR @S274@
+2 QUAY 3
+1 SOUR @S259@
+2 QUAY 3
+1 NOTE Waarschijnlijk een voorouder: dat hangt af van de afstamming van Sara Verkuijlen.
+1 NOTE Werd begraven tien dagen na de doop van haar jongste dochter. Zij en Jan woonden toen in de Kleine Kattenburgerstraat.
+1 RIN MH:I500468
+0 @I500469@ INDI
+1 NAME Risgie (?) /Jans/
+2 GIVN Risgie (?)
+2 SURN Jans
+1 SEX F
+1 DEAT Y
+2 DATE AFT 28 FEB 1642
+1 FAMS @F500115@
+1 SOUR @S268@
+2 QUAY 3
+1 NOTE Waarschijnlijk een voorouder: dat hangt af van de afstamming van Sara Verkuijlen. Haar voornaam is slecht te lezen. Haar man heette Melis.
+1 RIN MH:I500469
+0 @I500470@ INDI
+1 NAME Albert Albertsz /van IJsselmuijden/
+2 GIVN Albert Albertsz
+2 SURN van IJsselmuijden
+1 SEX M
+1 DEAT Y
+2 DATE AFT 7 SEP 1669
+1 FAMS @F500116@
+1 FAMC @F500117@
+1 SOUR @S273@
+2 QUAY 3
+1 SOUR @S275@
+2 QUAY 2
+1 SOUR @S276@
+2 QUAY 2
+1 SOUR @S277@
+2 QUAY 2
+1 SOUR @S270@
+2 QUAY 3
+1 SOUR @S278@
+2 QUAY 3
+1 SOUR @S279@
+2 QUAY 1
+1 SOUR @S259@
+2 QUAY 3
+1 NOTE Waarschijnlijk een voorouder: dat hangt af van de afstamming van Sara Verkuijlen.
+1 NOTE Woonde op de Keizersgracht (1660 en 1669). Andere kinderen: Aeltje (1647), Claas (1649), Joris en Albert. Op 30 september 1670 werd een Albert van IJsselmuijden begraven; het is niet zeker dat hij dit was.
+1 RIN MH:I500470
+0 @I500471@ INDI
+1 NAME Aeltje Joris /van Stamhorst/
+2 GIVN Aeltje Joris
+2 SURN van Stamhorst
+1 SEX F
+1 DEAT Y
+2 DATE AFT 10 OCT 1649
+1 FAMS @F500116@
+1 FAMC @F500118@
+1 SOUR @S273@
+2 QUAY 3
+1 SOUR @S276@
+2 QUAY 2
+1 SOUR @S277@
+2 QUAY 2
+1 NOTE Waarschijnlijk een voorouder: dat hangt af van de afstamming van Sara Verkuijlen.
+1 RIN MH:I500471
+0 @I500472@ INDI
+1 NAME Albert Jansz /van IJsselmuijden/
+2 GIVN Albert Jansz
+2 SURN van IJsselmuijden
+1 SEX M
+1 DEAT Y
+2 DATE BEF 8 MAR 1698
+1 FAMS @F500117@
+1 SOUR @S259@
+2 QUAY 3
+1 NOTE Waarschijnlijk een voorouder: dat hangt af van de afstamming van Sara Verkuijlen. Zonen: Albert, Jan, Claas en Geurt.
+1 RIN MH:I500472
+0 @I500473@ INDI
+1 NAME Lijsbeth /Geurts/
+2 GIVN Lijsbeth
+2 SURN Geurts
+1 SEX F
+1 DEAT Y
+2 DATE BEF 8 MAR 1698
+1 FAMS @F500117@
+1 FAMC @F500119@
+1 SOUR @S259@
+2 QUAY 3
+1 NOTE Waarschijnlijk een voorouder: dat hangt af van de afstamming van Sara Verkuijlen.
+1 RIN MH:I500473
+0 @I500474@ INDI
+1 NAME Joris Hendricksz /van Stamhorst/
+2 GIVN Joris Hendricksz
+2 SURN van Stamhorst
+1 SEX M
+1 DEAT Y
+2 DATE BET 12 MAY 1645 AND 3 JAN 1648
+1 FAMS @F500118@
+1 SOUR @S273@
+2 QUAY 1
+1 SOUR @S275@
+2 QUAY 1
+1 SOUR @S280@
+2 QUAY 1
+1 SOUR @S281@
+2 QUAY 1
+1 NOTE Waarschijnlijk de vader van Aeltje Joris van Stamhorst. Het bewijs is indirect: haar vadersnaam, de doop van haar dochter Elisabeth in 1634, waar een Joris Hendricksz getuige was, en het huis aan de Blauwburgwal dat hij in 1642 samen met haar man kocht.
+1 RIN MH:I500474
+0 @I500475@ INDI
+1 NAME Geurt /Wouters/
+2 GIVN Geurt
+2 SURN Wouters
+1 SEX M
+1 OCCU slotenmaker
+1 DEAT Y
+2 DATE BEF 8 MAR 1698
+1 FAMS @F500119@
+1 SOUR @S259@
+2 QUAY 3
+1 NOTE Waarschijnlijk een voorouder: dat hangt af van de afstamming van Sara Verkuijlen. Was eigenaar van graf nr. 339 in de grote Capel (?), volgens de index in Leiden. In 1698 legde een notaris vast wie zijn nazaten waren.
+1 RIN MH:I500475
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -13599,6 +14157,103 @@ Aangiftedatum: 25-01-1862
 2 PLAC Raalte,Ov,NL
 2 SOUR @S184@
 3 QUAY 3
+0 @F500107@ FAM
+1 HUSB @I500454@
+1 WIFE @I500455@
+1 CHIL @I50@
+1 RIN MH:F500107
+1 MARR
+2 DATE 14 APR 1769
+2 PLAC Amsterdam
+2 NOTE Datum van de ondertrouw
+2 SOUR @S232@
+3 QUAY 3
+0 @F500108@ FAM
+1 HUSB @I500456@
+1 WIFE @I500457@
+1 CHIL @I500454@
+1 RIN MH:F500108
+1 MARR
+2 DATE 17 APR 1733
+2 PLAC Amsterdam
+2 NOTE Datum van de ondertrouw
+2 SOUR @S238@
+3 QUAY 3
+0 @F500109@ FAM
+1 HUSB @I500458@
+1 WIFE @I500459@
+1 CHIL @I500455@
+1 RIN MH:F500109
+1 MARR
+2 DATE 19 OCT 1736
+2 PLAC Amsterdam
+2 NOTE Datum van de ondertrouw
+2 SOUR @S245@
+3 QUAY 3
+0 @F500110@ FAM
+1 HUSB @I500460@
+1 CHIL @I500456@
+1 RIN MH:F500110
+0 @F500111@ FAM
+1 HUSB @I500461@
+1 WIFE @I500462@
+1 CHIL @I500457@
+1 RIN MH:F500111
+1 MARR
+2 DATE 8 OCT 1694
+2 PLAC Amsterdam
+2 NOTE Datum van de ondertrouw
+2 SOUR @S258@
+3 QUAY 3
+0 @F500112@ FAM
+1 HUSB @I500463@
+1 WIFE @I500464@
+1 CHIL @I500458@
+1 RIN MH:F500112
+0 @F500113@ FAM
+1 HUSB @I500465@
+1 WIFE @I500466@
+1 CHIL @I500459@
+1 RIN MH:F500113
+1 MARR
+2 DATE 5 APR 1709
+2 PLAC Amsterdam
+2 NOTE Datum van de ondertrouw
+2 SOUR @S262@
+3 QUAY 3
+0 @F500114@ FAM
+1 HUSB @I500467@
+1 WIFE @I500468@
+1 CHIL @I500461@
+1 RIN MH:F500114
+1 MARR
+2 DATE 22 JAN 1660
+2 PLAC Amsterdam
+2 NOTE Datum van de ondertrouw
+2 SOUR @S270@
+3 QUAY 3
+0 @F500115@ FAM
+1 WIFE @I500469@
+1 CHIL @I500467@
+1 RIN MH:F500115
+0 @F500116@ FAM
+1 HUSB @I500470@
+1 WIFE @I500471@
+1 CHIL @I500468@
+1 RIN MH:F500116
+0 @F500117@ FAM
+1 HUSB @I500472@
+1 WIFE @I500473@
+1 CHIL @I500470@
+1 RIN MH:F500117
+0 @F500118@ FAM
+1 HUSB @I500474@
+1 CHIL @I500471@
+1 RIN MH:F500118
+0 @F500119@ FAM
+1 HUSB @I500475@
+1 CHIL @I500473@
+1 RIN MH:F500119
 0 @S1@ SOUR
 1 TITL Geboorte Jan Nijland, Deventer 17-6-1828
 1 PUBL https://www.openarchieven.nl/hco:EFE0366D-189E-4E39-9B9B-C50155C3B199
@@ -14284,6 +14939,189 @@ Aangiftedatum: 25-01-1862
 0 @S220@ SOUR
 1 TITL Kerkelijk huwelijk Koolman × Lipman, Deventer 1-3-1817 (r.k. trouwboek, scan 10)
 1 PUBL https://www.vpnd.nl/bronnen/ov/deventer/deventer_trrk_18111817.pdf
+0 @S221@ SOUR
+1 TITL Doop Johannes Jurgens, Westerkerk, Amsterdam 4-12-1803
+1 PUBL https://www.openarchieven.nl/saa:36e65430-3b4f-461c-88ee-ac0aa26d1e6b
+0 @S222@ SOUR
+1 TITL Doop Sara Faber, Oosterkerk, Amsterdam 14-3-1770
+1 PUBL https://www.openarchieven.nl/saa:65d552cc-7a38-404f-b2a9-2f0020991dc3
+0 @S223@ SOUR
+1 TITL Ondertrouw Bosdijker × Faber, Amsterdam 7-5-1790
+1 PUBL https://www.openarchieven.nl/saa:02ce686d-46c5-4cb3-9968-af0460da55b5
+0 @S224@ SOUR
+1 TITL Doop Engelina Bosdijker, Nieuwe Kerk, Amsterdam 4-5-1791
+1 PUBL https://www.openarchieven.nl/saa:91f25e51-c775-47c7-a9a3-a33476f317ad
+0 @S225@ SOUR
+1 TITL Huwelijk van der Horst × Bosdijker, Amsterdam 4-8-1819
+1 PUBL https://www.openarchieven.nl/nha:780C6FA2-AF7C-4D7D-A9C2-6E2386A4BA93
+0 @S226@ SOUR
+1 TITL Overlijden Sara Faber, Sloten 13-6-1820
+1 PUBL https://www.openarchieven.nl/nha:D19A7A26-3A3A-4FBF-BC73-1073CEE8D4A5
+0 @S227@ SOUR
+1 TITL Overlijden Jan Dresselhuis, Sloten 6-1-1821
+1 PUBL https://www.openarchieven.nl/nha:262136F2-C6AC-4607-B24D-748DE429AF76
+0 @S228@ SOUR
+1 TITL Overlijden Johanna Dresselhuis, Sloten 18-1-1821
+1 PUBL https://www.openarchieven.nl/nha:1948046D-9119-446E-A57A-AC5BE0897F48
+0 @S229@ SOUR
+1 TITL Overlijden Frans Wilhelm Dresselhuis, Sloten 19-1-1821
+1 PUBL https://www.openarchieven.nl/nha:1842C4A8-54BD-4BF8-87A1-1236DD01D5BE
+0 @S230@ SOUR
+1 TITL Begrafenis Willem Bosdijker, Amsterdam 27-8-1793
+1 PUBL https://www.openarchieven.nl/saa:8988751e-aadd-48e8-9837-f3ffac676f7c
+0 @S231@ SOUR
+1 TITL Doop David Faber, Oosterkerk, Amsterdam 12-8-1742
+1 PUBL https://www.openarchieven.nl/saa:3a69778e-441e-45b8-9f99-2491ca3a614d
+0 @S232@ SOUR
+1 TITL Ondertrouw Faber × Ranning, Amsterdam 14-4-1769
+1 PUBL https://www.openarchieven.nl/saa:6f90005b-8fc6-43c8-89f7-ebf2d98ad323
+0 @S233@ SOUR
+1 TITL Doop Willem Faber, Zuiderkerk, Amsterdam 18-8-1771
+1 PUBL https://www.openarchieven.nl/saa:faa7b22a-3d1f-4dfd-9c7a-51d10b71f97f
+0 @S234@ SOUR
+1 TITL Doop Pieter Faber, Oudezijds Kapel, Amsterdam 6-8-1775
+1 PUBL https://www.openarchieven.nl/saa:5bb24cbf-b9ec-44d9-a268-5843f00247ea
+0 @S235@ SOUR
+1 TITL Koop van een huis in de Grote Wittenburgerstraat door Jacob en David Faber, Amsterdam 26-2-1788
+1 PUBL https://www.openarchieven.nl/saa:bf489426-6bf2-4a60-980c-6f239cdca8ec
+0 @S236@ SOUR
+1 TITL Koop van een half huis in de Grote Wittenburgerstraat door David Faber, Amsterdam 19-11-1788
+1 PUBL https://www.openarchieven.nl/saa:69738c00-52ff-49eb-8877-54feb02631bb
+0 @S237@ SOUR
+1 TITL Doop Margaretha Ranning, Zuiderkerk, Amsterdam 16-11-1738
+1 PUBL https://www.openarchieven.nl/saa:4e4a4661-50e1-4366-a78c-b378230bb108
+0 @S238@ SOUR
+1 TITL Ondertrouw Faber × Verkuijlen, Amsterdam 17-4-1733
+1 PUBL https://www.openarchieven.nl/saa:239d304f-5d85-41bf-934e-ccb726e2c685
+0 @S239@ SOUR
+1 TITL Doop Jacobus Faber, Zuiderkerk, Amsterdam 17-2-1734
+1 PUBL https://www.openarchieven.nl/saa:943d0c32-6060-4c8f-900f-3d1e45794949
+0 @S240@ SOUR
+1 TITL Doop van de eerste David Faber, Amsterdam 25-12-1736
+1 PUBL https://www.openarchieven.nl/saa:54db9d6e-c123-496a-ab22-564a2edf6519
+0 @S241@ SOUR
+1 TITL Doop Antje Faber, Amstelkerk, Amsterdam 4-12-1738
+1 PUBL https://www.openarchieven.nl/saa:960d5bd4-3d3e-4a0a-8712-7de1fa25d7b8
+0 @S242@ SOUR
+1 TITL Doop Sara Faber, Oosterkerk, Amsterdam 31-1-1745
+1 PUBL https://www.openarchieven.nl/saa:12c752ce-1f2e-4889-a51e-3473cdeb161a
+0 @S243@ SOUR
+1 TITL Doop Sara Verkuijlen, Nieuwe Kerk, Amsterdam 21-2-1702
+1 PUBL https://www.openarchieven.nl/saa:e1281362-6fb7-4738-8b5b-b4d4bfb92ca1
+0 @S244@ SOUR
+1 TITL Ondertrouw Wielinga × Verkuijlen, Amsterdam 18-10-1726
+1 PUBL https://www.openarchieven.nl/saa:9e4c06d3-51cf-4585-8267-30c98f04825f
+0 @S245@ SOUR
+1 TITL Ondertrouw Ranning × Tjerks, Amsterdam 19-10-1736
+1 PUBL https://www.openarchieven.nl/saa:07744c9c-62b0-48e8-92df-9c1a07868503
+0 @S246@ SOUR
+1 TITL Doop Jurian Ranning, Nieuwe Kerk, Amsterdam 28-7-1737
+1 PUBL https://www.openarchieven.nl/saa:f59497d6-3067-42aa-a48c-c563a1422688
+0 @S247@ SOUR
+1 TITL Doop Catharina Ranning, Zuiderkerk, Amsterdam 28-8-1740
+1 PUBL https://www.openarchieven.nl/saa:933d9178-1167-412d-84b6-c5eec72552ea
+0 @S248@ SOUR
+1 TITL Doop Tjerk Ranning, Oude Kerk, Amsterdam 26-10-1742
+1 PUBL https://www.openarchieven.nl/saa:72604ddf-0376-4007-924d-77a99ef6d3c5
+0 @S249@ SOUR
+1 TITL Doop Pieternelletje Ranning, Oude Kerk, Amsterdam 1-11-1744
+1 PUBL https://www.openarchieven.nl/saa:06b6094b-ff37-40c8-b597-324a85e96814
+0 @S250@ SOUR
+1 TITL Verklaring over de familie van Frederik Ranning, Amsterdam 26-1-1745, notaris Benjamin Phaff
+1 PUBL https://www.openarchieven.nl/saa:a3cb51cc-7ed2-50ee-e053-b784100a6caf
+0 @S251@ SOUR
+1 TITL Ondertrouw Brent (?) × Ranning, Amsterdam 7-6-1765
+1 PUBL https://www.openarchieven.nl/saa:a9a49a55-5e1b-4c4b-bad1-dd9bc4ec66f7
+0 @S252@ SOUR
+1 TITL Ondertrouw Baalen × Ranning, Amsterdam 8-5-1767
+1 PUBL https://www.openarchieven.nl/saa:f7763767-73ea-44fe-9727-01f00ad5acee
+0 @S253@ SOUR
+1 TITL Testament Willem Ranning en Elsje Haring, Amsterdam 17-10-1779, notaris Abraham Meijsenheijm
+1 PUBL https://www.openarchieven.nl/saa:ec1346cc-982f-1855-d9ce-416bfd09885c
+0 @S254@ SOUR
+1 TITL Begrafenis Willem Ranning, St. Anthonis Kerkhof, Amsterdam 7-4-1793 (mogelijk deze persoon)
+1 PUBL https://www.openarchieven.nl/saa:04386f81-321b-4ea2-919a-a7a9df554e6d
+0 @S255@ SOUR
+1 TITL Doop Elsje, dochter van Tjerk Ulderich, Lutherse Kerk, Amsterdam 18-11-1710
+1 PUBL https://www.openarchieven.nl/saa:99984213-a7c6-4d19-827c-f7ece8370312
+0 @S256@ SOUR
+1 TITL Doop van een kind van Cornelis de Bruijn, met Elsje en Claas Haring als getuigen, Amsterdam 23-8-1731
+1 PUBL https://www.openarchieven.nl/saa:dff91afb-bb47-49e4-b01d-84b620aac733
+0 @S257@ SOUR
+1 TITL Doop David Verkuijlen, Zuiderkerk, Amsterdam 4-2-1671
+1 PUBL https://www.openarchieven.nl/saa:401d07f0-c5ed-4d93-9593-140e47782012
+0 @S258@ SOUR
+1 TITL Ondertrouw Verkuijlen × van Hoboken, Amsterdam 8-10-1694
+1 PUBL https://www.openarchieven.nl/saa:bbcf48a7-4484-45aa-9557-7a0e0f5c2a57
+0 @S259@ SOUR
+1 TITL Verklaring over de nazaten van Geurt Wouters, Amsterdam 8-3-1698, notaris David des Pommare
+1 PUBL https://www.openarchieven.nl/saa:9d6d21e1-3594-666d-e053-b784100a1840
+0 @S260@ SOUR
+1 TITL Ondertrouw Ranning × Uurling, Amsterdam 13-5-1735
+1 PUBL https://www.openarchieven.nl/saa:ef31d5ee-cf08-42c7-b9c9-44efe747e7ce
+0 @S261@ SOUR
+1 TITL Doop Jurrian, zoon van Hendrik Ranning, Amsterdam 2-10-1735
+1 PUBL https://www.openarchieven.nl/saa:9e3229ee-90a7-4d5c-8b11-9dd6fd6daece
+0 @S262@ SOUR
+1 TITL Ondertrouw Ulders × Claas, Amsterdam 5-4-1709
+1 PUBL https://www.openarchieven.nl/saa:f10b1d53-957b-4cc6-9ac9-8936bf1b450a
+0 @S263@ SOUR
+1 TITL Doop Claas, zoon van Tjerk Ulderich, Lutherse Kerk, Amsterdam 24-4-1714
+1 PUBL https://www.openarchieven.nl/saa:19c185fe-9295-4f50-ae74-eb8d0c94d92b
+0 @S264@ SOUR
+1 TITL Doop van een kind van Claas Haring, Amsterdam 3-1-1750
+1 PUBL https://www.openarchieven.nl/saa:af2ab5fb-85c7-4e37-b243-67bc635b813a
+0 @S265@ SOUR
+1 TITL Ondertrouw Andriesse × Claas, Amsterdam 18-2-1702
+1 PUBL https://www.openarchieven.nl/saa:73a8af66-a808-4cb6-981b-2413226ebe11
+0 @S266@ SOUR
+1 TITL Doop Christina, dochter van Mangenus Andriesse, Lutherse Kerk, Amsterdam 8-11-1702
+1 PUBL https://www.openarchieven.nl/saa:da7f240c-164e-44ac-a5c9-fa5b19138f09
+0 @S267@ SOUR
+1 TITL Doop Catharina, dochter van Mangenus Andriesse, Lutherse Kerk, Amsterdam 16-11-1704
+1 PUBL https://www.openarchieven.nl/saa:173180f4-c08b-4df7-8e09-46a79b5327fc
+0 @S268@ SOUR
+1 TITL Ondertrouw Melisz × van Mansdale, Amsterdam 28-2-1642
+1 PUBL https://www.openarchieven.nl/saa:775c0e49-f105-41cd-85e9-aec1f03d2453
+0 @S269@ SOUR
+1 TITL Koop van een huis aan de Prinsengracht door Jan Melisz Verkuijlen, Amsterdam 19-10-1656, notaris Joris de Wijse
+1 PUBL https://www.openarchieven.nl/saa:b21a5c6d-46ad-6a83-e053-b784100a6e32
+0 @S270@ SOUR
+1 TITL Ondertrouw Verkuijlen × van IJsselmuijden, Amsterdam 22-1-1660
+1 PUBL https://www.openarchieven.nl/saa:742e1696-8739-4dd2-8af5-d174fb35867f
+0 @S271@ SOUR
+1 TITL Verkoop van een pakhuis aan de Prinsengracht door Jan Melisz Verkuijlen, Amsterdam 14-12-1677
+1 PUBL https://www.openarchieven.nl/saa:95f16581-f052-4861-8af7-1afcac680c46
+0 @S272@ SOUR
+1 TITL Doop Elisabet Verkuijlen, Oosterkerk, Amsterdam 26-1-1682
+1 PUBL https://www.openarchieven.nl/saa:e9548067-7674-45c5-a0af-b107731ddc3c
+0 @S273@ SOUR
+1 TITL Doop Elisabeth van IJsselmuijden, Oude Kerk, Amsterdam 9-2-1634
+1 PUBL https://www.openarchieven.nl/saa:dec4bbd8-7545-4386-b2b4-709597bcf3f5
+0 @S274@ SOUR
+1 TITL Begrafenis Elisabeth van IJsselmuijden, Oosterkerk, Amsterdam 5-2-1682
+1 PUBL https://www.openarchieven.nl/saa:9eaaab87-cc02-448d-a204-6220cd4e349d
+0 @S275@ SOUR
+1 TITL Koop van een huis aan de Blauwburgwal door Albert van IJsselmuijden en Joris Hendricksz van Stamhorst, Amsterdam 19-5-1642
+1 PUBL https://www.openarchieven.nl/saa:03fa1cea-80da-4873-9684-3559f235becb
+0 @S276@ SOUR
+1 TITL Doop Aeltje van IJsselmuijden, Oude Kerk, Amsterdam 3-3-1647
+1 PUBL https://www.openarchieven.nl/saa:0cd2c4c6-24ae-4aef-b034-979d1bcb62d9
+0 @S277@ SOUR
+1 TITL Doop Claas van IJsselmuijden, Nieuwe Kerk, Amsterdam 10-10-1649
+1 PUBL https://www.openarchieven.nl/saa:c39b8121-f700-4573-b5b9-f55baa485f02
+0 @S278@ SOUR
+1 TITL Ondertrouw Meijnderts × van IJsselmuijden, Amsterdam 7-9-1669
+1 PUBL https://www.openarchieven.nl/saa:76fa82a7-b327-4fa2-97d7-b809d5570d55
+0 @S279@ SOUR
+1 TITL Begrafenis Albert van IJsselmuijden, Nieuwezijds Kapel, Amsterdam 30-9-1670 (mogelijk deze persoon)
+1 PUBL https://www.openarchieven.nl/saa:5f896da1-790d-4e5c-bf1f-a7393a23f38e
+0 @S280@ SOUR
+1 TITL Koop door Joris Hendricksz van Stamhorst, Amsterdam 12-5-1645
+1 PUBL https://www.openarchieven.nl/saa:8c1bc7de-838a-40d0-a70b-988607f86408
+0 @S281@ SOUR
+1 TITL Verkoop van een half huis aan de Blauwburgwal door de erven van Joris van Stamhorst, Amsterdam 3-1-1648
+1 PUBL https://www.openarchieven.nl/saa:78fdb94b-c2a6-4e92-a9a3-0854b70ad05f
 0 @S500001@ SOUR
 1 _UPD 29 DEC 2026 02:55:38 GMT -0600 
 1 AUTH aukje de vries

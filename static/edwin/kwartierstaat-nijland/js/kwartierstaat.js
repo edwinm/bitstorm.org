@@ -110,7 +110,7 @@
     RINGEN.push([binnen, binnen + BLOKJE]);
   }
   const isBlokje = nr => generatie(nr) >= EERSTE_BLOKJES;
-  const KADER = { x: -632, y: -824, breedte: 1232, hoogte: 1706 };
+  const KADER = { x: -632, y: -824, breedte: 1399, hoogte: 1706 };
 
   const svgEl = (naam, eigenschappen = {}, ...inhoud) => {
     const element = document.createElementNS(SVG, naam);
