@@ -39,8 +39,6 @@
 2 QUAY 0
 1 SOUR @S21@
 2 QUAY 0
-1 SOUR @S19@
-2 QUAY 0
 1 SOUR @S500014@
 2 PAGE https://www.myheritage.nl/profile-OYYV7ARYUIMJWCE3GJ3YX4PYLZ75I5Q-1500016/hermanus-johannus-nijland
 2 QUAY 3
@@ -129,6 +127,10 @@
 1 NOTE Had een tweelingbroer, Gradus, geboren op dezelfde dag. Werkte rond 1908 in Duitsland.
 1 RIN MH:I4
 1 _UID 6B33723DD48023FA302FFE3172891A00
+1 SOUR @S20@
+2 QUAY 3
+1 SOUR @S30@
+2 QUAY 3
 0 @I5@ INDI
 1 _UPD 29 DEC 2026 03:02:35 GMT -0600 
 1 NAME Geertruida /Joosten/
@@ -174,6 +176,10 @@
 1 NOTE Hertrouwde op 19 apr 1928 in Deventer met Martinus Plijter (geb. 30 jul 1874 Purmerend, los werkman, ovl. 5 jan 1930). Verhuisde op 25 okt 1928 naar Amsterdam.
 1 RIN MH:I5
 1 _UID 6B33723DD48723FA502FFE3172891A00
+1 SOUR @S28@
+2 QUAY 3
+1 SOUR @S20@
+2 QUAY 3
 1 OBJE
 2 FORM jpg
 2 FILE https://sites-cf.mhcache.com/e/1/az1zaXRlc192MSZzPWE5ODRhMGI4NWM5Mzc3OWNlY2Y0NjUxMTMzNGJiNGU2M2YwNjg4NTkwNGJjNTA5OTc3OGMxZTQ0NDMxM2NkZWYmZT0xNzk5MjI5NjAw/172/256/2062/500017_660793gx3739j6rba32768_A.jpg
@@ -266,6 +272,8 @@
 1 NOTE Hertrouwde op 3 dec 1958 met Christiaan Wipper. Vertrok op 17 feb 1969 naar Blaricum, Rijksstraatweg 1. Waar en wanneer zij overleed, is nog niet gevonden.
 1 RIN MH:I7
 1 _UID 6B33723DD48F13FA802FFE3172891A00
+1 SOUR @S20@
+2 QUAY 3
 0 @I8@ INDI
 1 NAME Jan /Nijland/
 2 GIVN Jan
@@ -314,6 +322,14 @@
 3 ROLE 1511767
 1 RIN MH:I8
 1 _UID 6B33723DD49583FA902FFE3172891A00
+1 SOUR @S5@
+2 QUAY 3
+1 SOUR @S17@
+2 QUAY 3
+1 SOUR @S27@
+2 QUAY 3
+1 SOUR @S28@
+2 QUAY 3
 0 @I9@ INDI
 1 NAME Gerridina /Runneboom/
 2 GIVN Gerridina
@@ -350,6 +366,14 @@
 3 ROLE 1126643
 1 RIN MH:I9
 1 _UID 6B33723DD49B13FAA02FFE3172891A00
+1 SOUR @S5@
+2 QUAY 3
+1 SOUR @S24@
+2 QUAY 3
+1 SOUR @S17@
+2 QUAY 3
+1 SOUR @S28@
+2 QUAY 3
 0 @I10@ INDI
 1 NAME Bernardus /Joosten/
 2 GIVN Bernardus
@@ -389,6 +413,16 @@
 3 ROLE 1500017
 1 RIN MH:I10
 1 _UID 6B33723DD4A0F3FAB02FFE3172891A00
+1 SOUR @S6@
+2 QUAY 3
+1 SOUR @S25@
+2 QUAY 3
+1 SOUR @S17@
+2 QUAY 3
+1 SOUR @S19@
+2 QUAY 3
+1 SOUR @S30@
+2 QUAY 3
 0 @I11@ INDI
 1 NAME Wilhelmina /van den Boogaard/
 2 GIVN Wilhelmina
@@ -422,6 +456,16 @@
 1 NOTE In de geboorteakte staat geen vader.
 1 RIN MH:I11
 1 _UID 6B33723DD4A6E3FAD02FFE3172891A00
+1 SOUR @S6@
+2 QUAY 3
+1 SOUR @S17@
+2 QUAY 3
+1 SOUR @S26@
+2 QUAY 3
+1 SOUR @S19@
+2 QUAY 3
+1 SOUR @S30@
+2 QUAY 3
 0 @I12@ INDI
 1 _UPD 29 DEC 2026 03:20:00 GMT -0600 
 1 NAME Johannes Jacobus /Jubels/
@@ -543,6 +587,8 @@
 2 CONT Militieregister: ca. 1,61 m (moeilijk leesbaar), rond gezicht, blauwe ogen, kleine neus, blond haar.
 1 RIN MH:I14
 1 _UID 6B33723DD4B313FB102FFE3172891A00
+1 SOUR @S29@
+2 QUAY 3
 0 @I15@ INDI
 1 _UPD 29 DEC 2026 03:00:00 GMT -0600 
 1 NAME Sophia Wilhelmina /van der Nolden/
@@ -601,6 +647,8 @@
 2 CONT Erfde als kind van vier ƒ 12,09 van haar grootvader Grotjohann, omdat haar moeder al was overleden. Haar vader tekende op 28 aug 1857 voor het geld.
 1 RIN MH:I15
 1 _UID 6B33723DD4B813FB202FFE3172891A00
+1 SOUR @S18@
+2 QUAY 3
 0 @I16@ INDI
 1 _UPD 29 DEC 2026 03:15:35 GMT -0600 
 1 NAME Gradus (Gerardus) /Nijland/
@@ -644,6 +692,10 @@
 3 ROLE 30063048
 1 RIN MH:I16
 1 _UID 6B33723DD4BBB3FB302FFE3172891A00
+1 SOUR @S13@
+2 QUAY 3
+1 SOUR @S24@
+2 QUAY 3
 0 @I17@ INDI
 1 _UPD 29 DEC 2026 03:15:36 GMT -0600 
 1 NAME Joanna /Santkamp/
@@ -682,6 +734,12 @@
 1 NOTE In de huwelijksakte: Joanna Jansen of Santkamp.
 1 RIN MH:I17
 1 _UID 6B33723DD4C0C3FB502FFE3172891A00
+1 SOUR @S1@
+2 QUAY 3
+1 SOUR @S13@
+2 QUAY 3
+1 SOUR @S24@
+2 QUAY 3
 0 @I18@ INDI
 1 _UPD 30 DEC 2026 02:48:38 GMT -0600 
 1 NAME Gerrit /Runneboom/
@@ -718,6 +776,8 @@
 1 NOTE In de huwelijksakte van 1823: Gerrit Gerritsen Keijzer, 36 jaar, geboren in Raalte.
 1 RIN MH:I18
 1 _UID 6B33723DD4C3E3FB602FFE3172891A00
+1 SOUR @S27@
+2 QUAY 3
 0 @I19@ INDI
 1 _UPD 30 DEC 2026 02:47:20 GMT -0600 
 1 NAME Gerrigje /Veldhuis/
@@ -749,6 +809,8 @@
 1 NOTE In de huwelijksakte van 1823: Gergjen Veldhuis, 23 jaar, geboren in Olst.
 1 RIN MH:I19
 1 _UID 6B33723DD4C523FB702FFE3172891A00
+1 SOUR @S27@
+2 QUAY 3
 0 @I20@ INDI
 1 _UPD 29 DEC 2026 02:57:59 GMT -0600 
 1 NAME Gerardus (Gerrit) /Joosten/
@@ -818,6 +880,10 @@
 1 NOTE Weduwnaar van Anna Maria Jansen.
 1 RIN MH:I20
 1 _UID 6B33723DD4C963FB902FFE3172891A00
+1 SOUR @S23@
+2 QUAY 3
+1 SOUR @S26@
+2 QUAY 3
 1 OBJE
 2 FORM jpg
 2 FILE https://sites-cf.mhcache.com/e/1/az1zaXRlc192MSZzPTdjODljMWI3OWVjOGJlNmE3NzM3NjdmYmMzMzY1MGJlMDNlZDc2Y2M1MjNmZmYxZGUxZTAzZGVjMTEzMDBlZjUmZT0xNzk5MjI5NjAw/172/256/2062/500004_119412576bu5323a76qt1v_A.jpg
@@ -886,6 +952,12 @@
 3 ROLE 2006432
 1 RIN MH:I21
 1 _UID 6B33723DD4CEA3FBA02FFE3172891A00
+1 SOUR @S2@
+2 QUAY 3
+1 SOUR @S14@
+2 QUAY 3
+1 SOUR @S26@
+2 QUAY 3
 0 @I22@ INDI
 1 NAME Alagonda /van den Boogaard/
 2 GIVN Alagonda
@@ -912,6 +984,8 @@
 1 NOTE Gedoopt als Allegunda van den Bogaerd. Een huwelijk is niet gevonden; haar overlijdensakte noemt geen man.
 1 RIN MH:I22
 1 _UID 6B33723DD4D053FBB02FFE3172891A00
+1 SOUR @S14@
+2 QUAY 3
 0 @I23@ INDI
 1 _UPD 29 DEC 2026 03:20:38 GMT -0600 
 1 NAME Willem /Jubels/
@@ -8516,6 +8590,8 @@ Aangiftedatum: 25-01-1862
 1 FAMS @F500046@
 1 RIN MH:I500260
 1 _UID 6B34C525971989C694C0BF6E854B323F
+1 SOUR @S61@
+2 QUAY 3
 0 @I500261@ INDI
 1 _UPD 30 DEC 2026 02:48:01 GMT -0600 
 1 NAME Lammerdina /Veldhuis/
@@ -8580,6 +8656,10 @@ Aangiftedatum: 25-01-1862
 1 FAMS @F500047@
 1 RIN MH:I500265
 1 _UID 6B34C566163DE952E342303DBB08E657
+1 SOUR @S60@
+2 QUAY 3
+1 SOUR @S61@
+2 QUAY 3
 0 @I500266@ INDI
 1 _UPD 30 DEC 2026 02:48:52 GMT -0600 
 1 NAME Gerritdina /Schoots/
@@ -8594,6 +8674,8 @@ Aangiftedatum: 25-01-1862
 1 NOTE In de huwelijksakte van haar zoon uit 1823: Gerridina Gerrits aan de Runneboom.
 1 RIN MH:I500266
 1 _UID 6B34C574A44B75849651DCE939383D6C
+1 SOUR @S60@
+2 QUAY 3
 0 @I500267@ INDI
 1 _UPD 30 DEC 2026 02:49:34 GMT -0600 
 1 NAME Joannes /Wilbers/
@@ -9463,6 +9545,8 @@ Aangiftedatum: 25-01-1862
 2 QUAY 3
 1 SOUR @S164@
 2 QUAY 2
+1 SOUR @S56@
+2 QUAY 3
 1 RIN MH:I500330
 0 @I500331@ INDI
 1 NAME Willem /Grotjohann/
@@ -9598,6 +9682,10 @@ Aangiftedatum: 25-01-1862
 3 CITY Erder
 3 CTRY Duitsland
 1 NOTE Gaf in 1829 vanuit Erder schriftelijk toestemming voor het huwelijk van zijn zoon in Amsterdam.
+1 SOUR @S53@
+2 QUAY 3
+1 SOUR @S55@
+2 QUAY 3
 1 RIN MH:I500341
 0 @I500342@ INDI
 1 NAME Marie Sophie /Nolten/
@@ -9614,6 +9702,10 @@ Aangiftedatum: 25-01-1862
 3 CITY Erder
 3 CTRY Duitsland
 1 NOTE Gaf in 1829 samen met haar man schriftelijk toestemming voor het huwelijk van haar zoon in Amsterdam.
+1 SOUR @S53@
+2 QUAY 3
+1 SOUR @S55@
+2 QUAY 3
 1 RIN MH:I500342
 0 @I500343@ INDI
 1 NAME Aalbert /Haselaar/
@@ -9682,6 +9774,14 @@ Aangiftedatum: 25-01-1862
 2 PAGE https://www.myheritage.nl/profile-OYYV7B3NIHDPSVJISRTGXHYYXTYKPNY-9008708/josephus-van-der-boogaard
 2 QUAY 0
 1 NOTE Niet te verwarren met Joost van den Boogaard (1777-1831) uit Appeltern, zoon van Jan van den Boogaard en Agnes Jansen.
+1 SOUR @S80@
+2 QUAY 3
+1 SOUR @S79@
+2 QUAY 3
+1 SOUR @S62@
+2 QUAY 3
+1 SOUR @S69@
+2 QUAY 3
 1 RIN MH:I500345
 0 @I500346@ INDI
 1 NAME Hermina /van der Heijden/
@@ -9714,6 +9814,14 @@ Aangiftedatum: 25-01-1862
 1 SOUR @S89@
 2 PAGE https://www.myheritage.nl/profile-OYYV7B3NIHDPSVJISRTGXHYYXTYKPNY-9008707/hermina-van-der-heijden
 2 QUAY 0
+1 SOUR @S80@
+2 QUAY 3
+1 SOUR @S79@
+2 QUAY 3
+1 SOUR @S62@
+2 QUAY 3
+1 SOUR @S67@
+2 QUAY 3
 1 RIN MH:I500346
 0 @I500347@ INDI
 1 NAME Segebertus /van den Boogaard/
@@ -9817,6 +9925,8 @@ Aangiftedatum: 25-01-1862
 2 PAGE https://www.myheritage.nl/profile-OYYV7B3NIHDPSVJISRTGXHYYXTYKPNY-9004821/gerardus-van-der-hijdenvan-der-heide
 2 QUAY 0
 1 NOTE Was in 1799 samen met zijn vrouw getuige bij de doop van hun kleindochter Maria van den Boogaard.
+1 SOUR @S77@
+2 QUAY 3
 1 RIN MH:I500349
 0 @I500350@ INDI
 1 NAME Maria /Aarts de Kleijn/
@@ -11017,6 +11127,8 @@ Aangiftedatum: 25-01-1862
 2 QUAY 2
 1 NOTE Zijn ouders waren volgens het doopboek Gabriel Andriesz (Sirag) en Anna Tregele. Ging op 13 oktober 1731 als weduwnaar in ondertrouw met Catharina van Meppen.
 1 NOTE Andere kinderen met Eva de Jong volgens de stamboom Sierag, gedoopt in Leiden: Anna (19 maart 1727), Geertruij (3 augustus 1729) en Maria (5 juni 1731).
+1 SOUR @S139@
+2 QUAY 2
 1 RIN MH:I500419
 0 @I500420@ INDI
 1 NAME Eva /de Jong/
@@ -11063,6 +11175,12 @@ Aangiftedatum: 25-01-1862
 2 QUAY 2
 1 NOTE Zijn vader Abraham de Jongh was getuige in 1701. Ging op 13 november 1716 opnieuw in ondertrouw, met Geertruijt la Mars. De akte noemt hem dan weduwnaar van Geertruijt Lammens; dat huwelijk is niet gevonden.
 1 NOTE Andere kinderen met Maria Besijn: Samuel (gedoopt op 2 juni 1702, Pieterskerk), Abraham (24 juli 1708) en Lijsbet (8 november 1711, beiden Hooglandse Kerk).
+1 SOUR @S146@
+2 QUAY 2
+1 SOUR @S143@
+2 QUAY 2
+1 SOUR @S142@
+2 QUAY 2
 1 RIN MH:I500421
 0 @I500422@ INDI
 1 NAME Maria /Besijn/
@@ -11111,6 +11229,14 @@ Aangiftedatum: 25-01-1862
 2 QUAY 2
 1 NOTE Zijn ouders staan in de notariële akte van 10 november 1682. De ondertrouw van zijn weduwe in 1686 bevestigt dat het om dezelfde Samuel gaat: zijn zus Catharina was daar getuige als haar schoonzuster.
 1 NOTE Andere kinderen, gedoopt in Leiden: Jacobus (28 juni 1671), Joannes (19 februari 1676), Jacobus (30 november 1678) en Katrina (25 december 1680).
+1 SOUR @S154@
+2 QUAY 2
+1 SOUR @S152@
+2 QUAY 2
+1 SOUR @S151@
+2 QUAY 2
+1 SOUR @S150@
+2 QUAY 2
 1 RIN MH:I500423
 0 @I500424@ INDI
 1 NAME Eva Jacobs /Terie/
@@ -11177,6 +11303,8 @@ Aangiftedatum: 25-01-1862
 1 SOUR @S149@
 2 QUAY 3
 1 NOTE Haar zus Barbara Gootschalk liet haar erfenis na aan de kinderen van Jan en Cathalijna.
+1 SOUR @S156@
+2 QUAY 2
 1 RIN MH:I500426
 0 @I500427@ INDI
 1 NAME Adriaen /Vosijn/
@@ -11233,9 +11361,15 @@ Aangiftedatum: 25-01-1862
 2 GIVN Markus Jacobsz
 2 SURN Pos
 1 SEX M
+1 CHR
+2 DATE 26 SEP 1728
+2 PLAC Oud-Loosdrecht
 1 DEAT Y
 2 DATE AFT 13 NOV 1774
 1 FAMS @F500096@
+1 FAMC @F500101@
+1 SOUR @S177@
+2 QUAY 3
 1 SOUR @S171@
 2 QUAY 2
 1 SOUR @S167@
@@ -11400,6 +11534,59 @@ Aangiftedatum: 25-01-1862
 2 QUAY 1
 1 NOTE Waarschijnlijk de moeder van Rijkje. Het bewijs is indirect.
 1 RIN MH:I500439
+0 @I500440@ INDI
+1 NAME Jacob Harmensz /Pos/
+2 GIVN Jacob Harmensz
+2 SURN Pos
+1 SEX M
+1 DEAT Y
+2 DATE AFT 27 DEC 1752
+1 RESI
+2 DATE FROM 1725 TO 1752
+2 PLAC Oud-Loosdrecht
+1 FAMS @F500101@
+1 SOUR @S177@
+2 QUAY 3
+1 SOUR @S178@
+2 QUAY 3
+1 SOUR @S176@
+2 QUAY 3
+1 SOUR @S175@
+2 QUAY 3
+1 SOUR @S171@
+2 QUAY 2
+1 SOUR @S179@
+2 QUAY 1
+1 NOTE Hertrouwde op 27 december 1752 met Ariaantje Reijers van der Vliet, weduwe van Jan Cornelisz Timmer. Zij leefde nog op 13 november 1774.
+1 NOTE Andere kinderen, gedoopt in Oud-Loosdrecht: Harmen (3 januari 1725), Jan (27 september 1726), de tweeling Theunis en Jacob (22 april 1731) en Klaas (9 november 1738).
+1 RIN MH:I500440
+0 @I500441@ INDI
+1 NAME Wijntje Jans /Groen/
+2 GIVN Wijntje Jans
+2 SURN Groen
+1 SEX F
+1 DEAT Y
+2 DATE BET 9 NOV 1738 AND 27 DEC 1752
+1 RESI
+2 DATE FROM 1725 TO 1738
+2 PLAC Oud-Loosdrecht
+1 FAMS @F500101@
+1 SOUR @S177@
+2 QUAY 3
+1 SOUR @S178@
+2 QUAY 3
+1 SOUR @S176@
+2 QUAY 3
+1 SOUR @S175@
+2 QUAY 3
+1 SOUR @S171@
+2 QUAY 2
+1 SOUR @S167@
+2 QUAY 2
+1 SOUR @S179@
+2 QUAY 1
+1 NOTE De doopboeken noemen haar Wijntje Jans. De familienaam Groen staat in het trouwboek, bij het tweede huwelijk van haar man in 1752.
+1 RIN MH:I500441
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -12857,6 +13044,19 @@ Aangiftedatum: 25-01-1862
 2 QUAY 1
 1 NOTE Waarschijnlijk de ouders van Rijkje, niet bewezen.
 1 RIN MH:F500100
+0 @F500101@ FAM
+1 HUSB @I500440@
+1 WIFE @I500441@
+1 CHIL @I500430@
+1 SOUR @S177@
+2 QUAY 3
+1 SOUR @S179@
+2 QUAY 1
+1 RIN MH:F500101
+1 MARR
+2 DATE ABT MAR 1722
+2 PLAC Oud-Loosdrecht
+2 NOTE Waarschijnlijk. De inschrijving is bijna niet te lezen.
 0 @S1@ SOUR
 1 TITL Geboorte Jan Nijland, Deventer 17-6-1828
 1 PUBL https://www.openarchieven.nl/hco:EFE0366D-189E-4E39-9B9B-C50155C3B199
@@ -13404,6 +13604,21 @@ Aangiftedatum: 25-01-1862
 0 @S174@ SOUR
 1 TITL Doopboek Nieuw-Loosdrecht 1676-1682
 1 PUBL https://vpnd.nl/bronnen/nh/nw_loosdrecht/nw_loosdrecht_doop_16761682.pdf
+0 @S175@ SOUR
+1 TITL Doopboek Oud-Loosdrecht 1737-1739
+1 PUBL https://vpnd.nl/bronnen/nh/oudloosdrecht/oudloosdrecht_doop_17371739.pdf
+0 @S176@ SOUR
+1 TITL Doopboek Oud-Loosdrecht 1730-1733
+1 PUBL https://vpnd.nl/bronnen/nh/oudloosdrecht/oudloosdrecht_doop_17301733.pdf
+0 @S177@ SOUR
+1 TITL Doopboek Oud-Loosdrecht 1726-1730
+1 PUBL https://vpnd.nl/bronnen/nh/oudloosdrecht/oudloosdrecht_doop_17261730.pdf
+0 @S178@ SOUR
+1 TITL Doopboek Oud-Loosdrecht 1723-1726
+1 PUBL https://vpnd.nl/bronnen/nh/oudloosdrecht/oudloosdrecht_doop_17231726.pdf
+0 @S179@ SOUR
+1 TITL Trouwboek Oud-Loosdrecht 1710-1730
+1 PUBL https://vpnd.nl/bronnen/nh/oudloosdrecht/oudloosdrecht_tr_1710-1730.pdf
 0 @S500001@ SOUR
 1 _UPD 29 DEC 2026 02:55:38 GMT -0600 
 1 AUTH aukje de vries
