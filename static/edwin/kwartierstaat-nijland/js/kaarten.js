@@ -569,6 +569,23 @@ window.KAARTTEKSTEN = {
     ]
   },
 
+  overlijden1810: {
+    soort: 'akte',
+    vakken: [
+      { breed: 3, titel: 'Datum', regels: ['{aangegeven}', '{de 28. Febr.}', '{1810}'] },
+      { breed: 9, titel: 'Aangifte', regels: [
+        '{Het Lijk van Janna Nijland}',
+        '{in Luttenberg oud 50 (?) jaar}',
+        '{Nalatend 5 kinder alle ongehuwd}'] }
+    ],
+    uitleg: [
+      ['Koppen', 'In het register staan geen koppen. Die zijn voor deze site toegevoegd.'],
+      ['Nijland', 'het erf waar Janna woonde. Haar eigen naam was Hendriks of Klink.'],
+      ['50', 'Het tweede cijfer is onduidelijk. 58 jaar kan niet: haar jongste kind is in 1803 gedoopt.'],
+      ['Waarom zij?', 'Haar man Marten, die op het erf Nijland woonde, hertrouwde ruim drie maanden later als weduwnaar van Joanna Henrici.']
+    ]
+  },
+
   trouw1776: {
     soort: 'kerkboek',
     vakken: [

@@ -482,29 +482,30 @@ window.KWARTIERSTAAT = {
       woonde: ['erf Nijland, Luttenberg (bij Raalte)'],
       bijzonderheden: [
         'De familienaam Nijland begint bij hem. Waarschijnlijk komt die van het erf van zijn eerste vrouw: op 6 september 1782 trouwde hij in Raalte met Hermina Everardi “aan ’t Nijlandt”. Zijn eigen achternaam was een vadersnaam: zoon van Lambert.',
-        'Hermina overleed binnen een jaar na de doop van hun zoon Lambertus op 22 juni 1783. Wilhelmus was weduwnaar toen hij in juni 1784 met Johanna trouwde.',
-        'Zijn jongste kind, Gerardus, werd in december 1794 gedoopt. Op 16 april 1798 hertrouwde Johanna als weduwe. In die jaren is hij overleden.'
+        'Hun zoon Lambertus werd op 22 juni 1783 gedoopt. Waarschijnlijk overleed Hermina ruim vijf weken later: op 31 juli werd het begraafgeld betaald voor ‘Nijlands vrau’ in Luttenberg. In juni 1784 trouwde Wilhelmus als weduwnaar met Johanna.',
+        'Zijn jongste kind, Gerardus, werd in december 1794 gedoopt. Op 16 april 1798 hertrouwde Johanna als weduwe. In die jaren is hij overleden. In het register van het begraafgeld staat hij niet herkenbaar, maar dat register is niet volledig.'
       ],
       documenten: ['trouw1784'],
-      bronnen: ['h1782', 'h1784', 'd1794', 'rkd1776', 'rkt1756', 'h1820', 'h1840n', 'o1865', 'mh2'],
+      bronnen: ['h1782', 'h1784', 'bg1783', 'd1794', 'rkd1776', 'rkt1756', 'h1820', 'h1824n', 'h1840n', 'o1865', 'mh2'],
       stambomen: [
         ['cauwenberghe', '1127611/wilhelmus-nijland-of-lamberts'],
         ['devries', '30048405/wilhelmus-lamberti-nijland']
       ]
     },
     33: {
-      voornamen: 'Johanna', achternaam: 'Hendriks', ook: 'Joanna Henrici',
-      geb: ['1763', null, 'volgens MyHeritage'],
-      ovl: ['tussen 28 maart 1803 en 14 juni 1810'],
+      voornamen: 'Johanna', achternaam: 'Hendriks', ook: 'Joanna Henrici, Janna Klink, Janna Nijland',
+      geb: ['ca. 1759', null, 'volgens haar leeftijd bij overlijden'],
+      ovl: ['1810-02', 'Luttenberg (bij Raalte)', 'aangegeven op 28 februari; 50 jaar'],
       woonde: ['erf Nijland, Luttenberg (bij Raalte)'],
       bijzonderheden: [
-        'Trouwde drie keer en bleef op het erf Nijland wonen. Na Wilhelmus trouwde zij op 16 april 1798 met Hermannus Antonii en op 23 december 1800 met Martinus Joannis.',
-        'Op 28 maart 1803 werd haar jongste kind Maria gedoopt. Martinus hertrouwde op 14 juni 1810 als haar weduwnaar.',
+        'Trouwde drie keer en bleef op het erf Nijland wonen. Na Wilhelmus trouwde zij op 16 april 1798 met Hermannus Antonii en op 23 december 1800 met Martinus Joannis. Ook haar derde man kreeg de naam van het erf: hij heet later Marten Jansen Nijland.',
+        'Waarschijnlijk is zij de Janna Nijland uit Luttenberg van wie het overlijden op 28 februari 1810 werd aangegeven. Zij liet vijf ongehuwde kinderen na. Martinus hertrouwde op 14 juni 1810 als haar weduwnaar.',
+        'Heette ook Klink. Die naam geven de huwelijksakte (1840) en de overlijdensakte (1854) van haar jongste dochter, Maria. In de indexen op de kerkboeken van Raalte staat hij niet, en haar ouders zijn nog niet gevonden.',
         'Gerardina, Maria en Wilhelmina Henrici hielden vier van haar kinderen ten doop. Waarschijnlijk waren dat haar zussen.',
-        'De stamboom De Vries op MyHeritage noemt haar Klink. Die naam komt niet voor in de indexen op de rooms-katholieke kerkboeken van Raalte.'
+        'Volgens MyHeritage is zij in 1763 geboren. Dat past niet bij de leeftijd van 50 jaar in 1810.'
       ],
-      documenten: ['trouw1784'],
-      bronnen: ['h1784', 'd1794', 'rkd1776', 'rkd1794', 'rkt1756', 'h1820', 'h1840n', 'o1865', 'mh2'],
+      documenten: ['trouw1784', 'overlijden1810'],
+      bronnen: ['h1784', 'd1794', 'rkd1776', 'rkd1794', 'rkt1756', 'o1810', 'vt1811', 'h1820', 'h1824n', 'h1840n', 'h1840k', 'o1854n', 'o1865', 'mh2'],
       stambomen: [
         ['cauwenberghe', '1127612/johanna-hendriks'],
         ['devries', '30048401/janna-hendriks-nijland-geboren-klink']
@@ -1868,13 +1869,15 @@ window.KWARTIERSTAAT = {
       { naam: 'Maria Sophia Wilhelmina van der Nolden', geb: ['1864-03-19', 'Amsterdam'], tr: [['George Wüstefeld']] },
       { naam: 'Louisa Geertruida van der Nolden', geb: ['1866-05-18', 'Amsterdam'] }
     ] },
-    { man: 32, vrouw: { naam: 'Hermina Everardi', ovl: ['tussen 22 juni 1783 en 6 juni 1784'],
+    { man: 32, vrouw: { naam: 'Hermina Everardi', ovl: ['waarschijnlijk juli 1783', 'Luttenberg (bij Raalte)'],
       toelichting: 'Kwam waarschijnlijk van het erf Nijland in Luttenberg. Everardi is een vadersnaam: dochter van Evert. Het doopboek noemt haar in 1783 Wilhelmina.' },
       tr: ['1782-09-06', 'Raalte'], kinderen: [
       { naam: 'Lambertus Nijland', ged: ['1783-06-22', 'Raalte'] }
     ] },
     { man: 32, vrouw: 33, tr: ['1784-06-06', 'Raalte'], kinderen: [
-      { naam: 'Hermannus Nijland', ged: ['1785-04-30', 'Raalte'] },
+      { naam: 'Hermannus Nijland', ged: ['1785-04-30', 'Raalte'], beroep: 'boerwerker (1824)',
+        tr: [['Janna Smit'], ['Luberta Willemsen', '1824-05-08', 'Hellendoorn']],
+        toelichting: 'Waarschijnlijk is hij de Mannes uit de huwelijksakte van 1824. De leeftijd van 30 jaar klopt niet met zijn doop, maar de akte noemt dezelfde ouders.' },
       { naam: 'Joannes Nijland', ged: ['1787-01-10', 'Raalte'] },
       { naam: 'Jan Lamberts Nijland', ged: ['1788-11-23', 'Raalte'] },
       { naam: 'Joanna Nijland', ged: ['1791-02-01', 'Raalte'] },
@@ -1884,8 +1887,11 @@ window.KWARTIERSTAAT = {
     { man: { naam: 'Hermannus Antonii', ovl: ['tussen 1798 en 23 december 1800'] }, vrouw: 33, tr: ['1798-04-16', 'Raalte'], kinderen: [
       { naam: 'Cornelius, zoon van Hermannus Antonii', ged: ['1799-02-24', 'Raalte'] }
     ] },
-    { man: { naam: 'Martinus Joannis', toelichting: 'Hertrouwde op 14 juni 1810 in Raalte met Aleijdis Wilhelmi.' }, vrouw: 33, tr: ['1800-12-23', 'Raalte'], kinderen: [
-      { naam: 'Maria, dochter van Martinus Joannis', ged: ['1803-03-28', 'Raalte'] }
+    { man: { naam: 'Martinus Joannis', geb: ['1761', 'Ramele (bij Raalte)', 'volgens de volkstelling van 1811'], beroep: 'bouwman (1811)',
+      toelichting: 'Heette later Marten Jansen Nijland, naar het erf. Hertrouwde op 14 juni 1810 in Raalte met Aleijdis Wilhelmi.' },
+      vrouw: 33, tr: ['1800-12-23', 'Raalte'], kinderen: [
+      { naam: 'Maria Nijland', ged: ['1803-03-28', 'Raalte'], ovl: ['1854-12-05', 'Raalte'], beroep: 'dienstmeid (1840)',
+        tr: [['Willem Derksen of Rietman', '1840-09-10', 'Raalte']] }
     ] },
     { man: 34, vrouw: 35, tr: ['1789-10-18', 'Colmschate'], kinderen: [
       { nr: 17 },
@@ -2402,8 +2408,13 @@ window.KWARTIERSTAAT = {
       alt: 'Uitsnede van een bladzijde uit het trouwboek van Raalte, met de handgeschreven Latijnse inschrijving van 6 juni 1784',
       bijschrift: 'Huwelijk van Wilhelmus Lamberts en Johanna Hendriks op 6 juni 1784, uit het rooms-katholieke trouwboek van Raalte. Foto: Historische Vereniging Raalte en Henk Melenhorst, via Van Papier Naar Digitaal.'
     },
+    overlijden1810: {
+      src: 'afbeeldingen/overlijden-raalte-1810.jpg', breedte: 1500, hoogte: 246,
+      alt: 'Uitsnede van een bladzijde uit het overlijdensregister van Raalte, met de handgeschreven aangifte van 28 februari 1810',
+      bijschrift: 'Aangifte van het overlijden van Janna Nijland op 28 februari 1810. Waarschijnlijk is zij Johanna Hendriks. Uit het register van aangegeven lijken van Raalte, 1806-1812. Collectie Overijssel, inventarisnummer 357. Foto: Peter Klunder, via Van Papier Naar Digitaal.'
+    },
     trouw1789: {
-      src: 'afbeeldingen/trouwboek-colmschate-1789.jpg', breedte: 1240, hoogte: 630,
+      src:'afbeeldingen/trouwboek-colmschate-1789.jpg', breedte: 1240, hoogte: 630,
       alt: 'Uitsnede van een bladzijde uit het trouwboek van Colmschate, met de handgeschreven Latijnse inschrijving van 18 oktober 1789',
       bijschrift: 'Huwelijk van Jan Jansen Santkamp en Gerritje Jansen van de Groote Lippe op 18 oktober 1789, uit het rooms-katholieke trouwboek van Colmschate. Foto: Peter Klunder, via Van Papier Naar Digitaal.'
     },
@@ -2897,7 +2908,9 @@ window.KWARTIERSTAAT = {
     h1789: ['Huwelijk Jansen Santkamp × Jansen van de Groote Lippe, Colmschate 18-10-1789 (r.k. trouwboek, scan 3, pdf)', 'https://www.vpnd.nl/bronnen/ov/colmschate/colmschate_trrk_17841804.pdf'],
     h1784: ['Huwelijk Lamberti × Henrici, Raalte 6-6-1784 (r.k. trouwboek, scan 6, pdf)', 'https://www.vpnd.nl/bronnen/ov/raalte/raalte_trrk_1780-1785.pdf'],
     h1782: ['Huwelijk Lamberti × Everardi, Raalte 6-9-1782 (r.k. trouwboek, scan 4, pdf)', 'https://www.vpnd.nl/bronnen/ov/raalte/raalte_trrk_1780-1785.pdf'],
-    h1776: ['Huwelijk Keijser × Scholtmanshuis, Raalte 12-5-1776 (r.k. trouwboek, scan 1, pdf; index: 12-3-1776)', 'https://www.vpnd.nl/bronnen/ov/raalte/raalte_trrk_1776-1780.pdf'],
+    bg1783: ['Begraafgeld ‘Nijlands vrau’, Luttenberg 31-7-1783 (Doode Geld, Raalte, deel 15, scan 2, pdf; waarschijnlijk Hermina Everardi)', 'https://www.vpnd.nl/bronnen/ov/raalte/raalte_480_kr_1756-1814_15.pdf'],
+    o1810: ['Overlijden Janna Nijland, Luttenberg, aangegeven 28-2-1810 (overlijdensregister Raalte, scan 2, pdf; waarschijnlijk deze persoon)', 'https://www.vpnd.nl/bronnen/ov/raalte/raalte_ovciv_181001-181011.pdf'],
+    h1776: ['Huwelijk Keijser × Scholtmanshuis, Raalte 12-5-1776(r.k. trouwboek, scan 1, pdf; index: 12-3-1776)', 'https://www.vpnd.nl/bronnen/ov/raalte/raalte_trrk_1776-1780.pdf'],
     h1790: ['Huwelijk Velthuis × van der Haar, Olst, ingeschreven 8-4-1790 (trouwboek, scan 5, pdf)', 'https://www.vpnd.nl/bronnen/ov/olst/olst_tr_17881791.pdf'],
     d1762t: ['Doop Tonis, zoon van Lammert Tonis, Olst 7-2-1762 (doopboek, scan 5, pdf)', 'https://www.vpnd.nl/bronnen/ov/olst/olst_doop_17571767.pdf'],
     d1762l: ['Doop Gerarda Lipman, Colmschate 22-3-1762 (r.k. doopboek, scan 3, pdf)', 'https://www.vpnd.nl/bronnen/ov/colmschate/colmschate_dooprkc_1762-1771.pdf'],
@@ -2911,7 +2924,8 @@ window.KWARTIERSTAAT = {
     ol1731: ['Doopboek Olst 1731-1791, index van Jan Hekhuis (pdf)', 'https://www.vpnd.nl/bronnen/ov/olst/olst_index_ref-dopen_1731-1791%20(315).pdf'],
     ol1791: ['Doopboek Olst 1791-1813, index van Jan Hekhuis (pdf)', 'https://www.vpnd.nl/bronnen/ov/olst/olst_index_ref-dopen_1791-1813%20(315).pdf'],
     vt1748: ['Volkstelling 1748 van Bathmen, Holten en Colmschate, Averlo nummer 10 (pdf)', 'https://collectieoverijssel.nl/wp-content/uploads/2021/10/volkstelling_1748_bathmen_holten_colmschate.pdf'],
-    o1815: ['Overlijden Gardiena Santkamp, Deventer 25-5-1815', 'https://www.openarchieven.nl/hco:BE4D27F5-1F1C-4A68-A27C-580A7D24D598'],
+    vt1811: ['Naamlijst der ingezetenen van de gemeente Raalte, augustus 1811, Luttenberg huis 17 (transcriptie, pdf; haar derde man)', 'https://raalte-historie.nl/uploads/documenten/Raalte_1811/raalte1811.pdf'],
+    o1815: ['Overlijden Gardiena Santkamp,Deventer 25-5-1815', 'https://www.openarchieven.nl/hco:BE4D27F5-1F1C-4A68-A27C-580A7D24D598'],
     h1798j: ['Huwelijk Gertenar × Biesterbos, Deventer 23-11-1798 (r.k. trouwboek, scan 3, pdf; waarschijnlijk haar latere man)', 'https://www.vpnd.nl/bronnen/ov/deventer/deventer_trrk_17961802.pdf'],
     h1807: ['Huwelijk Gerritjen Lipmans, Deventer 1807 (lijst van verloren inschrijvingen uit het r.k. trouwboek, schemert door op scan 1, pdf)', 'https://www.vpnd.nl/bronnen/ov/deventer/deventer_trrk_18111817.pdf'],
     h1817: ['Huwelijk Koolman × Lipman, Deventer 28-2-1817 (waarschijnlijk deze persoon)', 'https://www.openarchieven.nl/hco:8A8A30F5-5675-420A-969C-8E72A52ECDD1'],
@@ -2920,6 +2934,7 @@ window.KWARTIERSTAAT = {
     g1822: ['Geboorte Willem Nijland, Deventer 12-5-1822', 'https://www.openarchieven.nl/hco:0E4ED38F-81BA-4A9C-B604-BD4B89B12559'],
     o1822v: ['Overlijden Gerrit Veldhuis, Olst 27-12-1822', 'https://www.openarchieven.nl/hco:D33C7155-8F6E-479B-9862-0FC2CC710DC9'],
     o1824: ['Overlijden Gardina Keijser, Wijhe 25-11-1824 (waarschijnlijk deze persoon)', 'https://www.openarchieven.nl/hco:3EFE9D39-EE92-4A1D-BBB6-0BB470B8DBBD'],
+    h1824n: ['Huwelijk Mannes Nijland × Willemsen, Hellendoorn 8-5-1824', 'https://www.openarchieven.nl/hco:C70B512C-1436-4494-8BE6-F9B7F4FA4585'],
     g1825: ['Geboorte Gerritjen Nijland, Deventer 4-12-1825', 'https://www.openarchieven.nl/hco:E3700703-772B-4EDB-9895-FA9693D58740'],
     h1828z: ['Huwelijk Struik × Zandkamp, Kampen 8-5-1828', 'https://www.openarchieven.nl/hco:9BE52F9F-3A2C-45F9-B5F0-DDB153536314'],
     o1833: ['Overlijden Gerritjen Lipman, Deventer 12-1-1833 (waarschijnlijk deze persoon)', 'https://www.openarchieven.nl/hco:5C9E8448-9298-4077-8F36-2F2C57FE70B0'],
@@ -2928,6 +2943,8 @@ window.KWARTIERSTAAT = {
     o1839: ['Overlijden Jenneken Zandkamp, Deventer 10-1-1839', 'https://www.openarchieven.nl/hco:B7531E8B-776F-443D-9E15-6759C935D2EC'],
     o1839l: ['Overlijden Hendrikus Lipman, Terwolde 7-7-1839', 'https://www.openarchieven.nl/gld:66ED31BE-EB3B-416D-9CF8-893B805DBAAE'],
     h1840n: ['Huwelijk Nijland × Krudde, Deventer 13-8-1840', 'https://www.openarchieven.nl/hco:1FE11AB2-C342-4360-86E6-8B25564249E4'],
+    h1840k: ['Huwelijk Derksen × Maria Nijland, Raalte 10-9-1840 (noemt haar Janna Klink)', 'https://www.openarchieven.nl/hco:9912EEE0-BC58-4365-BE3B-D9046B135963'],
+    o1854n: ['Overlijden Maria Nijland, Raalte 5-12-1854 (noemt haar Janna Klink)', 'https://www.openarchieven.nl/hco:7208C5FA-53F6-4EBE-81C3-6863636717F1'],
     g1841: ['Geboorte Jenneken Nijland, Deventer 12-12-1841', 'https://www.openarchieven.nl/hco:77C0D9F9-27DC-4530-ADD1-D40C4010D4A8'],
     h1847n: ['Huwelijk Rietman × Nijland, Deventer 23-9-1847', 'https://www.openarchieven.nl/hco:4928C427-0D49-4488-B3B7-A7E64C1CFF40'],
     h1856: ['Huwelijk Nijland × Harink, Deventer 24-4-1856', 'https://www.openarchieven.nl/hco:81D66CE0-00C2-4FE8-9C56-A2FAE70241ED'],

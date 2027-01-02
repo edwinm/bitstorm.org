@@ -1465,6 +1465,10 @@
 2 QUAY 3
 1 SOUR @S184@
 2 QUAY 3
+1 SOUR @S282@
+2 QUAY 2
+1 SOUR @S284@
+2 QUAY 3
 1 SOUR @S180@
 2 QUAY 3
 1 SOUR @S192@
@@ -1500,17 +1504,30 @@
 2 SURN Hendriks
 1 SEX F
 1 BIRT
-2 DATE 1763
-2 NOTE Volgens MyHeritage
+2 DATE ABT 1759
+2 NOTE Volgens haar leeftijd bij overlijden; MyHeritage geeft 1763
 1 DEAT Y
-2 DATE BET 28 MAR 1803 AND 14 JUN 1810
+2 DATE FEB 1810
+2 PLAC Luttenberg,Raalte,Ov,NL
+2 AGE 50
+2 NOTE Aangegeven op 28 februari 1810 als Janna Nijland in Luttenberg, met vijf ongehuwde kinderen. Waarschijnlijk is zij deze persoon: Martinus hertrouwde op 14 juni 1810 als haar weduwnaar.
 1 RESI
 2 DATE FROM 1784 TO 1803
 2 PLAC Luttenberg,Raalte,Ov,NL
 2 NOTE Erf Nijland
 1 FAMS @F16@
-1 NOTE Hertrouwde in Raalte op 16 april 1798 met Hermannus Antonii (kind: Cornelius, gedoopt 24 februari 1799) en op 23 december 1800 met Martinus Joannis (kind: Maria, gedoopt 28 maart 1803). Martinus hertrouwde op 14 juni 1810 als haar weduwnaar.
-1 NOTE De stamboom De Vries op MyHeritage noemt haar Klink. Die naam komt niet voor in de indexen op de rooms-katholieke kerkboeken van Raalte.
+1 NOTE Hertrouwde in Raalte op 16 april 1798 met Hermannus Antonii (kind: Cornelius, gedoopt 24 februari 1799) en op 23 december 1800 met Martinus Joannis (kind: Maria, gedoopt 28 maart 1803). Martinus hertrouwde op 14 juni 1810 als haar weduwnaar. Hij heet later Marten Jansen Nijland, naar het erf; volgens de volkstelling van 1811 is hij geboren in 1761 in Ramele.
+1 NOTE Ook Janna Klink. Zo heet zij in de huwelijksakte (Raalte 10 september 1840, met Willem Derksen of Rietman) en de overlijdensakte (Raalte 5 december 1854) van haar dochter Maria Nijland. De naam komt niet voor in de indexen op de rooms-katholieke kerkboeken van Raalte.
+1 SOUR @S283@
+2 QUAY 2
+1 SOUR @S284@
+2 QUAY 3
+1 SOUR @S285@
+2 QUAY 3
+1 SOUR @S286@
+2 QUAY 3
+1 SOUR @S287@
+2 QUAY 2
 1 SOUR @S183@
 2 QUAY 3
 1 SOUR @S180@
@@ -4508,6 +4525,9 @@
 2 PLAC Raalte
 1 DEAT Y
 1 FAMC @F16@
+1 NOTE Waarschijnlijk is hij de Mannes Nijland, boerwerker en weduwnaar van Janna Smit, die op 8 mei 1824 in Hellendoorn trouwde met Luberta Willemsen. De akte noemt dezelfde ouders. De leeftijd van 30 jaar klopt niet met zijn doop.
+1 SOUR @S284@
+2 QUAY 2
 1 SOUR @S500013@
 2 PAGE https://www.myheritage.nl/profile-OYYV6QDUSHIHKOVW7ODQMOVNOUTOC6A-30048407/hermannus-nijland
 2 QUAY 3
@@ -12083,9 +12103,13 @@ Aangiftedatum: 25-01-1862
 2 SURN Everardi
 1 SEX F
 1 DEAT Y
-2 DATE BET 22 JUN 1783 AND 6 JUN 1784
+2 DATE ABT JUL 1783
+2 PLAC Luttenberg,Raalte,Ov,NL
+2 NOTE Waarschijnlijk. Op 31 juli 1783 werd het begraafgeld betaald voor "Nijlands Vrau" in Luttenberg. In ieder geval overleden tussen 22 juni 1783 en 6 juni 1784.
 1 FAMS @F500106@
 1 NOTE Kwam waarschijnlijk van het erf Nijland in Luttenberg. Everardi is een vadersnaam: dochter van Evert. De index op het doopboek noemt haar in 1783 Wilhelmina.
+1 SOUR @S282@
+2 QUAY 2
 1 SOUR @S184@
 2 QUAY 3
 1 SOUR @S192@
@@ -15122,6 +15146,24 @@ Aangiftedatum: 25-01-1862
 0 @S281@ SOUR
 1 TITL Verkoop van een half huis aan de Blauwburgwal door de erven van Joris van Stamhorst, Amsterdam 3-1-1648
 1 PUBL https://www.openarchieven.nl/saa:78fdb94b-c2a6-4e92-a9a3-0854b70ad05f
+0 @S282@ SOUR
+1 TITL Begraafgeld "Nijlands Vrau", Luttenberg 31-7-1783 (Doode Geld, Raalte, deel 15, scan 2)
+1 PUBL https://www.vpnd.nl/bronnen/ov/raalte/raalte_480_kr_1756-1814_15.pdf
+0 @S283@ SOUR
+1 TITL Overlijden Janna Nijland, Luttenberg, aangegeven 28-2-1810 (overlijdensregister Raalte, scan 2)
+1 PUBL https://www.vpnd.nl/bronnen/ov/raalte/raalte_ovciv_181001-181011.pdf
+0 @S284@ SOUR
+1 TITL Huwelijk Mannes Nijland × Willemsen, Hellendoorn 8-5-1824
+1 PUBL https://www.openarchieven.nl/hco:C70B512C-1436-4494-8BE6-F9B7F4FA4585
+0 @S285@ SOUR
+1 TITL Huwelijk Derksen × Maria Nijland, Raalte 10-9-1840
+1 PUBL https://www.openarchieven.nl/hco:9912EEE0-BC58-4365-BE3B-D9046B135963
+0 @S286@ SOUR
+1 TITL Overlijden Maria Nijland, Raalte 5-12-1854
+1 PUBL https://www.openarchieven.nl/hco:7208C5FA-53F6-4EBE-81C3-6863636717F1
+0 @S287@ SOUR
+1 TITL Naamlijst der ingezetenen van de gemeente Raalte, augustus 1811, Luttenberg huis 17 (transcriptie)
+1 PUBL https://raalte-historie.nl/uploads/documenten/Raalte_1811/raalte1811.pdf
 0 @S500001@ SOUR
 1 _UPD 29 DEC 2026 02:55:38 GMT -0600 
 1 AUTH aukje de vries
