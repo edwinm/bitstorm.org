@@ -658,13 +658,39 @@
 1 CHR
 2 DATE 10 DEC 1794
 2 PLAC Raalte
-1 OCCU landbouwer; dagloner (1828)
-1 OCCU Bouwman
+1 OCCU landbouwer; dagloner (1822-1828), bouwman (1840) en karman (1841)
 1 BIRT
 2 DATE 10 DEC 1794
 2 PLAC Raalte,Ov,NL
+1 DEAT Y
+2 DATE 4 OCT 1865
+2 PLAC Deventer
+2 AGE 70
 1 FAMS @F8@
+1 FAMS @F500105@
 1 FAMC @F16@
+1 NOTE Ook Gerrit Nijland en Gerardus Lambers of Nijland. Zijn ouders woonden op het erf Nijland in Luttenberg, bij Raalte. Wilhelmina Henrici, waarschijnlijk een zus van zijn moeder, hield hem ten doop.
+1 NOTE Zijn overlijdensakte geeft Deventer als geboorteplaats. Dat is een vergissing: hij is in Raalte gedoopt en beide huwelijksakten noemen Raalte.
+1 SOUR @S180@
+2 QUAY 3
+1 SOUR @S202@
+2 QUAY 3
+1 SOUR @S205@
+2 QUAY 3
+1 SOUR @S210@
+2 QUAY 3
+1 SOUR @S212@
+2 QUAY 3
+1 SOUR @S213@
+2 QUAY 3
+1 SOUR @S214@
+2 QUAY 3
+1 SOUR @S215@
+2 QUAY 3
+1 SOUR @S216@
+2 QUAY 3
+1 SOUR @S217@
+2 QUAY 3
 1 SOUR @S8@
 2 QUAY 0
 1 SOUR @S1@
@@ -714,6 +740,19 @@
 2 PLAC Olst,Ov,NL
 1 FAMS @F8@
 1 FAMC @F17@
+1 NOTE Gedoopt in de rooms-katholieke statie Boskamp bij Olst. Haar ouders woonden op het erf Santkamp in Welsum; daar komt haar achternaam vandaan. Haar overlijdensakte noemt haar Jenneken Zandkamp, 48 jaar, geboren in Twello.
+1 SOUR @S181@
+2 QUAY 3
+1 SOUR @S202@
+2 QUAY 3
+1 SOUR @S205@
+2 QUAY 3
+1 SOUR @S210@
+2 QUAY 3
+1 SOUR @S214@
+2 QUAY 3
+1 SOUR @S215@
+2 QUAY 3
 1 SOUR @S8@
 2 QUAY 0
 1 SOUR @S500001@
@@ -773,7 +812,7 @@
 3 TEXT Toegevoegd door een Smart Match te bevestigen
 2 EVEN Smart Matching
 3 ROLE 1126692
-1 NOTE In de huwelijksakte van 1823: Gerrit Gerritsen Keijzer, 36 jaar, geboren in Raalte.
+1 NOTE In de huwelijksakte van 1823: Gerrit Gerritsen Keijzer, 36 jaar, geboren in Raalte. De naam Keijzer komt van het erf Keijser, waar zijn vader voor zijn huwelijk woonde.
 1 RIN MH:I18
 1 _UID 6B33723DD4C3E3FB602FFE3172891A00
 1 SOUR @S27@
@@ -786,6 +825,9 @@
 1 SEX F
 1 BIRT
 2 DATE 13 JUL 1799
+2 PLAC Olst,Ov,NL
+1 CHR
+2 DATE 14 JUL 1799
 2 PLAC Olst,Ov,NL
 1 DEAT Y
 2 DATE 1 FEB 1872
@@ -807,6 +849,11 @@
 2 EVEN Smart Matching
 3 ROLE 1126693
 1 NOTE In de huwelijksakte van 1823: Gergjen Veldhuis, 23 jaar, geboren in Olst.
+1 NOTE Had waarschijnlijk al een kind voordat zij trouwde: Gerrit Veldhuis, overleden in Olst op 27 december 1822, zes maanden oud. De akte noemt alleen zijn moeder, Gerrigje Veldhuis.
+1 SOUR @S197@
+2 QUAY 2
+1 SOUR @S203@
+2 QUAY 2
 1 RIN MH:I19
 1 _UID 6B33723DD4C523FB702FFE3172891A00
 1 SOUR @S27@
@@ -1401,7 +1448,30 @@
 1 SEX M
 1 BIRT
 2 DATE 1761
+2 NOTE Volgens MyHeritage
+1 DEAT Y
+2 DATE BET 10 DEC 1794 AND 16 APR 1798
+1 RESI
+2 DATE FROM 1784 TO 1794
+2 PLAC Luttenberg,Raalte,Ov,NL
+2 NOTE Erf Nijland
+1 FAMS @F500106@
 1 FAMS @F16@
+1 NOTE De familienaam Nijland begint bij hem. Waarschijnlijk komt die van het erf van zijn eerste vrouw, Hermina Everardi "aan 't Nijlandt". Lamberts is een vadersnaam: zoon van Lambert.
+1 SOUR @S183@
+2 QUAY 3
+1 SOUR @S184@
+2 QUAY 3
+1 SOUR @S180@
+2 QUAY 3
+1 SOUR @S192@
+2 QUAY 2
+1 SOUR @S194@
+2 QUAY 2
+1 SOUR @S212@
+2 QUAY 3
+1 SOUR @S217@
+2 QUAY 3
 1 SOUR @S8@
 2 QUAY 0
 1 SOUR @S500012@
@@ -1428,7 +1498,30 @@
 1 SEX F
 1 BIRT
 2 DATE 1763
+2 NOTE Volgens MyHeritage
+1 DEAT Y
+2 DATE BET 28 MAR 1803 AND 14 JUN 1810
+1 RESI
+2 DATE FROM 1784 TO 1803
+2 PLAC Luttenberg,Raalte,Ov,NL
+2 NOTE Erf Nijland
 1 FAMS @F16@
+1 NOTE Hertrouwde in Raalte op 16 april 1798 met Hermannus Antonii (kind: Cornelius, gedoopt 24 februari 1799) en op 23 december 1800 met Martinus Joannis (kind: Maria, gedoopt 28 maart 1803). Martinus hertrouwde op 14 juni 1810 als haar weduwnaar.
+1 NOTE De stamboom De Vries op MyHeritage noemt haar Klink. Die naam komt niet voor in de indexen op de rooms-katholieke kerkboeken van Raalte.
+1 SOUR @S183@
+2 QUAY 3
+1 SOUR @S180@
+2 QUAY 3
+1 SOUR @S192@
+2 QUAY 2
+1 SOUR @S193@
+2 QUAY 2
+1 SOUR @S194@
+2 QUAY 2
+1 SOUR @S212@
+2 QUAY 3
+1 SOUR @S217@
+2 QUAY 3
 1 SOUR @S8@
 2 QUAY 0
 1 SOUR @S500012@
@@ -1452,18 +1545,73 @@
 2 GIVN Jan
 2 SURN Jansen of Santkamp
 1 SEX M
+1 RESI
+2 DATE 1790
+2 PLAC Welsum,Olst,Ov,NL
+2 NOTE Erf Santkamp
 1 FAMS @F17@
+1 NOTE Noemde zich naar het erf Santkamp in Welsum. Jansen is een vadersnaam: zoon van Jan.
+1 NOTE Waarschijnlijk overleed hij voor november 1807. Toen was zijn vrouw hertrouwd.
+1 SOUR @S182@
+2 QUAY 3
+1 SOUR @S219@
+2 QUAY 1
+1 SOUR @S181@
+2 QUAY 3
+1 SOUR @S199@
+2 QUAY 3
+1 SOUR @S206@
+2 QUAY 3
+1 SOUR @S210@
+2 QUAY 3
 1 SOUR @S8@
 2 QUAY 0
 1 RIN MH:I33
 1 _UID 6B33723DD4EA53FC702FFE3172891A00
 0 @I34@ INDI
-1 NAME Gerrigen /Jansen/
-2 GIVN Gerrigen
-2 SURN Jansen
+1 NAME Gerritje /Jansen of Lipman/
+2 GIVN Gerritje
+2 SURN Jansen of Lipman
 1 SEX F
-1 OCCU werkvrouw
+1 CHR
+2 DATE 22 MAR 1762
+2 PLAC Colmschate,Deventer,Ov,NL
+2 NOTE Waarschijnlijk; zie de aantekening
+1 DEAT Y
+2 DATE 12 JAN 1833
+2 PLAC Deventer
+2 AGE 70
+2 NOTE Waarschijnlijk; zie de aantekening
+1 OCCU werkvrouw (1820), naaister (1828)
 1 FAMS @F17@
+1 FAMC @F500102@
+1 NOTE Het trouwboek van 1789 noemt haar Gerritjen Jansen van de Groote Lippe, een erf in Averlo bij Deventer. In 1790 en 1820 heet zij Gerrigen Jansen, in 1828 Gerredina Lipman en in 1839 Gerritje Lipman.
+1 NOTE Waarschijnlijk de Gerarda Lipman die op 22 maart 1762 in Colmschate is gedoopt als dochter van Jan Lipman en Jenneke Veldkamp. Haar vader heette Jan, zoals de vadersnaam Jansen zegt, en een andere Gerritje Lipman is in de akten niet gevonden.
+1 NOTE Dan hertrouwde zij in 1807 in Deventer, tussen mei en november, waarschijnlijk met Jurrien Gernard (overleden in Deventer op 9 maart 1816). Van die inschrijving is alleen een lijst met namen over; de naam van de man is maar voor een deel te lezen.
+1 NOTE Op 28 februari 1817 trouwde zij in Deventer met de schoenmaker Eimert Koolman, op 1 maart in de kerk. Het trouwboek noemt haar weduwe van Georgius Gardener en uit Colmschate. Geen akte noemt haar ook weduwe van Jan Santkamp.
+1 NOTE Jurrien Gernard is waarschijnlijk de Jurrien Gertenar uit Gorinchem die op 23 november 1798 in Deventer trouwde met Maria Derks Biesterbos.
+1 SOUR @S182@
+2 QUAY 3
+1 SOUR @S181@
+2 QUAY 3
+1 SOUR @S218@
+2 QUAY 1
+1 SOUR @S219@
+2 QUAY 1
+1 SOUR @S220@
+2 QUAY 2
+1 SOUR @S199@
+2 QUAY 3
+1 SOUR @S206@
+2 QUAY 3
+1 SOUR @S210@
+2 QUAY 3
+1 SOUR @S188@
+2 QUAY 2
+1 SOUR @S200@
+2 QUAY 2
+1 SOUR @S207@
+2 QUAY 2
 1 SOUR @S8@
 2 QUAY 0
 1 RIN MH:I34
@@ -1888,8 +2036,12 @@
 1 BIRT
 2 DATE 4 JAN 1794
 2 PLAC Voorst
+1 OCCU dienstbode
+2 DATE 1828
 1 FAMS @F500033@
 1 FAMC @F17@
+1 SOUR @S206@
+2 QUAY 3
 1 SOUR @S500001@
 2 PAGE Johanna Struik (geboren Zandkamp)
 2 QUAY 3
@@ -1916,9 +2068,12 @@
 2 DATE 25 MAY 1796
 2 PLAC Duistervoorde
 1 DEAT Y
-2 DATE 25 AUG 1815
+2 DATE 25 MAY 1815
 2 PLAC Deventer
+2 AGE 18
 1 FAMC @F17@
+1 SOUR @S199@
+2 QUAY 3
 1 SOUR @S500001@
 2 PAGE Gardiena Santkamp
 2 QUAY 3
@@ -7550,6 +7705,11 @@ Aangiftedatum: 25-01-1862
 1 OCCU Bouwman
 1 DEAT Y
 1 FAMC @F8@
+1 NOTE Trouwde op 24 april 1856 in Deventer met Johanna Harink, 34 jaar, geboren in Dalfsen.
+1 SOUR @S202@
+2 QUAY 3
+1 SOUR @S215@
+2 QUAY 3
 1 SOUR @S500014@
 2 PAGE https://www.myheritage.nl/profile-OYYV7ARYUIMJWCE3GJ3YX4PYLZ75I5Q-1512170/willem-nijland
 2 QUAY 3
@@ -8554,11 +8714,35 @@ Aangiftedatum: 25-01-1862
 2 SURN Veldhuis
 1 SEX M
 1 BIRT
-2 DATE ABT 1761
+2 DATE ABT FEB 1762
 2 PLAC Olst,Ov,NL
+2 NOTE Waarschijnlijk; zie de aantekening
+1 CHR
+2 DATE 7 FEB 1762
+2 PLAC Olst,Ov,NL
+2 NOTE Waarschijnlijk; zie de aantekening
 1 DEAT Y
 2 DATE 7 FEB 1837
 2 PLAC Olst,Ov,NL
+1 RESI
+2 DATE 1790
+2 PLAC Hengforden,Olst,Ov,NL
+1 RESI
+2 DATE FROM 1792 TO 1802
+2 PLAC Olst,Ov,NL
+2 NOTE Erf Veldhuis
+1 FAMC @F500104@
+1 NOTE Waarschijnlijk de Tonis die op 7 februari 1762 in Olst is gedoopt als zoon van Lammert Tonis en Jennigjen Jansen. Het overlijdensregister van Olst noemt in 1806 Jennigjen Jansen als moeder van Teunis Veldhuis, en de doopdatum past precies bij de 75 jaar in zijn overlijdensakte.
+1 SOUR @S186@
+2 QUAY 3
+1 SOUR @S187@
+2 QUAY 2
+1 SOUR @S190@
+2 QUAY 2
+1 SOUR @S196@
+2 QUAY 2
+1 SOUR @S197@
+2 QUAY 2
 1 OCCU bouwman
 2 DATE 1823
 2 NOTE Vermeld in de huwelijksakte van zijn dochter, Wijhe 8-1-1823
@@ -8588,6 +8772,12 @@ Aangiftedatum: 25-01-1862
 2 PLAC Olst
 2 NOTE Vermeld in haar overlijdensakte, Olst 5-3-1837
 1 FAMS @F500046@
+1 SOUR @S186@
+2 QUAY 3
+1 SOUR @S196@
+2 QUAY 2
+1 SOUR @S197@
+2 QUAY 2
 1 RIN MH:I500260
 1 _UID 6B34C525971989C694C0BF6E854B323F
 1 SOUR @S61@
@@ -8599,10 +8789,19 @@ Aangiftedatum: 25-01-1862
 2 SURN Veldhuis
 1 SEX F
 1 BIRT
-2 DATE ABT 1791
+2 DATE ABT MAR 1791
+2 PLAC Olst,Ov,NL
+1 CHR
+2 DATE 27 MAR 1791
 2 PLAC Olst,Ov,NL
 1 DEAT Y
+2 DATE 18 DEC 1869
+2 PLAC Olst,Ov,NL
+2 AGE 78
 1 FAMC @F500046@
+1 NOTE Trouwde op 30 september 1813 in Olst met Herbert Jan Sondorp, kuiper: https://www.openarchieven.nl/hco:20B559C9-9A68-4F1E-80F5-37511933AC6D
+1 SOUR @S196@
+2 QUAY 2
 1 RIN MH:I500261
 1 _UID 6B34C541171F8E49722822D67D85B716
 0 @I500262@ INDI
@@ -8612,10 +8811,16 @@ Aangiftedatum: 25-01-1862
 2 SURN Veldhuis
 1 SEX F
 1 BIRT
-2 DATE ABT DEC 1792
+2 DATE 12 DEC 1792
+2 PLAC Olst,Ov,NL
+1 CHR
+2 DATE 16 DEC 1792
 2 PLAC Olst,Ov,NL
 1 DEAT Y
 1 FAMC @F500046@
+1 NOTE Trouwde op 10 november 1818 in Deventer met Willem Jan Bakker, smid: https://www.openarchieven.nl/hco:616A281B-4A80-4F73-95CA-383B8389BF14
+1 SOUR @S197@
+2 QUAY 2
 1 RIN MH:I500262
 1 _UID 6B34C54859168C050B055165B27FAF05
 0 @I500263@ INDI
@@ -8627,8 +8832,14 @@ Aangiftedatum: 25-01-1862
 1 BIRT
 2 DATE 25 OCT 1794
 2 PLAC Olst,Ov,NL
+1 CHR
+2 DATE 26 OCT 1794
+2 PLAC Olst,Ov,NL
 1 DEAT Y
 1 FAMC @F500046@
+1 NOTE Daghuurder. Trouwde op 4 mei 1827 in Olst met Jenneken Groote Haar: https://www.openarchieven.nl/hco:A4040CEE-9C4C-44D9-A8F0-85413E67A0EA
+1 SOUR @S197@
+2 QUAY 2
 1 RIN MH:I500263
 1 _UID 6B34C54FCEEC5CA8F06C4B742AA0E9A1
 0 @I500264@ INDI
@@ -8640,10 +8851,16 @@ Aangiftedatum: 25-01-1862
 1 BIRT
 2 DATE 19 FEB 1797
 2 PLAC Olst,Ov,NL
+1 CHR
+2 DATE 26 FEB 1797
+2 PLAC Olst,Ov,NL
 1 DEAT Y
 2 DATE 24 JAN 1867
 2 PLAC Deventer
 1 FAMC @F500046@
+1 NOTE Dienstmeid. Trouwde op 30 april 1829 in Deventer met Hendrikus Albartus Smeenk, kuiper: https://www.openarchieven.nl/hco:6653B38B-3AA5-46E8-AAEC-E49D03BB9B2F
+1 SOUR @S197@
+2 QUAY 2
 1 RIN MH:I500264
 1 _UID 6B34C5583EEB0D9C4516845B86095536
 0 @I500265@ INDI
@@ -8653,7 +8870,23 @@ Aangiftedatum: 25-01-1862
 2 SURN Runneboom
 1 SEX M
 1 DEAT Y
+1 RESI
+2 DATE FROM 1779 TO 1792
+2 PLAC Tongeren,Wijhe,Ov,NL
+2 NOTE Erf Runneboom
 1 FAMS @F500047@
+1 NOTE Het trouwboek van 1776 noemt hem Gerardus Gerardi op de Keijser. Later noemde hij zich naar het erf Runneboom. In 1823 heet hij Gerrit Gerritsen.
+1 NOTE Mogelijk de bouwman Gerrit Keijzer die op 15 oktober 1819 in Wijhe overleed, 68 jaar oud. Die akte noemt geen vrouw of ouders.
+1 SOUR @S185@
+2 QUAY 3
+1 SOUR @S192@
+2 QUAY 2
+1 SOUR @S193@
+2 QUAY 2
+1 SOUR @S204@
+2 QUAY 2
+1 SOUR @S201@
+2 QUAY 1
 1 RIN MH:I500265
 1 _UID 6B34C566163DE952E342303DBB08E657
 1 SOUR @S60@
@@ -8667,8 +8900,25 @@ Aangiftedatum: 25-01-1862
 2 SURN Schoots
 1 SEX F
 1 DEAT Y
+2 DATE 25 NOV 1824
+2 PLAC Wijhe,Ov,NL
+2 NOTE Waarschijnlijk; zie de aantekening
 1 OCCU boerin (1823)
 1 FAMS @F500047@
+1 FAMC @F500103@
+1 NOTE Kwam van het erf Schotmanshuis of de Schoot in de Assendorperhoek bij Raalte. Daar komt de naam Schoots vandaan. Het trouwboek van 1776 noemt haar Gerarda Gerardi.
+1 NOTE Waarschijnlijk de Gardina Keijser, vrouw van Gerrit Runneboom, die op 25 november 1824 in Wijhe overleed. De 82 jaar in die akte is waarschijnlijk te hoog.
+1 NOTE Andere kinderen, gedoopt in Raalte: Gerardina (8 maart 1777), Joanna (17 maart 1779), Joanna (12 december 1780), Bernardus (11 december 1782), Joannes (3 juni 1785), Henrica (17 juni 1789), Henricus (9 juli 1790), Henricus (14 augustus 1792) en mogelijk Gerardus Joannes (27 oktober 1796).
+1 SOUR @S185@
+2 QUAY 3
+1 SOUR @S191@
+2 QUAY 2
+1 SOUR @S192@
+2 QUAY 2
+1 SOUR @S193@
+2 QUAY 2
+1 SOUR @S204@
+2 QUAY 2
 1 SOUR @S61@
 2 QUAY 0
 1 NOTE In de huwelijksakte van haar zoon uit 1823: Gerridina Gerrits aan de Runneboom.
@@ -11587,6 +11837,234 @@ Aangiftedatum: 25-01-1862
 2 QUAY 1
 1 NOTE De doopboeken noemen haar Wijntje Jans. De familienaam Groen staat in het trouwboek, bij het tweede huwelijk van haar man in 1752.
 1 RIN MH:I500441
+0 @I500442@ INDI
+1 NAME Jan /Lipman/
+2 GIVN Jan
+2 SURN Lipman
+1 SEX M
+1 DEAT Y
+1 RESI
+2 DATE FROM 1760 TO 1762
+2 PLAC Averlo,Deventer,Ov,NL
+1 FAMS @F500102@
+1 NOTE Waarschijnlijk de vader van Gerritje Jansen of Lipman. Zij kwam in 1789 van de Groote Lippe in Averlo, heette Jansen naar haar vader en werd later Lipman genoemd.
+1 NOTE Andere kinderen: Maria (ca. 1767, overleden in Deventer op 13 december 1833, vrouw van Jacob Bartijn), Hendrikus (ca. 1771, daghuurder, overleden in Terwolde op 7 juli 1839, man van Theodora Derks) en Antonie (ca. 1778, winkelier, overleden in Deventer op 11 februari 1837, man van Johanna Oostewegel).
+1 NOTE In 1748 woonde in Averlo een Swier Lipman, met zijn vrouw en zeven kinderen. Misschien was Jan een van hen. Dat is niet bewezen.
+1 SOUR @S189@
+2 QUAY 3
+1 SOUR @S188@
+2 QUAY 3
+1 SOUR @S200@
+2 QUAY 3
+1 SOUR @S207@
+2 QUAY 3
+1 SOUR @S208@
+2 QUAY 3
+1 SOUR @S209@
+2 QUAY 3
+1 SOUR @S211@
+2 QUAY 3
+1 SOUR @S198@
+2 QUAY 1
+1 RIN MH:I500442
+0 @I500443@ INDI
+1 NAME Jenneke /Veldkamp/
+2 GIVN Jenneke
+2 SURN Veldkamp
+1 SEX F
+1 DEAT Y
+1 FAMS @F500102@
+1 NOTE Waarschijnlijk de moeder van Gerritje Jansen of Lipman; zie de aantekening bij Jan Lipman. Kwam volgens het trouwboek uit Heeten, bij Raalte.
+1 NOTE Het doopboek van 1762 noemt haar Joanna Lipman, naar haar man. De index op een ander exemplaar noemt haar Jenneke Jans.
+1 SOUR @S189@
+2 QUAY 3
+1 SOUR @S188@
+2 QUAY 3
+1 SOUR @S195@
+2 QUAY 2
+1 SOUR @S200@
+2 QUAY 3
+1 SOUR @S207@
+2 QUAY 3
+1 SOUR @S208@
+2 QUAY 3
+1 SOUR @S209@
+2 QUAY 3
+1 SOUR @S211@
+2 QUAY 3
+1 RIN MH:I500443
+0 @I500444@ INDI
+1 NAME Gerrit /Hermsen/
+2 GIVN Gerrit
+2 SURN Hermsen
+1 SEX M
+1 DEAT Y
+1 RESI
+2 DATE FROM 1756 TO 1771
+2 PLAC Assendorperhoek,Raalte,Ov,NL
+2 NOTE Erf Schotmanshuis, ook de Schoot genoemd
+1 FAMS @F500103@
+1 NOTE In het doopboek Gerardus Herms en Gerardus Hermani. Hermsen is een vadersnaam: zoon van Herman.
+1 NOTE Dat hij de vader van Gerritdina is, blijkt uit de kerkboeken van Raalte. Gerritdina trouwde in 1776 vanaf dit erf, met haar zus Antonia als getuige. Gerarda, de zus van het kind, was bij drie van zijn jongste kinderen doopgetuige.
+1 NOTE Andere kinderen, gedoopt in Raalte: Joannes (29 augustus 1756), Antonius (14 september 1759), Antonia (17 december 1760), Joannes (31 januari 1764), Joannes (1 juni 1765), Joanna (3 augustus 1767) en Joanna (4 mei 1771).
+1 SOUR @S191@
+2 QUAY 2
+1 SOUR @S185@
+2 QUAY 2
+1 RIN MH:I500444
+0 @I500445@ INDI
+1 NAME Derkje /Berends/
+2 GIVN Derkje
+2 SURN Berends
+1 SEX F
+1 DEAT Y
+2 DATE AFT 9 JUL 1790
+1 RESI
+2 DATE FROM 1756 TO 1771
+2 PLAC Assendorperhoek,Raalte,Ov,NL
+2 NOTE Erf Schotmanshuis, ook de Schoot genoemd
+1 FAMS @F500103@
+1 NOTE In het doopboek Derkje Beerends (1756), Diderica Bernardi en Theodora Bernardi. Dat zijn Latijnse vormen van Derkje. In 1787 heet zij Theodora Gerardi, naar haar man.
+1 NOTE Hield van 1779 tot 1790 zeven kinderen van haar dochter Gerritdina ten doop. In 1780, 1787 en 1789 staat erbij dat zij de moeder van de moeder is.
+1 SOUR @S191@
+2 QUAY 2
+1 SOUR @S192@
+2 QUAY 2
+1 SOUR @S60@
+2 QUAY 3
+1 RIN MH:I500445
+0 @I500446@ INDI
+1 NAME Lammert /Teunissen/
+2 GIVN Lammert
+2 SURN Teunissen
+1 SEX M
+1 DEAT Y
+1 FAMS @F500104@
+1 NOTE Waarschijnlijk de vader van Teunis Veldhuis; de uitleg staat bij Teunis. Het doopboek noemt hem Lammert Tonis. Dat is een vadersnaam: zoon van Teunis.
+1 NOTE Andere kinderen, gedoopt in Olst: Jan (27 november 1763), Willem (23 februari 1766) en Hendrik (10 juli 1768).
+1 SOUR @S187@
+2 QUAY 2
+1 SOUR @S196@
+2 QUAY 2
+1 RIN MH:I500446
+0 @I500447@ INDI
+1 NAME Jennigje /Jansen/
+2 GIVN Jennigje
+2 SURN Jansen
+1 SEX F
+1 BIRT
+2 DATE ABT 1730
+2 NOTE Volgens haar leeftijd bij overlijden
+1 DEAT Y
+2 DATE ABT JAN 1806
+2 PLAC Olst,Ov,NL
+2 NOTE Aangegeven op 13 januari 1806; ongeveer 75 jaar
+1 FAMS @F500104@
+1 NOTE Het overlijdensregister noemt haar de moeder van Teunis Veldhuis. Zij liet twee kinderen na, allebei uit hetzelfde huwelijk.
+1 SOUR @S190@
+2 QUAY 2
+1 SOUR @S187@
+2 QUAY 2
+1 SOUR @S196@
+2 QUAY 2
+1 RIN MH:I500447
+0 @I500448@ INDI
+1 NAME Gerritjen /Nijland/
+2 GIVN Gerritjen
+2 SURN Nijland
+1 SEX F
+1 BIRT
+2 DATE 4 DEC 1825
+2 PLAC Deventer
+1 DEAT Y
+1 FAMC @F8@
+1 NOTE Trouwde op 23 september 1847 in Deventer met Gerrit Jan Rietman, landbouwer, 30 jaar, geboren in Zwollerkerspel.
+1 SOUR @S205@
+2 QUAY 3
+1 SOUR @S214@
+2 QUAY 3
+1 RIN MH:I500448
+0 @I500449@ INDI
+1 NAME Aaltje /Krudde/
+2 GIVN Aaltje
+2 SURN Krudde
+1 SEX F
+1 BIRT
+2 DATE ABT 1804
+2 PLAC Diepenveen,Ov,NL
+1 DEAT Y
+1 OCCU dienstbode
+2 DATE 1840
+1 FAMS @F500105@
+1 NOTE Dochter van Bertus en Janna Krudde.
+1 SOUR @S212@
+2 QUAY 3
+1 SOUR @S213@
+2 QUAY 3
+1 SOUR @S217@
+2 QUAY 3
+1 RIN MH:I500449
+0 @I500450@ INDI
+1 NAME Jenneken /Nijland/
+2 GIVN Jenneken
+2 SURN Nijland
+1 SEX F
+1 BIRT
+2 DATE 12 DEC 1841
+2 PLAC Deventer
+1 DEAT Y
+1 FAMC @F500105@
+1 NOTE Trouwde op 5 februari 1863 in Deventer met Frans Eduward Scheer, bouwman, 28 jaar, geboren in Deventer.
+1 SOUR @S213@
+2 QUAY 3
+1 SOUR @S216@
+2 QUAY 3
+1 RIN MH:I500450
+0 @I500451@ INDI
+1 NAME Hendrika /Veldhuis/
+2 GIVN Hendrika
+2 SURN Veldhuis
+1 SEX F
+1 BIRT
+2 DATE 27 JAN 1802
+2 PLAC Olst,Ov,NL
+1 CHR
+2 DATE 31 JAN 1802
+2 PLAC Olst,Ov,NL
+1 DEAT Y
+1 FAMC @F500046@
+1 SOUR @S197@
+2 QUAY 2
+1 RIN MH:I500451
+0 @I500452@ INDI
+1 NAME Hermina /Everardi/
+2 GIVN Hermina
+2 SURN Everardi
+1 SEX F
+1 DEAT Y
+2 DATE BET 22 JUN 1783 AND 6 JUN 1784
+1 FAMS @F500106@
+1 NOTE Kwam waarschijnlijk van het erf Nijland in Luttenberg. Everardi is een vadersnaam: dochter van Evert. De index op het doopboek noemt haar in 1783 Wilhelmina.
+1 SOUR @S184@
+2 QUAY 3
+1 SOUR @S192@
+2 QUAY 2
+1 SOUR @S183@
+2 QUAY 3
+1 RIN MH:I500452
+0 @I500453@ INDI
+1 NAME Lambertus /Nijland/
+2 GIVN Lambertus
+2 SURN Nijland
+1 SEX M
+1 CHR
+2 DATE 22 JUN 1783
+2 PLAC Raalte,Ov,NL
+1 DEAT Y
+1 FAMC @F500106@
+1 SOUR @S192@
+2 QUAY 2
+1 RIN MH:I500453
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -11713,6 +12191,7 @@ Aangiftedatum: 25-01-1862
 1 HUSB @I16@
 1 WIFE @I17@
 1 CHIL @I500205@
+1 CHIL @I500448@
 1 CHIL @I8@
 1 RIN MH:F8
 1 _UID 6B33723DD51B63FE202FFE3172891A00
@@ -11828,6 +12307,8 @@ Aangiftedatum: 25-01-1862
 1 MARR
 2 DATE 6 JUN 1784
 2 PLAC Raalte
+2 SOUR @S183@
+3 QUAY 3
 0 @F17@ FAM
 1 HUSB @I33@
 1 WIFE @I34@
@@ -11836,6 +12317,11 @@ Aangiftedatum: 25-01-1862
 1 CHIL @I500002@
 1 RIN MH:F17
 1 _UID 6B33723DD52763FEB02FFE3172891A00
+1 MARR
+2 DATE 18 OCT 1789
+2 PLAC Colmschate,Deventer,Ov,NL
+2 SOUR @S182@
+3 QUAY 3
 0 @F18@ FAM
 1 HUSB @I35@
 1 WIFE @I36@
@@ -12470,8 +12956,15 @@ Aangiftedatum: 25-01-1862
 1 CHIL @I500263@
 1 CHIL @I500264@
 1 CHIL @I19@
+1 CHIL @I500451@
 1 RIN MH:F500046
 1 _UID 6B34C5183EA73432FD9247CA35DC19FB
+1 MARR
+2 DATE 8 APR 1790
+2 PLAC Olst,Ov,NL
+2 NOTE Datum van de inschrijving
+2 SOUR @S186@
+3 QUAY 3
 0 @F500047@ FAM
 1 _UPD 30 DEC 2026 02:48:52 GMT -0600
 1 HUSB @I500265@
@@ -12479,6 +12972,11 @@ Aangiftedatum: 25-01-1862
 1 CHIL @I18@
 1 RIN MH:F500047
 1 _UID 6B34C566265E8953E342303DBB08E657
+1 MARR
+2 DATE 12 MAY 1776
+2 PLAC Raalte,Ov,NL
+2 SOUR @S185@
+3 QUAY 3
 0 @F500048@ FAM
 1 _UPD 30 DEC 2026 02:49:47 GMT -0600
 1 HUSB @I500267@
@@ -13057,6 +13555,50 @@ Aangiftedatum: 25-01-1862
 2 DATE ABT MAR 1722
 2 PLAC Oud-Loosdrecht
 2 NOTE Waarschijnlijk. De inschrijving is bijna niet te lezen.
+0 @F500102@ FAM
+1 HUSB @I500442@
+1 WIFE @I500443@
+1 CHIL @I34@
+1 RIN MH:F500102
+1 MARR
+2 DATE 10 AUG 1760
+2 PLAC Colmschate,Deventer,Ov,NL
+2 SOUR @S189@
+3 QUAY 3
+0 @F500103@ FAM
+1 HUSB @I500444@
+1 WIFE @I500445@
+1 CHIL @I500266@
+1 SOUR @S191@
+2 QUAY 2
+1 RIN MH:F500103
+0 @F500104@ FAM
+1 HUSB @I500446@
+1 WIFE @I500447@
+1 CHIL @I500259@
+1 SOUR @S187@
+2 QUAY 2
+1 RIN MH:F500104
+0 @F500105@ FAM
+1 HUSB @I16@
+1 WIFE @I500449@
+1 CHIL @I500450@
+1 RIN MH:F500105
+1 MARR
+2 DATE 13 AUG 1840
+2 PLAC Deventer
+2 SOUR @S212@
+3 QUAY 3
+0 @F500106@ FAM
+1 HUSB @I31@
+1 WIFE @I500452@
+1 CHIL @I500453@
+1 RIN MH:F500106
+1 MARR
+2 DATE 6 SEP 1782
+2 PLAC Raalte,Ov,NL
+2 SOUR @S184@
+3 QUAY 3
 0 @S1@ SOUR
 1 TITL Geboorte Jan Nijland, Deventer 17-6-1828
 1 PUBL https://www.openarchieven.nl/hco:EFE0366D-189E-4E39-9B9B-C50155C3B199
@@ -13619,6 +14161,129 @@ Aangiftedatum: 25-01-1862
 0 @S179@ SOUR
 1 TITL Trouwboek Oud-Loosdrecht 1710-1730
 1 PUBL https://vpnd.nl/bronnen/nh/oudloosdrecht/oudloosdrecht_tr_1710-1730.pdf
+0 @S180@ SOUR
+1 TITL Doop Gerardus Nijland, Raalte 10-12-1794 (r.k. doopboek, scan 3)
+1 PUBL https://www.vpnd.nl/bronnen/ov/raalte/raalte_dooprk_179408-179509.pdf
+0 @S181@ SOUR
+1 TITL Doop Joanna Santkamp, Boskamp (Olst) 6-10-1790 (r.k. doopboek, scan 4)
+1 PUBL https://www.vpnd.nl/bronnen/ov/olst/olst_dooprk_17881794.pdf
+0 @S182@ SOUR
+1 TITL Huwelijk Jansen Santkamp × Jansen van de Groote Lippe, Colmschate 18-10-1789 (r.k. trouwboek, scan 3)
+1 PUBL https://www.vpnd.nl/bronnen/ov/colmschate/colmschate_trrk_17841804.pdf
+0 @S183@ SOUR
+1 TITL Huwelijk Lamberti × Henrici, Raalte 6-6-1784 (r.k. trouwboek, scan 6)
+1 PUBL https://www.vpnd.nl/bronnen/ov/raalte/raalte_trrk_1780-1785.pdf
+0 @S184@ SOUR
+1 TITL Huwelijk Lamberti × Everardi, Raalte 6-9-1782 (r.k. trouwboek, scan 4)
+1 PUBL https://www.vpnd.nl/bronnen/ov/raalte/raalte_trrk_1780-1785.pdf
+0 @S185@ SOUR
+1 TITL Huwelijk Keijser × Scholtmanshuis, Raalte 12-5-1776 (r.k. trouwboek, scan 1; index: 12-3-1776)
+1 PUBL https://www.vpnd.nl/bronnen/ov/raalte/raalte_trrk_1776-1780.pdf
+0 @S186@ SOUR
+1 TITL Huwelijk Velthuis × van der Haar, Olst, ingeschreven 8-4-1790 (trouwboek, scan 5)
+1 PUBL https://www.vpnd.nl/bronnen/ov/olst/olst_tr_17881791.pdf
+0 @S187@ SOUR
+1 TITL Doop Tonis, zoon van Lammert Tonis, Olst 7-2-1762 (doopboek, scan 5)
+1 PUBL https://www.vpnd.nl/bronnen/ov/olst/olst_doop_17571767.pdf
+0 @S188@ SOUR
+1 TITL Doop Gerarda Lipman, Colmschate 22-3-1762 (r.k. doopboek, scan 3)
+1 PUBL https://www.vpnd.nl/bronnen/ov/colmschate/colmschate_dooprkc_1762-1771.pdf
+0 @S189@ SOUR
+1 TITL Huwelijk Lipman × Veltkamp, Colmschate 10-8-1760 (r.k. trouwboek, scan 7)
+1 PUBL https://www.vpnd.nl/bronnen/ov/colmschate/colmschate_trrk_17431762.pdf
+0 @S190@ SOUR
+1 TITL Overlijden Jennigjen Jansen, Olst, aangegeven 13-1-1806 (transcriptie van Jan Hekhuis)
+1 PUBL https://www.vpnd.nl/bronnen/ov/olst/olst_transcriptie_civ-overlijden_1806-1813%20(324).pdf
+0 @S191@ SOUR
+1 TITL Rooms-katholiek doopboek Raalte 1756-1777, index van de Historische Vereniging Raalte
+1 PUBL https://www.vpnd.nl/bronnen/ov/raalte/raalte_index_rk-dopen-1756-1777.pdf
+0 @S192@ SOUR
+1 TITL Rooms-katholiek doopboek Raalte 1776-1794, index van de Historische Vereniging Raalte
+1 PUBL https://www.vpnd.nl/bronnen/ov/raalte/raalte_index_rk-dopen-1776-1794.pdf
+0 @S193@ SOUR
+1 TITL Rooms-katholiek doopboek Raalte 1794-1812, index van de Historische Vereniging Raalte
+1 PUBL https://www.vpnd.nl/bronnen/ov/raalte/raalte_index_rk-dopen-1794-1812.pdf
+0 @S194@ SOUR
+1 TITL Rooms-katholiek trouwboek Raalte 1756-1812, index van de Historische Vereniging Raalte
+1 PUBL https://www.vpnd.nl/bronnen/ov/raalte/raalte_index_rk-trouwen-1756-1812.pdf
+0 @S195@ SOUR
+1 TITL Rooms-katholiek doopboek Colmschate 1694-1763, index van Guus Edelenbosch
+1 PUBL https://www.vpnd.nl/bronnen/ov/colmschate/colmschate_index_rk-dopen_1694-1763%20(52).pdf
+0 @S196@ SOUR
+1 TITL Doopboek Olst 1731-1791, index van Jan Hekhuis
+1 PUBL https://www.vpnd.nl/bronnen/ov/olst/olst_index_ref-dopen_1731-1791%20(315).pdf
+0 @S197@ SOUR
+1 TITL Doopboek Olst 1791-1813, index van Jan Hekhuis
+1 PUBL https://www.vpnd.nl/bronnen/ov/olst/olst_index_ref-dopen_1791-1813%20(315).pdf
+0 @S198@ SOUR
+1 TITL Volkstelling 1748 van Bathmen, Holten en Colmschate, Averlo nummer 10
+1 PUBL https://collectieoverijssel.nl/wp-content/uploads/2021/10/volkstelling_1748_bathmen_holten_colmschate.pdf
+0 @S199@ SOUR
+1 TITL Overlijden Gardiena Santkamp, Deventer 25-5-1815
+1 PUBL https://www.openarchieven.nl/hco:BE4D27F5-1F1C-4A68-A27C-580A7D24D598
+0 @S200@ SOUR
+1 TITL Huwelijk Koolman × Lipman, Deventer 28-2-1817
+1 PUBL https://www.openarchieven.nl/hco:8A8A30F5-5675-420A-969C-8E72A52ECDD1
+0 @S201@ SOUR
+1 TITL Overlijden Gerrit Keijzer, Wijhe 15-10-1819
+1 PUBL https://www.openarchieven.nl/hco:354A4BB2-A4ED-45E0-8CC4-7EB75D7E1A7C
+0 @S202@ SOUR
+1 TITL Geboorte Willem Nijland, Deventer 12-5-1822
+1 PUBL https://www.openarchieven.nl/hco:0E4ED38F-81BA-4A9C-B604-BD4B89B12559
+0 @S203@ SOUR
+1 TITL Overlijden Gerrit Veldhuis, Olst 27-12-1822
+1 PUBL https://www.openarchieven.nl/hco:D33C7155-8F6E-479B-9862-0FC2CC710DC9
+0 @S204@ SOUR
+1 TITL Overlijden Gardina Keijser, Wijhe 25-11-1824
+1 PUBL https://www.openarchieven.nl/hco:3EFE9D39-EE92-4A1D-BBB6-0BB470B8DBBD
+0 @S205@ SOUR
+1 TITL Geboorte Gerritjen Nijland, Deventer 4-12-1825
+1 PUBL https://www.openarchieven.nl/hco:E3700703-772B-4EDB-9895-FA9693D58740
+0 @S206@ SOUR
+1 TITL Huwelijk Struik × Zandkamp, Kampen 8-5-1828
+1 PUBL https://www.openarchieven.nl/hco:9BE52F9F-3A2C-45F9-B5F0-DDB153536314
+0 @S207@ SOUR
+1 TITL Overlijden Gerritjen Lipman, Deventer 12-1-1833
+1 PUBL https://www.openarchieven.nl/hco:5C9E8448-9298-4077-8F36-2F2C57FE70B0
+0 @S208@ SOUR
+1 TITL Overlijden Maria Lipman, Deventer 13-12-1833
+1 PUBL https://www.openarchieven.nl/hco:459C1814-2DF1-4FAE-88AC-7871983F70C5
+0 @S209@ SOUR
+1 TITL Overlijden Antonie Lipman, Deventer 11-2-1837
+1 PUBL https://www.openarchieven.nl/hco:1F268ED0-A31C-4ADB-9FBE-94347D5908B2
+0 @S210@ SOUR
+1 TITL Overlijden Jenneken Zandkamp, Deventer 10-1-1839
+1 PUBL https://www.openarchieven.nl/hco:B7531E8B-776F-443D-9E15-6759C935D2EC
+0 @S211@ SOUR
+1 TITL Overlijden Hendrikus Lipman, Terwolde 7-7-1839
+1 PUBL https://www.openarchieven.nl/gld:66ED31BE-EB3B-416D-9CF8-893B805DBAAE
+0 @S212@ SOUR
+1 TITL Huwelijk Nijland × Krudde, Deventer 13-8-1840
+1 PUBL https://www.openarchieven.nl/hco:1FE11AB2-C342-4360-86E6-8B25564249E4
+0 @S213@ SOUR
+1 TITL Geboorte Jenneken Nijland, Deventer 12-12-1841
+1 PUBL https://www.openarchieven.nl/hco:77C0D9F9-27DC-4530-ADD1-D40C4010D4A8
+0 @S214@ SOUR
+1 TITL Huwelijk Rietman × Nijland, Deventer 23-9-1847
+1 PUBL https://www.openarchieven.nl/hco:4928C427-0D49-4488-B3B7-A7E64C1CFF40
+0 @S215@ SOUR
+1 TITL Huwelijk Nijland × Harink, Deventer 24-4-1856
+1 PUBL https://www.openarchieven.nl/hco:81D66CE0-00C2-4FE8-9C56-A2FAE70241ED
+0 @S216@ SOUR
+1 TITL Huwelijk Scheer × Nijland, Deventer 5-2-1863
+1 PUBL https://www.openarchieven.nl/hco:EE42FD58-C39D-4C61-91D9-224C0B8BFDD3
+0 @S217@ SOUR
+1 TITL Overlijden Gerardus Lambers of Nijland, Deventer 4-10-1865
+1 PUBL https://www.openarchieven.nl/hco:AFE01F9A-9CA9-4102-94BB-A943D2EF3F24
+0 @S218@ SOUR
+1 TITL Huwelijk Gertenar × Biesterbos, Deventer 23-11-1798 (r.k. trouwboek, scan 3)
+1 PUBL https://www.vpnd.nl/bronnen/ov/deventer/deventer_trrk_17961802.pdf
+0 @S219@ SOUR
+1 TITL Huwelijk Gerritjen Lipmans, Deventer 1807 (lijst van verloren inschrijvingen uit het r.k. trouwboek, schemert door op scan 1)
+1 PUBL https://www.vpnd.nl/bronnen/ov/deventer/deventer_trrk_18111817.pdf
+0 @S220@ SOUR
+1 TITL Kerkelijk huwelijk Koolman × Lipman, Deventer 1-3-1817 (r.k. trouwboek, scan 10)
+1 PUBL https://www.vpnd.nl/bronnen/ov/deventer/deventer_trrk_18111817.pdf
 0 @S500001@ SOUR
 1 _UPD 29 DEC 2026 02:55:38 GMT -0600 
 1 AUTH aukje de vries

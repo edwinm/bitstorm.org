@@ -247,10 +247,17 @@ window.KWARTIERSTAAT = {
 
     /* Generatie V: betovergrootouders */
     16: {
-      voornamen: 'Gradus (Gerardus)', achternaam: 'Nijland',
-      ged: ['1794-12-10', 'Raalte'],
-      beroep: 'landbouwer; dagloner (1828)', beroepElders: 'bouwman',
-      bronnen: ['h1820', 'g1828', 'h1859', 'o1893'],
+      voornamen: 'Gradus (Gerardus)', achternaam: 'Nijland', ook: 'Gerrit Nijland, Gerardus Lambers',
+      ged: ['1794-12-10', 'Raalte'], ovl: ['1865-10-04', 'Deventer', '70 jaar'],
+      beroep: 'landbouwer; dagloner (1822-1828), bouwman (1840) en karman (1841)',
+      bijzonderheden: [
+        'Zijn ouders woonden op het erf Nijland in Luttenberg, bij Raalte. Hij was drie jaar of jonger toen zijn vader overleed. Zijn moeder hertrouwde twee keer.',
+        'Wilhelmina Henrici hield hem ten doop. Zij was waarschijnlijk een zus van zijn moeder.',
+        'Hertrouwde op 13 augustus 1840 in Deventer met Aaltje Krudde, anderhalf jaar na de dood van Joanna. Deze akte en zijn overlijdensakte noemen hem Gerardus Lambers of Nijland.',
+        'Zijn overlijdensakte geeft Deventer als geboorteplaats. Dat is een vergissing: hij is in Raalte gedoopt en beide huwelijksakten noemen Raalte.'
+      ],
+      documenten: ['doop1794'],
+      bronnen: ['d1794', 'h1820', 'g1822', 'g1825', 'g1828', 'o1839', 'h1840n', 'g1841', 'h1847n', 'h1856', 'h1859', 'h1863', 'o1865', 'o1893'],
       stambomen: [
         ['groenklos', '1000140/gradus-nijland'],
         ['cauwenberghe', '1126690/gerardus-gradus-nijland'],
@@ -258,15 +265,17 @@ window.KWARTIERSTAAT = {
       ]
     },
     17: {
-      voornamen: 'Joanna', achternaam: 'Santkamp', ook: 'Joanna Jansen',
-      ged: ['1790-10-06', 'Olst'],
-      ovl: ['1839-01-10', 'Deventer', 'volgens MyHeritage, geen akte gevonden'],
+      voornamen: 'Joanna', achternaam: 'Santkamp', ook: 'Joanna Jansen, Jenneken Zandkamp',
+      ged: ['1790-10-06', 'Boskamp (Olst)'],
+      ovl: ['1839-01-10', 'Deventer', '48 jaar'],
       beroep: 'dienstbode',
       bijzonderheden: [
-        'In de huwelijksakte heet zij Joanna Jansen of Santkamp.',
-        'Haar overlijden is niet terug te vinden in Open Archieven, terwijl Deventer daar goed gedekt is.'
+        'Haar ouders woonden bij haar doop op het erf Santkamp in Welsum. Daar komt haar achternaam vandaan.',
+        'In de huwelijksakte heet zij Joanna Jansen of Santkamp. Haar overlijdensakte noemt haar Jenneken Zandkamp.',
+        'Haar overlijdensakte noemt Twello als geboorteplaats.'
       ],
-      bronnen: ['h1820', 'g1828', 'h1859', 'o1893'],
+      documenten: ['doop1790'],
+      bronnen: ['d1790', 'h1820', 'g1822', 'g1825', 'g1828', 'o1839', 'h1847n', 'h1856', 'h1859', 'o1893'],
       stambomen: [['cauwenberghe', '1126691/joanna-jenneken-santkamp-zandkamp-of-jansen']]
     },
     18: {
@@ -276,20 +285,24 @@ window.KWARTIERSTAAT = {
       beroep: 'boerenknecht (1823), later bouwman',
       bijzonderheden: [
         'Zijn ouders woonden “aan de Runneboom” in Tongeren. Die buurtschap lag in de gemeente Wijhe, maar hoorde bij de parochie Raalte.',
-        'In de huwelijksakte van 1823 heet hij Gerrit Gerritsen Keijzer, 36 jaar en geboren in Raalte.',
+        'In de huwelijksakte van 1823 heet hij Gerrit Gerritsen Keijzer, 36 jaar en geboren in Raalte. De naam Keijzer komt van het erf Keijser, waar zijn vader voor zijn huwelijk woonde.',
         'Volgens de leeftijd in de overlijdensakte zou hij rond 1789 geboren zijn. Dat klopt niet: in juni 1789 lieten zijn ouders een dochter dopen.'
       ],
       documenten: ['doop1787'],
-      bronnen: ['d1787', 'h1823', 'o1846', 'g1836', 'h1859', 'o1906'],
+      bronnen: ['d1787', 'h1776', 'h1823', 'o1846', 'g1836', 'h1859', 'o1906'],
       stambomen: [['cauwenberghe', '1126692/gerrit-runneboom']]
     },
     19: {
-      voornamen: 'Gerrigje', achternaam: 'Veldhuis',
-      geb: ['1799-07-13', 'Olst'],
+      voornamen: 'Gerrigje', achternaam: 'Veldhuis', ook: 'Gergjen Veldhuis',
+      geb: ['1799-07-13', 'Olst'], ged: ['1799-07-14', 'Olst'],
       ovl: ['1872-02-01', 'Raalte', 'volgens MyHeritage, geen akte gevonden'],
       beroep: 'dienstmeid (1823)',
-      bijzonderheden: ['In de huwelijksakte van 1823 heet zij Gergjen Veldhuis, 23 jaar en geboren in Olst.'],
-      bronnen: ['h1823', 'o1846', 'g1836', 'h1859', 'o1906'],
+      bijzonderheden: [
+        'Haar ouders woonden bij haar doop op het erf Veldhuis in Olst.',
+        'In de huwelijksakte van 1823 heet zij Gergjen Veldhuis, 23 jaar en geboren in Olst.',
+        'Had waarschijnlijk al een kind voordat zij trouwde. Op 27 december 1822 overleed in Olst Gerrit Veldhuis, zes maanden oud. De akte noemt alleen zijn moeder, Gerrigje Veldhuis. Twaalf dagen later trouwde zij met Gerrit Runneboom.'
+      ],
+      bronnen: ['ol1791', 'o1822v', 'h1823', 'o1846', 'g1836', 'h1859', 'o1906'],
       stambomen: [['cauwenberghe', '1126693/gerregien-gerrigje-veldhuis']]
     },
     20: {
@@ -463,50 +476,117 @@ window.KWARTIERSTAAT = {
     /* Generatie VI: oudouders */
     32: {
       voornamen: 'Wilhelmus', achternaam: 'Lamberts of Nijland',
-      vaktekst: ['Wilhelmus Lamberts', 'of Nijland'],
-      geb: ['1761'],
-      bronnen: ['h1820', 'mh2'],
+      vaktekst: ['Wilhelmus Lamberts', 'of Nijland'], ook: 'Wilhelmus Lamberti, Wilhelmus Lambers',
+      geb: ['1761', null, 'volgens MyHeritage'],
+      ovl: ['tussen 1794 en 16 april 1798'],
+      woonde: ['erf Nijland, Luttenberg (bij Raalte)'],
+      bijzonderheden: [
+        'De familienaam Nijland begint bij hem. Waarschijnlijk komt die van het erf van zijn eerste vrouw: op 6 september 1782 trouwde hij in Raalte met Hermina Everardi “aan ’t Nijlandt”. Zijn eigen achternaam was een vadersnaam: zoon van Lambert.',
+        'Hermina overleed binnen een jaar na de doop van hun zoon Lambertus op 22 juni 1783. Wilhelmus was weduwnaar toen hij in juni 1784 met Johanna trouwde.',
+        'Zijn jongste kind, Gerardus, werd in december 1794 gedoopt. Op 16 april 1798 hertrouwde Johanna als weduwe. In die jaren is hij overleden.'
+      ],
+      documenten: ['trouw1784'],
+      bronnen: ['h1782', 'h1784', 'd1794', 'rkd1776', 'rkt1756', 'h1820', 'h1840n', 'o1865', 'mh2'],
       stambomen: [
         ['cauwenberghe', '1127611/wilhelmus-nijland-of-lamberts'],
         ['devries', '30048405/wilhelmus-lamberti-nijland']
       ]
     },
     33: {
-      voornamen: 'Johanna', achternaam: 'Hendriks',
-      geb: ['1763'],
-      bronnen: ['h1820', 'mh2'],
+      voornamen: 'Johanna', achternaam: 'Hendriks', ook: 'Joanna Henrici',
+      geb: ['1763', null, 'volgens MyHeritage'],
+      ovl: ['tussen 28 maart 1803 en 14 juni 1810'],
+      woonde: ['erf Nijland, Luttenberg (bij Raalte)'],
+      bijzonderheden: [
+        'Trouwde drie keer en bleef op het erf Nijland wonen. Na Wilhelmus trouwde zij op 16 april 1798 met Hermannus Antonii en op 23 december 1800 met Martinus Joannis.',
+        'Op 28 maart 1803 werd haar jongste kind Maria gedoopt. Martinus hertrouwde op 14 juni 1810 als haar weduwnaar.',
+        'Gerardina, Maria en Wilhelmina Henrici hielden vier van haar kinderen ten doop. Waarschijnlijk waren dat haar zussen.',
+        'De stamboom De Vries op MyHeritage noemt haar Klink. Die naam komt niet voor in de indexen op de rooms-katholieke kerkboeken van Raalte.'
+      ],
+      documenten: ['trouw1784'],
+      bronnen: ['h1784', 'd1794', 'rkd1776', 'rkd1794', 'rkt1756', 'h1820', 'h1840n', 'o1865', 'mh2'],
       stambomen: [
         ['cauwenberghe', '1127612/johanna-hendriks'],
         ['devries', '30048401/janna-hendriks-nijland-geboren-klink']
       ]
     },
     34: {
-      voornamen: 'Jan', achternaam: 'Jansen of Santkamp', vaktekst: ['Jan Jansen', 'of Santkamp'],
-      bronnen: ['h1820']
+      voornamen: 'Jan', achternaam: 'Jansen of Santkamp', vaktekst: ['Jan Jansen', 'of Santkamp'], ook: 'Jan Zandkamp',
+      woonde: ['erf Santkamp, Welsum (1790)'],
+      bijzonderheden: [
+        'Noemde zich naar het erf Santkamp in Welsum, waar hij in 1790 woonde. Jansen is een vadersnaam: zoon van Jan.',
+        'Waarschijnlijk overleed hij voor november 1807. Toen was zijn vrouw hertrouwd.'
+      ],
+      documenten: ['trouw1789'],
+      bronnen: ['h1789', 'd1790', 'h1807', 'o1815', 'h1820', 'h1828z', 'o1839']
     },
-    35: { voornamen: 'Gerrigen', achternaam: 'Jansen', beroep: 'werkvrouw', bronnen: ['h1820'] },
-    36: { voornamen: 'Gerrit', achternaam: 'Runneboom', bronnen: ['d1787', 'h1823', 'o1846', 'mh2'] },
+    35: {
+      voornamen: 'Gerritje', achternaam: 'Jansen of Lipman', vaktekst: ['Gerritje Jansen', 'of Lipman'],
+      ook: 'Gerritjen of Gerrigen Jansen, Gerredina Lipman, Gerarda Lipman',
+      ged: ['1762-03-22', 'Colmschate', 'waarschijnlijk'],
+      ovl: ['1833-01-12', 'Deventer', 'waarschijnlijk; 70 jaar'],
+      beroep: 'werkvrouw (1820), naaister (1828)',
+      woonde: ['de Groote Lippe, Averlo (voor haar huwelijk)', 'erf Santkamp, Welsum (1790)'],
+      bijzonderheden: [
+        'Het trouwboek van 1789 noemt haar Gerritjen Jansen van de Groote Lippe. Dat was een erf in Averlo, bij Deventer. Twee akten van haar dochters, uit 1828 en 1839, noemen haar Lipman.',
+        'Waarschijnlijk is zij de Gerarda Lipman uit Averlo die in 1762 werd gedoopt. Haar vader heette Jan, zoals de vadersnaam Jansen zegt, en een andere Gerritje Lipman is in de akten niet gevonden.',
+        'Dan trouwde zij later nog twee keer. In 1807, tussen mei en november, hertrouwde Gerritjen Lipmans in Deventer, waarschijnlijk met Jurrien Gernard. Die bladzijde uit het trouwboek is verloren, maar het huwelijk staat op een lijst die het archief maakte uit een oude index. De naam van de man is daarop maar voor een deel te lezen.',
+        'Jurrien overleed in maart 1816. Op 28 februari 1817 trouwde zij op het stadhuis met de schoenmaker Eimert Koolman, en op 1 maart in de kerk. Hij was 21 jaar jonger. Het trouwboek noemt haar weduwe van Georgius Gardener en afkomstig uit Colmschate. Daar trouwde Gerritje in 1789.',
+        'Het bewijs is nog niet rond: geen van deze akten noemt haar ook weduwe van Jan Santkamp.',
+        'De huwelijksakte van 1817 noemt een doop op 2 maart 1760 in Diepenveen. Dat past niet bij het doopboek en ook niet bij haar ouders, die pas in augustus 1760 trouwden.'
+      ],
+      documenten: ['trouw1789', 'trouw1817', 'doop1762l'],
+      bronnen: ['h1789', 'd1762l', 'd1790', 'h1798j', 'h1807', 'o1815', 'h1817', 'h1817k', 'h1820', 'h1828z', 'o1833', 'o1839']
+    },
+    36: {
+      voornamen: 'Gerrit', achternaam: 'Runneboom', ook: 'Gerardus Gerardi, Gerrit Gerritsen',
+      woonde: ['erf Keijser (voor zijn huwelijk)', 'erf Runneboom, Tongeren bij Wijhe (vanaf ongeveer 1779)'],
+      bijzonderheden: [
+        'Noemde zich naar het erf Runneboom in Tongeren. Bij zijn huwelijk in 1776 kwam hij van het erf Keijser. Zijn zoon Gerrit heet daarom in 1823 nog Keijzer. De naam Keijser kwam voor in Tongeren, Linderte en Tijenraan; van welk erf hij kwam, is niet bekend.',
+        'Mogelijk is hij de bouwman Gerrit Keijzer die op 15 oktober 1819 in Wijhe overleed, 68 jaar oud. Die akte noemt geen vrouw of ouders.'
+      ],
+      documenten: ['trouw1776'],
+      bronnen: ['h1776', 'rkd1776', 'd1787', 'rkd1794', 'o1819k', 'h1823', 'o1824', 'o1846', 'mh2']
+    },
     37: {
-      voornamen: 'Gerritdina', achternaam: 'Schoots',
+      voornamen: 'Gerritdina', achternaam: 'Schoots', ook: 'Gerarda Gerardi, Gerridina Gerrits, Gardina Keijser',
+      ovl: ['1824-11-25', 'Wijhe', 'waarschijnlijk'],
       beroep: 'boerin (1823)',
-      bijzonderheden: ['In de huwelijksakte van haar zoon uit 1823 heet zij Gerridina Gerrits aan de Runneboom.'],
-      bronnen: ['d1787', 'h1823', 'o1846', 'mh2']
+      woonde: ['erf Schotmanshuis, Assendorperhoek bij Raalte (voor haar huwelijk)', 'erf Runneboom, Tongeren bij Wijhe (vanaf ongeveer 1779)'],
+      bijzonderheden: [
+        'Kwam van het erf Schotmanshuis, ook de Schoot genoemd. Daar komt de naam Schoots vandaan.',
+        'In de huwelijksakte van haar zoon uit 1823 heet zij Gerridina Gerrits aan de Runneboom.',
+        'Was in 1765, 1767 en 1771 doopgetuige van een jonger broertje of zusje. In het doopboek staat dan “Gerarda sorore prolis”: Gerarda, de zus van het kind.',
+        'Waarschijnlijk is zij de Gardina Keijser, vrouw van Gerrit Runneboom, die op 25 november 1824 in Wijhe overleed. De 82 jaar in die akte is waarschijnlijk te hoog: dan was zij ongeveer vijftig bij de geboorte van haar zoon Henricus in 1792.'
+      ],
+      documenten: ['trouw1776'],
+      bronnen: ['rkd1756', 'h1776', 'rkd1776', 'd1787', 'rkd1794', 'h1823', 'o1824', 'o1846', 'mh2']
     },
     38: {
-      voornamen: 'Teunis', achternaam: 'Veldhuis',
-      geb: ['ca. 1761', 'Olst', 'afgeleid uit de overlijdensakte'],
+      voornamen: 'Teunis', achternaam: 'Veldhuis', ook: 'Teunis Velthuis',
+      geb: ['ca. februari 1762', 'Olst', 'waarschijnlijk'], ged: ['1762-02-07', 'Olst', 'waarschijnlijk'],
       ovl: ['1837-02-07', 'Olst', '75 jaar'],
-      beroep: 'bouwman (1823), later daghuurder',
-      bijzonderheden: ['Overleed 26 dagen voor zijn vrouw.'],
-      bronnen: ['h1823', 'o1837a', 'o1837b', 'mh2']
+      beroep: 'bouwman (1818-1823), later daghuurder',
+      woonde: ['Hengvorden (1790)', 'erf Veldhuis, Olst (vanaf 1792)'],
+      bijzonderheden: [
+        'Waarschijnlijk is hij de Tonis die op 7 februari 1762 in Olst werd gedoopt, als zoon van Lammert Tonis en Jennigjen Jansen. Dat past bij de naam van zijn moeder en precies bij zijn leeftijd in 1837. Zijn oudste dochter heette Lammerdine en kan naar zijn vader Lammert zijn genoemd.',
+        'Overleed 26 dagen voor zijn vrouw.'
+      ],
+      documenten: ['trouw1790', 'doop1762t'],
+      bronnen: ['d1762t', 'h1790', 'ol1731', 'ol1791', 'b1806', 'h1823', 'o1837a', 'o1837b', 'mh2']
     },
     39: {
       voornamen: 'Maria', achternaam: 'van der Haar',
       geb: ['ca. 1758', 'Holten', 'afgeleid uit de overlijdensakte'],
       ovl: ['1837-03-05', 'Olst', '78 jaar'],
       beroep: 'daghuurdersche',
-      bijzonderheden: ['Overleed 26 dagen na haar man.'],
-      bronnen: ['h1823', 'o1837a', 'o1837b', 'mh2']
+      woonde: ['Olst'],
+      bijzonderheden: [
+        'Kwam volgens haar overlijdensakte uit Holten. Er zijn online geen doopboeken van Holten uit die tijd gevonden. Haar ouders zijn daarom nog niet bekend.',
+        'Overleed 26 dagen na haar man.'
+      ],
+      documenten: ['trouw1790'],
+      bronnen: ['h1790', 'ol1731', 'ol1791', 'h1823', 'o1837a', 'o1837b', 'mh2']
     },
     40: {
       voornamen: 'Bernardus', achternaam: 'Joosten',
@@ -725,6 +805,61 @@ window.KWARTIERSTAAT = {
     },
 
     /* Generatie VII: oudgrootouders */
+    70: {
+      voornamen: 'Jan', achternaam: 'Lipman', ook: 'Joannes Lipman',
+      uitleg: 'Hij is waarschijnlijk de vader van Gerritje. Zij kwam in 1789 van de Groote Lippe in Averlo, heette Jansen naar haar vader en werd later Lipman genoemd.',
+      woonde: ['Averlo, bij Deventer (1760 en 1762)'],
+      bijzonderheden: [
+        'Noemde zich naar het erf de Lippe in Averlo. Die buurtschap hoorde bij Colmschate.',
+        'In 1748 woonde in Averlo een Swier Lipman, met zijn vrouw en zeven kinderen. Misschien was Jan een van hen. Dat is niet bewezen.'
+      ],
+      documenten: ['trouw1760'],
+      bronnen: ['vt1748', 'h1760', 'd1762l', 'h1817', 'o1833', 'o1833m', 'o1837l', 'o1839l']
+    },
+    71: {
+      voornamen: 'Jenneke', achternaam: 'Veldkamp', ook: 'Jenneke Veltkamp, Joanna Lipman',
+      uitleg: 'Zij is waarschijnlijk de moeder van Gerritje. Zie de uitleg bij haar man Jan Lipman.',
+      woonde: ['Heeten, bij Raalte (voor haar huwelijk)', 'Averlo, bij Deventer (1762)'],
+      bijzonderheden: [
+        'In het doopboek van 1762 heet zij Joanna Lipman, naar haar man. De index op een ander exemplaar van dat doopboek noemt haar Jenneke Jans: dochter van Jan.'
+      ],
+      documenten: ['trouw1760'],
+      bronnen: ['h1760', 'd1762l', 'cod1694', 'h1817', 'o1833', 'o1833m', 'o1837l', 'o1839l']
+    },
+    74: {
+      voornamen: 'Gerrit', achternaam: 'Hermsen', ook: 'Gerardus Herms, Gerardus Hermani',
+      woonde: ['erf Schotmanshuis (de Schoot), Assendorperhoek bij Raalte'],
+      bijzonderheden: [
+        'Zijn achternaam is een vadersnaam: zoon van Herman.',
+        'Dat hij de vader van Gerritdina is, blijkt uit de kerkboeken van Raalte. Gerritdina trouwde in 1776 vanaf dit erf, met haar zus Antonia als getuige. Een Antonia werd hier in 1760 gedoopt. Ook was Gerarda, de zus van het kind, bij drie van zijn jongste kinderen doopgetuige.'
+      ],
+      bronnen: ['rkd1756', 'h1776']
+    },
+    75: {
+      voornamen: 'Derkje', achternaam: 'Berends', ook: 'Diderica Bernardi, Theodora Bernardi',
+      ovl: ['na 9 juli 1790'],
+      woonde: ['erf Schotmanshuis (de Schoot), Assendorperhoek bij Raalte'],
+      bijzonderheden: [
+        'Hield van 1779 tot 1790 zeven kinderen van haar dochter Gerritdina ten doop, onder wie Gerrit in 1787. In 1780, 1787 en 1789 staat erbij dat zij “matre matris” is: de moeder van de moeder.',
+        'Haar naam staat op verschillende manieren in het doopboek. In 1756 is het Derkje Beerends, later Diderica of Theodora Bernardi. Dat zijn Latijnse vormen van Derkje. In 1787 heet zij Theodora Gerardi, naar haar man.'
+      ],
+      bronnen: ['rkd1756', 'rkd1776', 'd1787']
+    },
+    76: {
+      voornamen: 'Lammert', achternaam: 'Teunissen', ook: 'Lammert Tonis, Lambert Teunissen',
+      uitleg: 'Hij is waarschijnlijk de vader van Teunis Veldhuis. De uitleg staat bij Teunis.',
+      woonde: ['Olst'],
+      bijzonderheden: ['Zijn achternaam is een vadersnaam: zoon van Teunis.'],
+      bronnen: ['d1762t', 'ol1731']
+    },
+    77: {
+      voornamen: 'Jennigje', achternaam: 'Jansen', ook: 'Jennigjen Jansen',
+      geb: ['ca. 1730', null, 'volgens haar leeftijd bij overlijden'],
+      ovl: ['1806-01', 'Olst', 'aangegeven op 13 januari; ongeveer 75 jaar'],
+      woonde: ['Olst'],
+      bijzonderheden: ['Het overlijdensregister noemt haar de moeder van Teunis Veldhuis. Zij liet twee kinderen na, allebei uit hetzelfde huwelijk.'],
+      bronnen: ['b1806', 'd1762t', 'ol1731']
+    },
     86: { voornamen: 'Joannes', achternaam: 'Wilbers', onbevestigd: true, bronnen: ['mh2'] },
     87: { voornamen: 'Wilhelma', achternaam: 'Tunissen', onbevestigd: true, bronnen: ['mh2'] },
     92: {
@@ -1346,8 +1481,14 @@ window.KWARTIERSTAAT = {
         tr: [['Roelof van Bunnik', '1921-07-21', 'Amsterdam']] }
     ] },
     { man: 16, vrouw: 17, tr: ['1820-05-03', 'Deventer'], kinderen: [
-      { naam: 'Willem Nijland', geb: ['1822-05-12', 'Deventer'], beroep: 'bouwman' },
+      { naam: 'Willem Nijland', geb: ['1822-05-12', 'Deventer'], beroep: 'bouwman', tr: [['Johanna Harink', '1856-04-24', 'Deventer']] },
+      { naam: 'Gerritjen Nijland', geb: ['1825-12-04', 'Deventer'], tr: [['Gerrit Jan Rietman', '1847-09-23', 'Deventer']] },
       { nr: 8 }
+    ] },
+    { man: 16, vrouw: { naam: 'Aaltje Krudde', geb: ['ca. 1804', 'Diepenveen'], beroep: 'dienstbode',
+      toelichting: 'Dochter van Bertus en Janna Krudde.' },
+      tr: ['1840-08-13', 'Deventer'], kinderen: [
+      { naam: 'Jenneken Nijland', geb: ['1841-12-12', 'Deventer'], tr: [['Frans Eduward Scheer', '1863-02-05', 'Deventer']] }
     ] },
     { man: 18, vrouw: 19, tr: ['1823-01-08', 'Wijhe'], kinderen: [
       { naam: 'Gerrit Runneboom', geb: ['1823-10-17', 'Wijhe'], ged: ['1823-10-17', 'Boerhaar'], ovl: ['1893-08-21', 'Raalte'] },
@@ -1453,7 +1594,12 @@ window.KWARTIERSTAAT = {
       { naam: 'Maria Sophia Wilhelmina van der Nolden', geb: ['1864-03-19', 'Amsterdam'], tr: [['George Wüstefeld']] },
       { naam: 'Louisa Geertruida van der Nolden', geb: ['1866-05-18', 'Amsterdam'] }
     ] },
-    { man: 32, vrouw: 33, tr: ['1784-06-06', 'Raalte', 'volgens MyHeritage'], kinderen: [
+    { man: 32, vrouw: { naam: 'Hermina Everardi', ovl: ['tussen 22 juni 1783 en 6 juni 1784'],
+      toelichting: 'Kwam waarschijnlijk van het erf Nijland in Luttenberg. Everardi is een vadersnaam: dochter van Evert. Het doopboek noemt haar in 1783 Wilhelmina.' },
+      tr: ['1782-09-06', 'Raalte'], kinderen: [
+      { naam: 'Lambertus Nijland', ged: ['1783-06-22', 'Raalte'] }
+    ] },
+    { man: 32, vrouw: 33, tr: ['1784-06-06', 'Raalte'], kinderen: [
       { naam: 'Hermannus Nijland', ged: ['1785-04-30', 'Raalte'] },
       { naam: 'Joannes Nijland', ged: ['1787-01-10', 'Raalte'] },
       { naam: 'Jan Lamberts Nijland', ged: ['1788-11-23', 'Raalte'] },
@@ -1461,19 +1607,50 @@ window.KWARTIERSTAAT = {
       { naam: 'Hermina Nijland', ged: ['1793-01-18', 'Raalte'] },
       { nr: 16 }
     ] },
-    { man: 34, vrouw: 35, kinderen: [
+    { man: { naam: 'Hermannus Antonii', ovl: ['tussen 1798 en 23 december 1800'] }, vrouw: 33, tr: ['1798-04-16', 'Raalte'], kinderen: [
+      { naam: 'Cornelius, zoon van Hermannus Antonii', ged: ['1799-02-24', 'Raalte'] }
+    ] },
+    { man: { naam: 'Martinus Joannis', toelichting: 'Hertrouwde op 14 juni 1810 in Raalte met Aleijdis Wilhelmi.' }, vrouw: 33, tr: ['1800-12-23', 'Raalte'], kinderen: [
+      { naam: 'Maria, dochter van Martinus Joannis', ged: ['1803-03-28', 'Raalte'] }
+    ] },
+    { man: 34, vrouw: 35, tr: ['1789-10-18', 'Colmschate'], kinderen: [
       { nr: 17 },
       { naam: 'Johanna Zandkamp', geb: ['1794-01-04', 'Voorst'], ged: ['1794-01-04', 'Duistervoorde'],
         tr: [['Antonie (Antonius) Struik', '1828-05-08', 'Kampen']] },
-      { naam: 'Gardiena Santkamp', ged: ['1796-05-25', 'Duistervoorde'], ovl: ['1815-08-25', 'Deventer'] }
+      { naam: 'Gardiena Santkamp', ged: ['1796-05-25', 'Duistervoorde', 'volgens MyHeritage'], ovl: ['1815-05-25', 'Deventer', '18 jaar'] }
     ] },
-    { man: 36, vrouw: 37, kinderen: [{ nr: 18 }] },
-    { man: 38, vrouw: 39, kinderen: [
-      { naam: 'Lammerdina Veldhuis', geb: ['ca. 1791', 'Olst'] },
-      { naam: 'Janna Veldhuis', geb: ['ca. december 1792', 'Olst'] },
-      { naam: 'Hendrik Veldhuis', geb: ['1794-10-25', 'Olst'] },
-      { naam: 'Anna Veldhuis', geb: ['1797-02-19', 'Olst'], ovl: ['1867-01-24', 'Deventer'] },
-      { nr: 19 }
+    { man: { naam: 'Jurrien Gernard', geb: ['ca. 1746'], ovl: ['1816-03-09', 'Deventer'],
+      toelichting: 'De huwelijksakte van 1817 noemt hem als eerdere man van Gerarda Lipman. Dat Gerarda dezelfde vrouw is als Gerritje, is waarschijnlijk, maar niet bewezen. In het trouwboek van 1817 heet hij Georgius Gardener. Waarschijnlijk is hij ook de Jurrien Gertenar uit Gorinchem die op 23 november 1798 in Deventer trouwde met Maria Derks Biesterbos.' },
+      vrouw: 35, tr: ['1807', 'Deventer', 'waarschijnlijk; tussen mei en november'], kinderen: [] },
+    { man: { naam: 'Eimert Koolman', ged: ['1783-07-22', 'Lichtenvoorde'], beroep: 'schoenmaker',
+      toelichting: 'Trouwde met Gerarda Lipman. Dat zij dezelfde vrouw is als Gerritje, is waarschijnlijk, maar niet bewezen.' },
+      vrouw: 35, tr: ['1817-02-28', 'Deventer', 'in de kerk op 1 maart'], kinderen: [] },
+    { man: 36, vrouw: 37, tr: ['1776-05-12', 'Raalte'], kinderen: [
+      { naam: 'Gerardina Runneboom', ged: ['1777-03-08', 'Raalte'],
+        toelichting: 'Waarschijnlijk hun eerste kind. Het gezin woonde toen nog niet op de Runneboom, maar “aan de Scholte” in Tijenraan. De moeder van de moeder was doopgetuige.' },
+      { naam: 'Joanna Runneboom', ged: ['1779-03-17', 'Raalte'] },
+      { naam: 'Joanna Runneboom', ged: ['1780-12-12', 'Raalte'] },
+      { naam: 'Bernardus Runneboom', ged: ['1782-12-11', 'Raalte'],
+        toelichting: 'Waarschijnlijk de bouwman Berend Runneboom, man van Hendrika Velderman, die op 6 juli 1833 in Wijhe overleed, 52 jaar oud.' },
+      { naam: 'Joannes Runneboom', ged: ['1785-06-03', 'Raalte'] },
+      { nr: 18 },
+      { naam: 'Henrica Runneboom', ged: ['1789-06-17', 'Raalte'] },
+      { naam: 'Henricus Runneboom', ged: ['1790-07-09', 'Raalte'] },
+      { naam: 'Henricus Runneboom', ged: ['1792-08-14', 'Raalte'] },
+      { naam: 'Gerardus Joannes Runneboom', ged: ['1796-10-27', 'Raalte'],
+        toelichting: 'Volgens de index op het doopboek. Zijn moeder was toen ouder dan veertig, dus het is niet zeker dat hij bij dit gezin hoort.' }
+    ] },
+    { man: 38, vrouw: 39, tr: ['1790-04-08', 'Olst', 'datum van de inschrijving'], kinderen: [
+      { naam: 'Lammerdina Veldhuis', ged: ['1791-03-27', 'Olst'], ovl: ['1869-12-18', 'Olst'],
+        tr: [['Herbert Jan Sondorp', '1813-09-30', 'Olst']] },
+      { naam: 'Janna Veldhuis', geb: ['1792-12-12', 'Olst'], ged: ['1792-12-16', 'Olst'],
+        tr: [['Willem Jan Bakker', '1818-11-10', 'Deventer']] },
+      { naam: 'Hendrik Veldhuis', geb: ['1794-10-25', 'Olst'], ged: ['1794-10-26', 'Olst'], beroep: 'daghuurder',
+        tr: [['Jenneken Groote Haar', '1827-05-04', 'Olst']] },
+      { naam: 'Anna Veldhuis', geb: ['1797-02-19', 'Olst'], ged: ['1797-02-26', 'Olst'], ovl: ['1867-01-24', 'Deventer'],
+        beroep: 'dienstmeid', tr: [['Hendrikus Albartus Smeenk', '1829-04-30', 'Deventer']] },
+      { nr: 19 },
+      { naam: 'Hendrika Veldhuis', geb: ['1802-01-27', 'Olst'], ged: ['1802-01-31', 'Olst'] }
     ] },
     { man: 40, vrouw: 41, kinderen: [
       { naam: 'Alijda Joosten', geb: ['1796-04-14', 'Elst'] },
@@ -1548,6 +1725,29 @@ window.KWARTIERSTAAT = {
     ] },
     { man: 62, vrouw: { naam: 'Margaretha Torley', ovl: ['1855-01-17', 'Amsterdam'] }, tr: ['1854-05-17', 'Amsterdam'], kinderen: [] },
     { man: 62, vrouw: { naam: 'Jantje Dibbink', geb: ['ca. 1821', 'Ede'] }, tr: ['1857-02-04', 'Amsterdam'], kinderen: [] },
+    { man: 70, vrouw: 71, tr: ['1760-08-10', 'Colmschate'], kinderen: [
+      { nr: 35 },
+      { naam: 'Maria Lipman', geb: ['ca. 1767', 'Colmschate'], ovl: ['1833-12-13', 'Deventer'], tr: [['Jacob Bartijn']] },
+      { naam: 'Hendrikus Lipman', geb: ['ca. 1771', 'Bathmen'], ovl: ['1839-07-07', 'Terwolde'], beroep: 'daghuurder', tr: [['Theodora Derks']] },
+      { naam: 'Antonie Lipman', geb: ['ca. 1778', 'Averlo'], ovl: ['1837-02-11', 'Deventer'], beroep: 'winkelier', tr: [['Johanna Oostewegel']] }
+    ] },
+    { man: 74, vrouw: 75, kinderen: [
+      { nr: 37 },
+      { naam: 'Joannes, zoon van Gerrit Hermsen', ged: ['1756-08-29', 'Raalte'] },
+      { naam: 'Antonius, zoon van Gerrit Hermsen', ged: ['1759-09-14', 'Raalte'] },
+      { naam: 'Antonia, dochter van Gerrit Hermsen', ged: ['1760-12-17', 'Raalte'],
+        toelichting: 'Was in 1776 getuige bij het huwelijk van haar zus Gerritdina.' },
+      { naam: 'Joannes, zoon van Gerrit Hermsen', ged: ['1764-01-31', 'Raalte'] },
+      { naam: 'Joannes, zoon van Gerrit Hermsen', ged: ['1765-06-01', 'Raalte'] },
+      { naam: 'Joanna, dochter van Gerrit Hermsen', ged: ['1767-08-03', 'Raalte'] },
+      { naam: 'Joanna, dochter van Gerrit Hermsen', ged: ['1771-05-04', 'Raalte'] }
+    ] },
+    { man: 76, vrouw: 77, kinderen: [
+      { nr: 38 },
+      { naam: 'Jan, zoon van Lammert Teunissen', ged: ['1763-11-27', 'Olst'] },
+      { naam: 'Willem, zoon van Lammert Teunissen', ged: ['1766-02-23', 'Olst'] },
+      { naam: 'Hendrik, zoon van Lammert Teunissen', ged: ['1768-07-10', 'Olst'] }
+    ] },
     { man: 86, vrouw: 87, kinderen: [
       { naam: 'Jacobus Wilbers', geb: ['ca. april 1755', 'Eimeren'] },
       { naam: 'Elisabetha Wilbers', geb: ['ca. januari 1757', 'Eimeren'] },
@@ -1818,6 +2018,56 @@ window.KWARTIERSTAAT = {
       src: 'afbeeldingen/doopboek-raalte-1787.jpg', breedte: 1540, hoogte: 370,
       alt: 'Uitsnede van een bladzijde uit het doopboek van Raalte, met de handgeschreven Latijnse inschrijving van 6 maart 1787',
       bijschrift: 'Doop van Gerrit Runneboom op 6 maart 1787, uit het rooms-katholieke doopboek van Raalte. Foto: Historische Vereniging Raalte en Henk Melenhorst, via Van Papier Naar Digitaal.'
+    },
+    doop1794: {
+      src: 'afbeeldingen/doopboek-raalte-1794.jpg', breedte: 1590, hoogte: 310,
+      alt: 'Uitsnede van een bladzijde uit het doopboek van Raalte, met de handgeschreven Latijnse inschrijving van 10 december 1794',
+      bijschrift: 'Doop van Gerardus (Gradus) Nijland op 10 december 1794, uit het rooms-katholieke doopboek van Raalte. Foto: Historische Vereniging Raalte en Henk Melenhorst, via Van Papier Naar Digitaal.'
+    },
+    doop1790: {
+      src: 'afbeeldingen/doopboek-olst-1790.jpg', breedte: 1400, hoogte: 307,
+      alt: 'Uitsnede van een bladzijde uit het doopboek van de statie Boskamp bij Olst, met de handgeschreven Latijnse inschrijving van 6 oktober 1790',
+      bijschrift: 'Doop van Joanna Santkamp op 6 oktober 1790, uit het rooms-katholieke doopboek van de statie Boskamp bij Olst. Collectie Overijssel. Foto: Peter Klunder, via Van Papier Naar Digitaal.'
+    },
+    trouw1784: {
+      src: 'afbeeldingen/trouwboek-raalte-1784.jpg', breedte: 1520, hoogte: 325,
+      alt: 'Uitsnede van een bladzijde uit het trouwboek van Raalte, met de handgeschreven Latijnse inschrijving van 6 juni 1784',
+      bijschrift: 'Huwelijk van Wilhelmus Lamberts en Johanna Hendriks op 6 juni 1784, uit het rooms-katholieke trouwboek van Raalte. Foto: Historische Vereniging Raalte en Henk Melenhorst, via Van Papier Naar Digitaal.'
+    },
+    trouw1789: {
+      src: 'afbeeldingen/trouwboek-colmschate-1789.jpg', breedte: 1240, hoogte: 630,
+      alt: 'Uitsnede van een bladzijde uit het trouwboek van Colmschate, met de handgeschreven Latijnse inschrijving van 18 oktober 1789',
+      bijschrift: 'Huwelijk van Jan Jansen Santkamp en Gerritje Jansen van de Groote Lippe op 18 oktober 1789, uit het rooms-katholieke trouwboek van Colmschate. Foto: Peter Klunder, via Van Papier Naar Digitaal.'
+    },
+    trouw1817: {
+      src: 'afbeeldingen/trouwboek-deventer-1817.jpg', breedte: 1312, hoogte: 429,
+      alt: 'Uitsnede van een bladzijde uit het trouwboek van Deventer, met de handgeschreven Latijnse inschrijving van 1 maart 1817',
+      bijschrift: 'Huwelijk van Eimert Koolman en Gerarda Lipman op 1 maart 1817. Waarschijnlijk is zij Gerritje Jansen. Uit het rooms-katholieke trouwboek van Deventer. Foto: Peter Klunder, via Van Papier Naar Digitaal.'
+    },
+    trouw1776: {
+      src: 'afbeeldingen/trouwboek-raalte-1776.jpg', breedte: 1500, hoogte: 375,
+      alt: 'Uitsnede van een bladzijde uit het trouwboek van Raalte, met de handgeschreven Latijnse inschrijving van 12 mei 1776',
+      bijschrift: 'Huwelijk van Gerrit, later Runneboom, en Gerritdina Schoots op 12 mei 1776, uit het rooms-katholieke trouwboek van Raalte. Foto: Historische Vereniging Raalte en Henk Melenhorst, via Van Papier Naar Digitaal.'
+    },
+    trouw1790: {
+      src: 'afbeeldingen/trouwboek-olst-1790.jpg', breedte: 1400, hoogte: 190,
+      alt: 'Uitsnede van een bladzijde uit het trouwboek van Olst, met de handgeschreven inschrijving van 8 april 1790',
+      bijschrift: 'Inschrijving voor het huwelijk van Teunis Veldhuis en Maria van der Haar op 8 april 1790, uit het gereformeerde trouwboek van Olst. Collectie Overijssel. Foto: Eric Strunk of Peter Klunder, via Van Papier Naar Digitaal.'
+    },
+    doop1762t: {
+      src: 'afbeeldingen/doopboek-olst-1762.jpg', breedte: 1400, hoogte: 142,
+      alt: 'Uitsnede van twee regels uit het doopboek van Olst, met de handgeschreven inschrijvingen van 7 februari 1762',
+      bijschrift: 'Doop van Tonis, zoon van Lammert Tonis, op 7 februari 1762 (onderste regel). Waarschijnlijk is hij Teunis Veldhuis. Uit het gereformeerde doopboek van Olst. Collectie Overijssel. Foto: Eric Strunk of Peter Klunder, via Van Papier Naar Digitaal.'
+    },
+    doop1762l: {
+      src: 'afbeeldingen/doopboek-colmschate-1762.jpg', breedte: 1350, hoogte: 255,
+      alt: 'Uitsnede van een bladzijde uit een afschrift van het doopboek van Colmschate, met de handgeschreven Latijnse inschrijving van 22 maart 1762',
+      bijschrift: 'Doop van Gerarda Lipman op 22 maart 1762. Waarschijnlijk is zij Gerritje Jansen. Uit een oud afschrift van het rooms-katholieke doopboek van Colmschate. Foto: Peter Klunder, via Van Papier Naar Digitaal.'
+    },
+    trouw1760: {
+      src: 'afbeeldingen/trouwboek-colmschate-1760.jpg', breedte: 1400, hoogte: 299,
+      alt: 'Uitsnede van een bladzijde uit het trouwboek van Colmschate, met de handgeschreven Latijnse inschrijving van 10 augustus 1760',
+      bijschrift: 'Huwelijk van Jan Lipman en Jenneke Veldkamp op 10 augustus 1760, uit het rooms-katholieke trouwboek van Colmschate. Foto: Peter Klunder, via Van Papier Naar Digitaal.'
     },
     trouw1697: {
       src: 'afbeeldingen/trouwboek-haren-1697.jpg', breedte: 1184, hoogte: 1091,
@@ -2123,6 +2373,47 @@ window.KWARTIERSTAAT = {
     nld1676: ['Doopboek Nieuw-Loosdrecht 1676-1682 (scans, pdf)', 'https://vpnd.nl/bronnen/nh/nw_loosdrecht/nw_loosdrecht_doop_16761682.pdf'],
     o1800: ['Overlijden Johannes Jubels, Amsterdam 5-12-1800 (Spin- en Werkhuis)', 'https://www.openarchieven.nl/saa:39dc83e1-481a-407a-b28a-4d61311a39ee'],
     d1787: ['Doop Gerrit Runneboom, Raalte 6-3-1787 (r.k. doopboek, scan 5, pdf)', 'https://www.vpnd.nl/bronnen/ov/raalte/raalte_dooprk_178603-178705.pdf'],
+    d1794: ['Doop Gerardus Nijland, Raalte 10-12-1794 (r.k. doopboek, scan 3, pdf)', 'https://www.vpnd.nl/bronnen/ov/raalte/raalte_dooprk_179408-179509.pdf'],
+    d1790: ['Doop Joanna Santkamp, Boskamp (Olst) 6-10-1790 (r.k. doopboek, scan 4, pdf)', 'https://www.vpnd.nl/bronnen/ov/olst/olst_dooprk_17881794.pdf'],
+    h1789: ['Huwelijk Jansen Santkamp × Jansen van de Groote Lippe, Colmschate 18-10-1789 (r.k. trouwboek, scan 3, pdf)', 'https://www.vpnd.nl/bronnen/ov/colmschate/colmschate_trrk_17841804.pdf'],
+    h1784: ['Huwelijk Lamberti × Henrici, Raalte 6-6-1784 (r.k. trouwboek, scan 6, pdf)', 'https://www.vpnd.nl/bronnen/ov/raalte/raalte_trrk_1780-1785.pdf'],
+    h1782: ['Huwelijk Lamberti × Everardi, Raalte 6-9-1782 (r.k. trouwboek, scan 4, pdf)', 'https://www.vpnd.nl/bronnen/ov/raalte/raalte_trrk_1780-1785.pdf'],
+    h1776: ['Huwelijk Keijser × Scholtmanshuis, Raalte 12-5-1776 (r.k. trouwboek, scan 1, pdf; index: 12-3-1776)', 'https://www.vpnd.nl/bronnen/ov/raalte/raalte_trrk_1776-1780.pdf'],
+    h1790: ['Huwelijk Velthuis × van der Haar, Olst, ingeschreven 8-4-1790 (trouwboek, scan 5, pdf)', 'https://www.vpnd.nl/bronnen/ov/olst/olst_tr_17881791.pdf'],
+    d1762t: ['Doop Tonis, zoon van Lammert Tonis, Olst 7-2-1762 (doopboek, scan 5, pdf)', 'https://www.vpnd.nl/bronnen/ov/olst/olst_doop_17571767.pdf'],
+    d1762l: ['Doop Gerarda Lipman, Colmschate 22-3-1762 (r.k. doopboek, scan 3, pdf)', 'https://www.vpnd.nl/bronnen/ov/colmschate/colmschate_dooprkc_1762-1771.pdf'],
+    h1760: ['Huwelijk Lipman × Veltkamp, Colmschate 10-8-1760 (r.k. trouwboek, scan 7, pdf)', 'https://www.vpnd.nl/bronnen/ov/colmschate/colmschate_trrk_17431762.pdf'],
+    b1806: ['Overlijden Jennigjen Jansen, Olst, aangegeven 13-1-1806 (transcriptie van Jan Hekhuis, pdf)', 'https://www.vpnd.nl/bronnen/ov/olst/olst_transcriptie_civ-overlijden_1806-1813%20(324).pdf'],
+    rkd1756: ['Rooms-katholiek doopboek Raalte 1756-1777, index van de Historische Vereniging Raalte (pdf)', 'https://www.vpnd.nl/bronnen/ov/raalte/raalte_index_rk-dopen-1756-1777.pdf'],
+    rkd1776: ['Rooms-katholiek doopboek Raalte 1776-1794, index van de Historische Vereniging Raalte (pdf)', 'https://www.vpnd.nl/bronnen/ov/raalte/raalte_index_rk-dopen-1776-1794.pdf'],
+    rkd1794: ['Rooms-katholiek doopboek Raalte 1794-1812, index van de Historische Vereniging Raalte (pdf)', 'https://www.vpnd.nl/bronnen/ov/raalte/raalte_index_rk-dopen-1794-1812.pdf'],
+    rkt1756: ['Rooms-katholiek trouwboek Raalte 1756-1812, index van de Historische Vereniging Raalte (pdf)', 'https://www.vpnd.nl/bronnen/ov/raalte/raalte_index_rk-trouwen-1756-1812.pdf'],
+    cod1694: ['Rooms-katholiek doopboek Colmschate 1694-1763, index van Guus Edelenbosch (pdf)', 'https://www.vpnd.nl/bronnen/ov/colmschate/colmschate_index_rk-dopen_1694-1763%20(52).pdf'],
+    ol1731: ['Doopboek Olst 1731-1791, index van Jan Hekhuis (pdf)', 'https://www.vpnd.nl/bronnen/ov/olst/olst_index_ref-dopen_1731-1791%20(315).pdf'],
+    ol1791: ['Doopboek Olst 1791-1813, index van Jan Hekhuis (pdf)', 'https://www.vpnd.nl/bronnen/ov/olst/olst_index_ref-dopen_1791-1813%20(315).pdf'],
+    vt1748: ['Volkstelling 1748 van Bathmen, Holten en Colmschate, Averlo nummer 10 (pdf)', 'https://collectieoverijssel.nl/wp-content/uploads/2021/10/volkstelling_1748_bathmen_holten_colmschate.pdf'],
+    o1815: ['Overlijden Gardiena Santkamp, Deventer 25-5-1815', 'https://www.openarchieven.nl/hco:BE4D27F5-1F1C-4A68-A27C-580A7D24D598'],
+    h1798j: ['Huwelijk Gertenar × Biesterbos, Deventer 23-11-1798 (r.k. trouwboek, scan 3, pdf; waarschijnlijk haar latere man)', 'https://www.vpnd.nl/bronnen/ov/deventer/deventer_trrk_17961802.pdf'],
+    h1807: ['Huwelijk Gerritjen Lipmans, Deventer 1807 (lijst van verloren inschrijvingen uit het r.k. trouwboek, schemert door op scan 1, pdf)', 'https://www.vpnd.nl/bronnen/ov/deventer/deventer_trrk_18111817.pdf'],
+    h1817: ['Huwelijk Koolman × Lipman, Deventer 28-2-1817 (waarschijnlijk deze persoon)', 'https://www.openarchieven.nl/hco:8A8A30F5-5675-420A-969C-8E72A52ECDD1'],
+    h1817k: ['Kerkelijk huwelijk Koolman × Lipman, Deventer 1-3-1817 (r.k. trouwboek, scan 10, pdf; waarschijnlijk deze persoon)', 'https://www.vpnd.nl/bronnen/ov/deventer/deventer_trrk_18111817.pdf'],
+    o1819k: ['Overlijden Gerrit Keijzer, Wijhe 15-10-1819 (mogelijk deze persoon)', 'https://www.openarchieven.nl/hco:354A4BB2-A4ED-45E0-8CC4-7EB75D7E1A7C'],
+    g1822: ['Geboorte Willem Nijland, Deventer 12-5-1822', 'https://www.openarchieven.nl/hco:0E4ED38F-81BA-4A9C-B604-BD4B89B12559'],
+    o1822v: ['Overlijden Gerrit Veldhuis, Olst 27-12-1822', 'https://www.openarchieven.nl/hco:D33C7155-8F6E-479B-9862-0FC2CC710DC9'],
+    o1824: ['Overlijden Gardina Keijser, Wijhe 25-11-1824 (waarschijnlijk deze persoon)', 'https://www.openarchieven.nl/hco:3EFE9D39-EE92-4A1D-BBB6-0BB470B8DBBD'],
+    g1825: ['Geboorte Gerritjen Nijland, Deventer 4-12-1825', 'https://www.openarchieven.nl/hco:E3700703-772B-4EDB-9895-FA9693D58740'],
+    h1828z: ['Huwelijk Struik × Zandkamp, Kampen 8-5-1828', 'https://www.openarchieven.nl/hco:9BE52F9F-3A2C-45F9-B5F0-DDB153536314'],
+    o1833: ['Overlijden Gerritjen Lipman, Deventer 12-1-1833 (waarschijnlijk deze persoon)', 'https://www.openarchieven.nl/hco:5C9E8448-9298-4077-8F36-2F2C57FE70B0'],
+    o1833m: ['Overlijden Maria Lipman, Deventer 13-12-1833', 'https://www.openarchieven.nl/hco:459C1814-2DF1-4FAE-88AC-7871983F70C5'],
+    o1837l: ['Overlijden Antonie Lipman, Deventer 11-2-1837', 'https://www.openarchieven.nl/hco:1F268ED0-A31C-4ADB-9FBE-94347D5908B2'],
+    o1839: ['Overlijden Jenneken Zandkamp, Deventer 10-1-1839', 'https://www.openarchieven.nl/hco:B7531E8B-776F-443D-9E15-6759C935D2EC'],
+    o1839l: ['Overlijden Hendrikus Lipman, Terwolde 7-7-1839', 'https://www.openarchieven.nl/gld:66ED31BE-EB3B-416D-9CF8-893B805DBAAE'],
+    h1840n: ['Huwelijk Nijland × Krudde, Deventer 13-8-1840', 'https://www.openarchieven.nl/hco:1FE11AB2-C342-4360-86E6-8B25564249E4'],
+    g1841: ['Geboorte Jenneken Nijland, Deventer 12-12-1841', 'https://www.openarchieven.nl/hco:77C0D9F9-27DC-4530-ADD1-D40C4010D4A8'],
+    h1847n: ['Huwelijk Rietman × Nijland, Deventer 23-9-1847', 'https://www.openarchieven.nl/hco:4928C427-0D49-4488-B3B7-A7E64C1CFF40'],
+    h1856: ['Huwelijk Nijland × Harink, Deventer 24-4-1856', 'https://www.openarchieven.nl/hco:81D66CE0-00C2-4FE8-9C56-A2FAE70241ED'],
+    h1863: ['Huwelijk Scheer × Nijland, Deventer 5-2-1863', 'https://www.openarchieven.nl/hco:EE42FD58-C39D-4C61-91D9-224C0B8BFDD3'],
+    o1865: ['Overlijden Gerardus Lambers of Nijland, Deventer 4-10-1865', 'https://www.openarchieven.nl/hco:AFE01F9A-9CA9-4102-94BB-A943D2EF3F24'],
     fs97: ['Stijntje Klijssen in de FamilySearch-stamboom', 'https://www.myheritage.nl/research/collection/familysearch-family-tree/colid-40001?itemId=13650503&action=showRecord&perm_id=T_x1v3977xj633792b_6e1377vvx3b92b27'],
     fs194: ['Willem Klijssen in de FamilySearch-stamboom', 'https://www.myheritage.nl/research/collection/familysearch-family-tree/colid-40001?itemId=1924285437&action=showRecord&perm_id=T_x1v3977xj633792b_6e1377vvx3b92b27'],
     fs195: ['Hester van Riensdijk in de FamilySearch-stamboom', 'https://www.myheritage.nl/research/collection/familysearch-family-tree/colid-40001?itemId=1924285438&action=showRecord&perm_id=T_x1v3977xj633792b_6e1377vvx3b92b27']

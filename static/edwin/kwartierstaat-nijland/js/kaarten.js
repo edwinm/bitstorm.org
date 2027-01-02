@@ -493,8 +493,221 @@ window.KAARTTEKSTEN = {
       ['Gerardi', 'vadersnaam: kind van Gerardus, in het Nederlands Gerrits of Gerritsen'],
       ['F. L.', 'filius legitimus: wettige zoon'],
       ['levante', 'degene die het kind boven de doopvont hield'],
+      ['Theodora Gerardi', 'zijn grootmoeder Derkje Berends. De pastoor gaf haar hier de vadersnaam van haar man, Gerrit Hermsen, of vergiste zich. Bij andere kinderen noemt hij haar Theodora Bernardi.'],
       ['Matre Matris', 'de moeder van de moeder, dus zijn grootmoeder'],
       ['Reuneboom', 'de Runneboom, waar het gezin woonde en waar de familienaam vandaan komt']
+    ]
+  },
+
+  /* ---------- Kerkboeken van Raalte, Olst en Colmschate (Van Papier Naar Digitaal) ---------- */
+
+  doop1794: {
+    soort: 'kerkboek',
+    vakken: [
+      { breed: 2, titel: 'Datum', regels: ['{10ma}', '{Decemb.}'] },
+      { breed: 8, titel: 'Inschrijving', regels: [
+        '{Gerardus. F. L. Wilhelmi}',
+        '{Lamberti et Joannæ Henrici}',
+        '{lev. Wilhelminá Henrici aan Nijland}'] },
+      { breed: 2, titel: 'Buurtschap', regels: ['{Lottenberg}'] },
+      { breed: 12, titel: 'Vertaling uit het Latijn', regels: [
+        '10 december. Gerardus, wettige zoon van Wilhelmus Lamberti en Joanna Henrici. Ten doop gehouden door Wilhelmina Henrici. Aan Nijland. Luttenberg.'] }
+    ],
+    uitleg: [
+      ['Koppen', 'In het doopboek staan geen koppen. Die zijn voor deze site toegevoegd, net als de vertaling. Het jaar is 1794.'],
+      ['Gerardus', 'Latijnse vorm van Gerrit. Later heette hij ook Gradus.'],
+      ['F. L.', 'filius legitimus: wettige zoon'],
+      ['Lamberti', 'vadersnaam: zoon van Lambert'],
+      ['Henrici', 'vadersnaam: dochter van Hendrik'],
+      ['lev.', 'levante: degene die het kind boven de doopvont hield'],
+      ['Nijland', 'het erf waar het gezin woonde en waar de familienaam vandaan komt'],
+      ['Lottenberg', 'Luttenberg, een buurtschap bij Raalte']
+    ]
+  },
+
+  doop1790: {
+    soort: 'kerkboek',
+    vakken: [
+      { breed: 3, titel: 'Kantlijn', regels: ['{ex}', '{Santkamp}', '{in}', '{Welsum}'] },
+      { breed: 9, titel: 'Inschrijving', regels: [
+        '{6 octobris Bapta est Joanna, Pater}',
+        '{Jan Jansen, Mater Gerrigen Jansen}',
+        '{Matrina Gertruidt Wilmsen.}',
+        '{Nederhoff (?)}'] },
+      { breed: 12, titel: 'Vertaling uit het Latijn', regels: [
+        'Van Santkamp in Welsum. Op 6 oktober is Joanna gedoopt. Vader Jan Jansen, moeder Gerrigen Jansen, doopmoeder Gertruidt Wilmsen. Nederhoff.'] }
+    ],
+    uitleg: [
+      ['Koppen', 'In het doopboek staan geen koppen. Die zijn voor deze site toegevoegd, net als de vertaling. Het jaar is 1790.'],
+      ['Bapta', 'baptizata: gedoopt'],
+      ['Santkamp', 'het erf waar het gezin woonde en waar de familienaam vandaan komt'],
+      ['Matrina', 'doopmoeder (peettante)'],
+      ['Nederhoff', 'waarschijnlijk de woonplaats of de achternaam van de doopmoeder']
+    ]
+  },
+
+  trouw1784: {
+    soort: 'kerkboek',
+    vakken: [
+      { breed: 2, titel: 'Datum', regels: ['{6ta}', '{junij}'] },
+      { breed: 8, titel: 'Inschrijving', regels: [
+        '{juncti sunt Wilhelmus Lamberti}',
+        '{viduus op t’ Nijlant en Joanna}',
+        '{Henrici testibus Catharina Hampsink}',
+        '{uxore Gerhardi Waanders et E Beumers}'] },
+      { breed: 2, titel: 'Buurtschap', regels: ['{Lottenberg}'] },
+      { breed: 12, titel: 'Vertaling uit het Latijn', regels: [
+        '6 juni. Getrouwd zijn Wilhelmus Lamberti, weduwnaar, op ’t Nijlant, en Joanna Henrici. Getuigen waren Catharina Hampsink, vrouw van Gerhardus Waanders, en E. Beumers. Luttenberg.'] }
+    ],
+    uitleg: [
+      ['Koppen', 'In het trouwboek staan geen koppen. Die zijn voor deze site toegevoegd, net als de vertaling. Het jaar is 1784.'],
+      ['Lamberti', 'vadersnaam: zoon van Lambert'],
+      ['Henrici', 'vadersnaam: dochter van Hendrik'],
+      ['viduus', 'weduwnaar. Zijn eerste vrouw was Hermina Everardi.'],
+      ['Nijlant', 'het erf waar Wilhelmus woonde en waar de familienaam Nijland vandaan komt'],
+      ['Lottenberg', 'Luttenberg, een buurtschap bij Raalte']
+    ]
+  },
+
+  trouw1776: {
+    soort: 'kerkboek',
+    vakken: [
+      { breed: 2, titel: 'Datum', regels: ['{12}'] },
+      { breed: 8, titel: 'Inschrijving', regels: [
+        '{Conjuncti sunt Gerardus}',
+        '{Gerardi op de Keijser, et Gerarda}',
+        '{Gerardi aan Scholtmanshuis,}',
+        '{testibus Antonia Sorore Sponsæ,}',
+        '{et Elisabetha hoenderlaage.}'] },
+      { breed: 2, titel: 'Buurtschap', regels: ['{assen}', '{dorper}', '{hoek}'] },
+      { breed: 12, titel: 'Vertaling uit het Latijn', regels: [
+        '12 mei. Getrouwd zijn Gerardus Gerardi op de Keijser en Gerarda Gerardi aan Scholtmanshuis. Getuigen waren Antonia, de zus van de bruid, en Elisabetha Hoenderlaage. Assendorperhoek.'] }
+    ],
+    uitleg: [
+      ['Koppen', 'In de inschrijving staan geen koppen. Die zijn voor deze site toegevoegd, net als de vertaling. Bovenaan de bladzijde staat ‘1776 Majus’: mei 1776.'],
+      ['Gerardi', 'vadersnaam: kind van Gerardus, in het Nederlands Gerrits of Gerritsen'],
+      ['Keijser', 'het erf van de bruidegom. Zijn zoon Gerrit heet daarom in 1823 Keijzer.'],
+      ['Scholtmanshuis', 'het erf van de bruid, ook de Schoot genoemd. Daar komt de naam Schoots vandaan.'],
+      ['Sorore Sponsæ', 'de zus van de bruid'],
+      ['assen dorper hoek', 'Assendorperhoek: de hoek bij Assendorp, een buurtschap bij Raalte']
+    ]
+  },
+
+  trouw1789: {
+    soort: 'kerkboek',
+    vakken: [
+      { breed: 3, titel: 'Datum', regels: ['{Die}', '{18va}', '{octobris}'] },
+      { breed: 9, titel: 'Inschrijving', regels: [
+        '{Matrimonio juncti sunt}',
+        '{Jan Jansen Santkamp,}',
+        '{et Gerritjen Jansen van}',
+        '{de groote Lippe. testibus}',
+        '{Gerhardo Eskens et Anna (?)}',
+        '{van Alstede.}'] },
+      { breed: 12, titel: 'Vertaling uit het Latijn', regels: [
+        'Op 18 oktober zijn in het huwelijk verbonden Jan Jansen Santkamp en Gerritjen Jansen van de Groote Lippe. Getuigen waren Gerhardus Eskens en Anna van Alstede.'] }
+    ],
+    uitleg: [
+      ['Koppen', 'In het trouwboek staan geen koppen. Die zijn voor deze site toegevoegd, net als de vertaling. Het jaar is 1789.'],
+      ['Jansen', 'vadersnaam: kind van Jan. Bruid en bruidegom hadden allebei een vader die Jan heette.'],
+      ['Santkamp', 'een erf in Welsum, bij Olst'],
+      ['de groote Lippe', 'een erf in Averlo, bij Deventer. Later heet de bruid Lipman.']
+    ]
+  },
+
+  trouw1790: {
+    soort: 'kerkboek',
+    vakken: [
+      { breed: 3, titel: 'Datum', regels: ['{8 April}'] },
+      { breed: 9, titel: 'Inschrijving', regels: [
+        '{Teunis Velthuijs J.M. in Hengvorden}',
+        '{Maria van der Haar J.D. in Olst. — 0}'] }
+    ],
+    uitleg: [
+      ['Koppen', 'Deze koppen zijn voor de site toegevoegd. Boven de bladzijde staat: ‘1790 Persoonen ten huwelijk ingetekend’. De datum is dus die van de inschrijving, niet van de trouwdag.'],
+      ['J.M.', 'jongeman: nog niet eerder getrouwd'],
+      ['J.D.', 'jongedochter: nog niet eerder getrouwd'],
+      ['Hengvorden', 'Hengforden, een buurtschap bij Olst']
+    ]
+  },
+
+  doop1762t: {
+    soort: 'kerkboek',
+    vakken: [
+      { breed: 2, titel: 'Datum', regels: ['{7}', '{—}'] },
+      { breed: 3, titel: 'Kind', regels: ['{Hendrikus}', '{Tonis}'] },
+      { breed: 3, titel: 'Vader', regels: ['{Herman Jacobs}', '{Lammert Tonis}'] },
+      { breed: 4, titel: 'Moeder', regels: ['{Hendrina Gerrits}', '{Jennigjen Jansen}'] }
+    ],
+    uitleg: [
+      ['Koppen', 'Deze koppen zijn voor de site toegevoegd. De bladzijde gaat over februari 1762.'],
+      ['Eerste regel', 'Hendrikus is een kind uit een ander gezin. Zijn regel staat erbij omdat de datum daar staat.'],
+      ['—', 'dezelfde datum als de regel erboven: 7 februari'],
+      ['Tonis', 'andere vorm van Teunis. Waarschijnlijk is hij Teunis Veldhuis.'],
+      ['Lammert Tonis', 'Tonis is hier een vadersnaam: Lammert, zoon van Teunis']
+    ]
+  },
+
+  doop1762l: {
+    soort: 'kerkboek',
+    vakken: [
+      { breed: 2, titel: 'Datum', regels: ['{22.}'] },
+      { breed: 10, titel: 'Inschrijving', regels: [
+        '{Baptizata est Gerarda filia Legitima}',
+        '{Joannis Lipman et Joanna Lipman.}',
+        '{Suscepit Antonia Malberg. Ex Overloo.}'] },
+      { breed: 12, titel: 'Vertaling uit het Latijn', regels: [
+        '22 maart. Gedoopt is Gerarda, wettige dochter van Joannes Lipman en Joanna Lipman. Ten doop gehouden door Antonia Malberg. Uit Averlo.'] }
+    ],
+    uitleg: [
+      ['Koppen', 'In het doopboek staan geen koppen. Die zijn voor deze site toegevoegd, net als de vertaling. De bladzijde gaat over maart 1762.'],
+      ['Afschrift', 'Dit is een later afschrift van het doopboek. De index op een ander exemplaar noemt de moeder Jenneke Jans.'],
+      ['Gerarda', 'Latijnse vorm van Gerritje. Waarschijnlijk is zij de Gerritje Jansen die in 1789 trouwde.'],
+      ['Suscepit', 'heeft opgenomen: hield het kind boven de doopvont'],
+      ['Overloo', 'Averlo, een buurtschap bij Deventer']
+    ]
+  },
+
+  trouw1760: {
+    soort: 'kerkboek',
+    vakken: [
+      { breed: 2, titel: 'Datum', regels: ['{Augustus}', '{10}'] },
+      { breed: 10, titel: 'Inschrijving', regels: [
+        '{Matrimonio juncti St joes lipman}',
+        '{in overloo, et jenneke veltkamp uijt}',
+        '{hete coram testib-}'] },
+      { breed: 12, titel: 'Vertaling uit het Latijn', regels: [
+        '10 augustus. In het huwelijk verbonden zijn Joannes Lipman in Averlo en Jenneke Veltkamp uit Heeten, in het bijzijn van getuigen.'] }
+    ],
+    uitleg: [
+      ['Koppen', 'In de inschrijving staan geen koppen. Die zijn voor deze site toegevoegd, net als de vertaling. Het jaar is 1760.'],
+      ['St', 'sunt: zijn'],
+      ['joes', 'Joannes, in het Nederlands Jan'],
+      ['overloo', 'Averlo, een buurtschap bij Deventer'],
+      ['hete', 'Heeten, een dorp bij Raalte'],
+      ['testib-', 'testibus: getuigen. De pastoor schreef hun namen niet op.']
+    ]
+  },
+
+  trouw1817: {
+    soort: 'kerkboek',
+    vakken: [
+      { breed: 2, titel: 'Datum', regels: ['{1817. Maart}', '{1.}'] },
+      { breed: 10, titel: 'Inschrijving', regels: [
+        '{Eimert Koolman ex Lichtenvoorde}',
+        '{et}',
+        '{Gerharda Lipman vidua Georgii}',
+        '{Gardener ex Colmschate}',
+        '{testibus Maria Hensen (?) et Maria Willemsen}'] },
+      { breed: 12, titel: 'Vertaling uit het Latijn', regels: [
+        '1 maart 1817. Eimert Koolman uit Lichtenvoorde en Gerharda Lipman, weduwe van Georgius Gardener, uit Colmschate. Getuigen waren Maria Hensen (?) en Maria Willemsen.'] }
+    ],
+    uitleg: [
+      ['Koppen', 'In de inschrijving staan geen koppen. Die zijn voor deze site toegevoegd, net als de vertaling. Het stadhuis schreef dit huwelijk in op 28 februari 1817.'],
+      ['Gerharda', 'Gerarda, in het Nederlands Gerritje'],
+      ['vidua', 'weduwe'],
+      ['Georgii Gardener', 'van Georgius Gardener. Georgius is Latijn voor Jurrien. De huwelijksakte van 28 februari noemt hem Jurriën Gernard.'],
+      ['ex', 'uit']
     ]
   },
 
